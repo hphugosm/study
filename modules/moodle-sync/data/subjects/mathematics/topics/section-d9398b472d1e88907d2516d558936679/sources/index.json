@@ -2,5 +2,24 @@
   "schema": 1,
   "subject_id": "mathematics",
   "topic_id": "section-d9398b472d1e88907d2516d558936679",
-  "sources": []
+  "sources": [
+    {
+      "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+      "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+      "title": "Analytická geometrie — studijní průvodce",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9.pdf",
+      "size": 32984,
+      "source_kind": "manual",
+      "review_status": "approved"
+    },
+    {
+      "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+      "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+      "title": "Analytická geometrie — vyřešená cvičení",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927.pdf",
+      "size": 123789,
+      "source_kind": "manual",
+      "review_status": "approved"
+    }
+  ]
 }

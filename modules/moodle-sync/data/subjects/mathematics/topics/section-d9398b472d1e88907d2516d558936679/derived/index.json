@@ -2,5 +2,24 @@
   "schema": 1,
   "subject_id": "mathematics",
   "topic_id": "section-d9398b472d1e88907d2516d558936679",
-  "artifacts": []
+  "artifacts": [
+    {
+      "id": "course-notes-v1",
+      "title": "Analytická Geometrie",
+      "kind": "notes",
+      "path": "data/subjects/mathematics/topics/section-d9398b472d1e88907d2516d558936679/derived/course-notes-v1/notes.json",
+      "sha256": "4ac727d49345a59a85138282ee6bab6e19f669f2d7ce3aff7618f36d7765bdc0",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9"
+        },
+        {
+          "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+          "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927"
+        }
+      ],
+      "review_status": "approved"
+    }
+  ]
 }

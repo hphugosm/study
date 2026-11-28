@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+  "units": [
+    {
+      "kind": "page",
+      "label": "page 1",
+      "number": 1,
+      "text": "Analytická geometrie vyřešená cvičení\nÚplné studijní řešení číselných cvičení z prezentace o 32 snímcích. Obsahuje všech 15 dvojic v rovině i \nprostoru, šest neznámých souřadnic a závěrečné geometrické úlohy. Souřadnice a odmocniny odpovídají \nskutečným snímkům; grafy níže jsou nově vytvořené matematické náčrty.\nBody a čtení souřadnic\nSnímek 7: A=[1;3], B=[−4;2], C=[0;−1], D=[3;−3], E=[2;−1], F=[−2;1]. Nejdříve se posuň po ose x, poté po ose \ny. Záporné x vede doleva, záporné y dolů; C leží na ose y.\nÚvodní snímek 6 používá jiné body: A=[2;3], z grafu B=[3;−3]. Nespojuj je s šestibodovým zadáním výše.\nVzorový výpočet\nSnímky 16–20: A=[−2;2], B=[3;−3]. Rozdíly jsou Δx=5, Δy=−5; délka d=√(25+25)=5√2. Snímky 23–25: střed \nS=[(−2+3)/2;(2−3)/2]=[1/2;−1/2]."
+    },
+    {
+      "kind": "page",
+      "label": "page 2",
+      "number": 2,
+      "text": "Všech 15 dvojic v rovině\nSnímky 21 a 26. Pro každou neuspořádanou dvojici A,B použij Δ=B−A, d²=Δx²+Δy² a S=(A+B)/2. Z šesti bodů \nvzniká 6·5/2=15 dvojic; AB a BA nejsou dvě různé úlohy.\nNapříklad AB: Δ=[−5;−1], d²=25+1=26, d=√26; S=[(1−4)/2;(3+2)/2]=[−3/2;5/2]. Ostatní řádky ukazují stejný \npostup dosazenými rozdíly, součtem čtverců a průměry souřadnic.\nPár Δ = druhý − první d² d Střed S\nAB [-5; -1] 26 √26 [-3/2; 5/2]\nAC [-1; -4] 17 √17 [1/2; 1]\nAD [2; -6] 40 2√10 [2; 0]\nAE [1; -4] 17 √17 [3/2; 1]\nAF [-3; -2] 13 √13 [-1/2; 2]\nBC [4; -3] 25 5 [-2; 1/2]\nBD [7; -5] 74 √74 [-1/2; -1/2]\nBE [6; -3] 45 3√5 [-1; 1/2]\nBF [2; -1] 5 √5 [-3; 3/2]\nCD [3; -2] 13 √13 [3/2; -2]\nCE [2; 0] 4 2 [1; -1]\nCF [-2; 2] 8 2√2 [-1; 0]\nDE [-1; 2] 5 √5 [5/2; -2]\nDF [-5; 4] 41 √41 [1/2; -1]\nEF [-4; 2] 20 2√5 [0; 0]\nKontrola: pro každou souřadnici středu platí 2s=a+b. Délka musí být nezáporná; znaménka rozdílů se v \nsoučtu čtverců ztratí. Výsledky jsou přesné, bez desetinného zaokrouhlení."
+    },
+    {
+      "kind": "page",
+      "label": "page 3",
+      "number": 3,
+      "text": "Šest neznámých souřadnic\nSnímek 22. Umocnění rovnice s délkou použij až po kontrole nezáporné pravé strany. Z obou znamének ± \nobvykle vznikají dva body; každý výsledek ověř v původním zadání.\n1 A=[1;3], B=[x;2], |AB|=1\n(x−1)²+(2−3)²=1²\n(x−1)²+1=1  (x−1)²=0⇒\nx=1; kontrola vzdálenosti: √(0+1)=1.\n2 C=[3;1], D=[x;5], |CD|=5\n(x−3)²+(5−1)²=5²\n(x−3)²=25−16=9\nx−3=±3  x=0 nebo x=6. U obou bodů je d=√(9+16)=5.⇒\n3 E=[2;y], F=[−2;1], |EF|=2√5\n(−2−2)²+(1−y)²=(2√5)²\n16+(1−y)²=20  (1−y)²=4⇒\n1−y=±2  y=−1 nebo y=3. Kontrola: √20=2√5.⇒\n4 G=[x;1], H=[3;−5], |GH|=−2\nŽádné reálné řešení: vzdálenost je vždy nezáporná.\nZde dokonce |GH|=√((3−x)²+36)≥6. Zadaná hodnota −2 proto není možná.\nZápornou délku neopravujeme ani nepřebíráme jako +2; původní zadání nemá řešení.\n5 I=[x;1], J=[3;−5], |IJ|=0\n(3−x)²+(−5−1)²=0²  (3−x)²+36=0.⇒\nLevá strana je alespoň 36. Body mají různé druhé souřadnice; jejich vzdálenost je nejméně 6.\nŽádné reálné x neexistuje. Samotné x=3 nestačí.\n6 K=[−5;y], L=[3;−5], |KL|=10\n(3−(−5))²+(−5−y)²=10²\n64+(y+5)²=100  (y+5)²=36⇒\ny+5=±6  y=1 nebo y=−11. Kontrola: √(64+36)=10.⇒"
+    },
+    {
+      "kind": "page",
+      "label": "page 4",
+      "number": 4,
+      "text": "Všech 15 dvojic v prostoru\nSnímky 27–29: bod v R³ má tři souřadnice. Platí d=√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²] a S=[(x₁+x₂)/2;(y₁+y₂)/2;\n(z₁+z₂)/2].\nA=[1;3;0], B=[−4;2;1], C=[0;−1;−3], D=[3;−3;2], E=[2;−1;3], F=[−2;1;2]. Například AB: Δ=[−5;−1;1], \nd²=25+1+1=27, d=3√3; S=[−3/2;5/2;1/2].\nPár Δ = druhý − první d² d Střed S\nAB [-5; -1; 1] 27 3√3 [-3/2; 5/2; 1/2]\nAC [-1; -4; -3] 26 √26 [1/2; 1; -3/2]\nAD [2; -6; 2] 44 2√11 [2; 0; 1]\nAE [1; -4; 3] 26 √26 [3/2; 1; 3/2]\nAF [-3; -2; 2] 17 √17 [-1/2; 2; 1]\nBC [4; -3; -4] 41 √41 [-2; 1/2; -1]\nBD [7; -5; 1] 75 5√3 [-1/2; -1/2; 3/2]\nBE [6; -3; 2] 49 7 [-1; 1/2; 2]\nBF [2; -1; 1] 6 √6 [-3; 3/2; 3/2]\nCD [3; -2; 5] 38 √38 [3/2; -2; -1/2]\nCE [2; 0; 6] 40 2√10 [1; -1; 0]\nCF [-2; 2; 5] 33 √33 [-1; 0; -1/2]\nDE [-1; 2; 1] 6 √6 [5/2; -2; 5/2]\nDF [-5; 4; 0] 41 √41 [1/2; -1; 2]\nEF [-4; 2; -1] 21 √21 [0; 0; 5/2]\nTřetí souřadnici nesmíš vynechat. Například rovinné BE má délku 3√5, zatímco prostorové BE má délku 7. \nKaždý řádek obsahuje jednu vzdálenost a jeden střed: celkem 30 výsledků."
+    },
+    {
+      "kind": "page",
+      "label": "page 5",
+      "number": 5,
+      "text": "Čtverec kružnice a kolinearita\nČtverec a jeho obsah\nSnímek 30: A=[3;1], B=[2;2], C=[3;3], D=[4;2]. Dokaž, že tvoří čtverec, a spočítej obsah.\nAB=(−1;1), BC=(1;1), CD=(1;−1), DA=(−1;−1). Všechny strany mají délku √2.\nAB·BC=−1+1=0: sousední strany jsou kolmé. Vrcholy v pořadí ABCD proto tvoří čtverec.\nObsah S=a²=(√2)²=2 čtvereční jednotky. Kontrola: obě úhlopříčky mají délku 2 a společný střed [3;2].\nPrůměr kružnice\nSnímek 30: A=[−3;1], S=[0;−1]. Kružnice má střed S a poloměr SA. Hledáme průměr.\nr=|SA|=√((−3−0)²+(1−(−1))²)=√13.\nPrůměr d=2r=2√13. Zadaný úsek SA je poloměr, nikoli průměr.\nTvoří body trojúhelník\nSnímek 30: A=[3;1], B=[2;3], C=[−1;9].\nAB=(−1;2), AC=(−4;8)=4AB.\nDeterminant (−1)·8−2·(−4)=0. Body leží na jedné přímce.\nNejde o nedegenerovaný trojúhelník; jeho obsah by byl 0.\nAlternativní kontrola: |AB|=√5, |BC|=3√5 a |AC|=4√5. Rovnost |AB|+|BC|=|AC| potvrzuje, že B leží mezi A a C \nna jedné přímce, nikoli mimo ni."
+    },
+    {
+      "kind": "page",
+      "label": "page 6",
+      "number": 6,
+      "text": "Těžnice a těžiště trojúhelníku\nSnímky 31–32: A=[−3;−1], B=[5;1], C=[3;5]. Těžnice spojuje vrchol se středem protější strany. Označení t_a, \nt_b, t_c níže znamená jejich délky; S_a, S_b, S_c jsou středy stran BC, AC, AB.\nS_a=[(5+3)/2;(1+5)/2]=[4;3]; S_b=[(−3+3)/2;(−1+5)/2]=[0;2]; S_c=[(−3+5)/2;(−1+1)/2]=[1;0].\nta: od A do [4; 3] jsou rozdíly [7; 4]. Délka = √((7)² + (4)²) = √65 = √65.\ntb: od B do [0; 2] jsou rozdíly [-5; 1]. Délka = √((-5)² + (1)²) = √26 = √26.\ntc: od C do [1; 0] jsou rozdíly [-2; -5]. Délka = √((-2)² + (-5)²) = √29 = √29.\nKonkrétně t_a=√65, t_b=√26, t_c=√29. Trojúhelník není degenerovaný: determinant AB=(8;2), AC=(6;6) je \n8·6−2·6=36≠0.\nT=[(−3+5+3)/3;(−1+1+5)/3]=[5/3;5/3].\nT=A+(2/3)(S_a−A), obdobně od B i C; dělí každou těžnici v poměru 2:1 od vrcholu.\nKontrola poměru: T−A=[14/3;8/3], S_a−T=[7/3;4/3], tedy AT:TS_a=2:1. Také B+(2/3)(S_b−B)=C+(2/3)\n(S_c−C)=[5/3;5/3]. Polovina těžnice by těžiště nedala.\nZdroj a rozsah\nAnalytická geometrie, školní prezentace o 32 snímcích. Umístění bodů: 6–7; ukázkové výpočty: 16–25; \nrovinné tabulky: 21 a 26; šest rovnic: 22; prostor: 27–29; geometrické úlohy: 30; těžnice a těžiště: 31–32. \nTento dokument je nové vysvětlené studijní řešení, nepřebírá fotografie ani obrázky třetích stran a není \nodevzdáním do Moodlu."
+    }
+  ]
+}

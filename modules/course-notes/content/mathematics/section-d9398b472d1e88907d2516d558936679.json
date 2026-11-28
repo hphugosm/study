@@ -1,0 +1,829 @@
+{
+  "subject": "mathematics",
+  "title": "Analytická Geometrie",
+  "language": "cs",
+  "intro": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace.",
+  "lessons": [
+    {
+      "id": "souradnice",
+      "title": "Jak číst a zakreslit souřadnice",
+      "summary": "Rozlišíš pořadí x a y, najdeš počátek a zakreslíš všech šest bodů z prezentace.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "V rovině zapisujeme bod A=[x; y]. První souřadnici čti vodorovně na ose x, druhou svisle na ose y. Počátek O=[0; 0] je průsečík os.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bod [2; 3] získáš posunem o 2 doprava a o 3 nahoru. Záporné x vede doleva, záporné y dolů. Na snímku 6 proto zakreslený bod B=[3; −3].",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Úloha ze snímku 7: A=[1; 3], B=[−4; 2], C=[0; −1], D=[3; −3], E=[2; −1], F=[−2; 1]. A leží vpravo nahoře; B a F vlevo nahoře; D a E vpravo dole; C na záporné části osy y.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 1
+        }
+      ],
+      "solutions": [
+        {
+          "id": "analytic-geometry-complete-practice",
+          "title": "Analytická geometrie — 79 výsledků s vysvětlením",
+          "format": "docx",
+          "sha256": "526a3ac5840010592f8629e7112941cf82d977aa389b0d76981192be5981be9c",
+          "size": 65282,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/526a3ac5840010592f8629e7112941cf82d977aa389b0d76981192be5981be9c.docx",
+          "source_refs": [
+            {
+              "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+              "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+              "page": 1,
+              "locator": "souřadnice všech šesti bodů roviny a jejich zakreslení"
+            },
+            {
+              "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+              "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+              "page": 2,
+              "locator": "všech 15 dvojic v rovině: vzdálenosti a středy"
+            },
+            {
+              "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+              "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+              "page": 3,
+              "locator": "všech šest rovnic neznámé souřadnice"
+            },
+            {
+              "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+              "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+              "page": 4,
+              "locator": "všech 15 dvojic v prostoru: vzdálenosti a středy"
+            },
+            {
+              "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+              "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+              "page": 5,
+              "locator": "čtverec, kružnice a kolinearita"
+            },
+            {
+              "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+              "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+              "page": 6,
+              "locator": "tři těžnice a těžiště trojúhelníku"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vzdalenost-stred",
+      "title": "Vzdálenost a střed v rovině",
+      "summary": "Z pravoúhlého trojúhelníku odvodíš vzdálenost a ze souřadnic vypočteš střed úsečky.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pro A=[x₁; y₁], B=[x₂; y₂] označ Δx=x₂−x₁ a Δy=y₂−y₁. Vodorovná a svislá odvěsna mají délky |Δx| a |Δy|. Z Pythagorovy věty plyne |AB|=√((Δx)²+(Δy)²).",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Příklad A=[−2; 2], B=[3; −3]: Δx=3−(−2)=5, Δy=−3−2=−5. Tedy |AB|=√(25+25)=√50=5√2. Vzdálenost je nezáporná; znaménka rozdílů se po umocnění ztratí.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Střed úsečky určíš průměrem odpovídajících souřadnic: S=[(x₁+x₂)/2; (y₁+y₂)/2]. V příkladu S=[1/2; −1/2]. Pro souřadnice středu sčítej, pro vzdálenost odčítej.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ],
+      "interactive": {
+        "kind": "analytic-geometry",
+        "title": "Vzdálenost a střed úsečky",
+        "defaults": {
+          "mode": "2d",
+          "a": [
+            -2,
+            2
+          ],
+          "b": [
+            3,
+            -3
+          ]
+        },
+        "source_refs": [
+          {
+            "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+            "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+            "page": 2
+          },
+          {
+            "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+            "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+            "page": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "dvojice-rovina",
+      "title": "Jak uspořádat úplný výpočet dvojic",
+      "summary": "Uspořádáš patnáct dvojic šesti bodů a na první dvojici ověříš vzdálenost i střed.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Šest bodů tvoří 6·5/2=15 různých neorientovaných dvojic. AB a BA označují tutéž délku i tentýž střed, proto každou dvojici počítáme jen jednou.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukázka AB: A=[1; 3], B=[−4; 2]. Δx=−5, Δy=−1; |AB|=√26, S_AB=[−3/2; 5/2]. Ostatní dvojice zapisuj v pořadí AB, AC, AD, AE, AF, BC, BD, BE, BF, CD, CE, CF, DE, DF, EF. Úplnou tabulku obsahuje samostatné vzorové řešení.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "neznama-souradnice",
+      "title": "Neznámá souřadnice: i nemožné zadání",
+      "summary": "Vyřešíš šest rovnic vzdálenosti a před výpočtem rozpoznáš zápornou nebo příliš malou délku.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "AB: A=[1; 3], B=[x; 2], |AB|=1. (x−1)²+1=1 ⇒ x=1. Kontrola: body se liší jen o 1 ve svislém směru.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CD: C=[3; 1], D=[x; 5], |CD|=5. (x−3)²+16=25 ⇒ (x−3)²=9 ⇒ x=0 nebo x=6.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "EF: E=[2; y], F=[−2; 1], |EF|=2√5. Důležité je přečíst i odmocninu. 16+(y−1)²=20 ⇒ (y−1)²=4 ⇒ y=−1 nebo y=3.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "GH: G=[x; 1], H=[3; −5], |GH|=−2. Řešení neexistuje: vzdálenost nemůže být záporná. Umocnění by neodstranilo tuto původní podmínku.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "IJ: I=[x; 1], J=[3; −5], |IJ|=0. Řešení neexistuje: rozdíl souřadnic y je 6, takže vzdálenost je nejméně 6. Algebraicky (x−3)²+36=0 nemá reálné řešení.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "KL: K=[−5; y], L=[3; −5], |KL|=10. 64+(y+5)²=100 ⇒ (y+5)²=36 ⇒ y=1 nebo y=−11.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "prostor",
+      "title": "Vzdálenost a střed v prostoru",
+      "summary": "Přidáš souřadnici z a na prostorové dvojici ověříš rozšíření obou rovinných vzorců.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "V prostoru má bod tři souřadnice [x; y; z]. Vzdálenost je |AB|=√((x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²). Střed určuješ po složkách: S=[(x₁+x₂)/2; (y₁+y₂)/2; (z₁+z₂)/2].",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Zadání snímku 29: A=[1; 3; 0], B=[−4; 2; 1], C=[0; −1; −3], D=[3; −3; 2], E=[2; −1; 3], F=[−2; 1; 2].",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukázka AB: rozdíly [−5; −1; 1], takže |AB|=√27=3√3 a S_AB=[−3/2; 5/2; 1/2]. Stejný postup použiješ na dalších čtrnáct dvojic; úplná tabulka je v samostatném vzorovém řešení.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "utvary",
+      "title": "Čtverec, kružnice a tři body na přímce",
+      "summary": "Vyřešíš tři úlohy o čtverci, průměru kružnice a podmínce vzniku trojúhelníku.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Čtverec A=[3; 1], B=[2; 2], C=[3; 3], D=[4; 2]: postupné strany AB, BC, CD, DA mají délku √2. Úhlopříčky AC a BD mají délku 2 a společný střed [3; 2]. Sousední posuny (−1; 1) a (1; 1) jsou kolmé (jeden vede vlevo nahoru, druhý vpravo nahoru pod stejným úhlem). Jde o čtverec s obsahem (√2)²=2.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kružnice: A=[−3; 1], S=[0; −1]. Poloměr r=|SA|=√((−3)²+2²)=√13; průměr d=2√13. Je třeba zdvojnásobit délku, nikoli její druhou mocninu.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Trojice A=[3; 1], B=[2; 3], C=[−1; 9] netvoří trojúhelník. Posuny AB=(−1; 2), BC=(−3; 6)=3·AB mají stejný směr. Také |AB|=√5, |BC|=3√5, |AC|=4√5, takže nastává rovnost místo ostré trojúhelníkové nerovnosti. Body leží na přímce, B mezi A a C.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "teziste",
+      "title": "Těžnice a těžiště trojúhelníku",
+      "summary": "Najdeš středy stran, všechny tři délky těžnic a těžiště zadaného trojúhelníku.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pro A=[−3; −1], B=[5; 1], C=[3; 5] spojuje těžnice vrchol se středem protější strany. S_a=[4; 3], S_b=[0; 2], S_c=[1; 0].",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "t_a=|AS_a|=√(7²+4²)=√65; t_b=|BS_b|=√((−5)²+1²)=√26; t_c=|CS_c|=√((−2)²+(−5)²)=√29.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Těžiště T=[(−3+5+3)/3; (−1+1+5)/3]=[5/3; 5/3]. Na každé těžnici leží ve dvou třetinách cesty od vrcholu ke středu strany. Platí AT:TS_a=BT:TS_b=CT:TS_c=2:1.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kontrola z vrcholu A: A+(2/3)(S_a−A)=[−3; −1]+(2/3)[7; 4]=[5/3; 5/3]. Tentýž bod vyjde z vrcholů B i C.",
+          "source_refs": [
+            {
+              "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+              "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-analytic-1",
+      "front": "Co znamená druhá souřadnice bodu [x; y]?",
+      "back": "Svislou souřadnici y; první souřadnice x je vodorovná.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-2",
+      "front": "Kde leží bod [0; −1]?",
+      "back": "Na ose y, jednu jednotku pod počátkem.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-3",
+      "front": "Jaká je vzdálenost dvou bodů v rovině?",
+      "back": "√((x₂−x₁)²+(y₂−y₁)²).",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-4",
+      "front": "Jak najdeš střed úsečky v rovině?",
+      "back": "S=[(x₁+x₂)/2; (y₁+y₂)/2].",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-5",
+      "front": "Jaká je vzdálenost bodů [−2; 2] a [3; −3]?",
+      "back": "5√2, protože rozdíly souřadnic jsou 5 a −5.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-6",
+      "front": "Kolik různých neorientovaných dvojic tvoří šest bodů?",
+      "back": "15: každou dvojici započítáme právě jednou.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-7",
+      "front": "Proč nemá úloha |GH|=−2 řešení?",
+      "back": "Vzdálenost nemůže být záporná.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-8",
+      "front": "Mohou mít body s rozdílem souřadnic y rovným 6 vzdálenost 0?",
+      "back": "Ne. Jejich vzdálenost je nejméně 6.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-9",
+      "front": "Jak se v prostoru změní vzorec pro vzdálenost?",
+      "back": "Pod odmocninu přibude (z₂−z₁)².",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-10",
+      "front": "Jaký průměr má kružnice s poloměrem √13?",
+      "back": "2√13.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-11",
+      "front": "Co je těžnice trojúhelníku?",
+      "back": "Úsečka z vrcholu do středu protější strany.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "card-analytic-12",
+      "front": "V jakém poměru dělí těžiště těžnici od vrcholu?",
+      "back": "2:1; od vrcholu leží ve dvou třetinách těžnice.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "quiz-analytic-1",
+      "prompt": "Který bod leží na ose y?",
+      "options": [
+        "[0; −1]",
+        "[−1; 0]",
+        "[1; 1]"
+      ],
+      "answer": 0,
+      "explanation": "Na ose y má každý bod x=0.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-2",
+      "prompt": "Jaká je vzdálenost A=[−2; 2], B=[3; −3]?",
+      "options": [
+        "10",
+        "5√2",
+        "√10"
+      ],
+      "answer": 1,
+      "explanation": "Odmocníme 5²+(−5)²=50.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-3",
+      "prompt": "Jaký je střed úsečky A=[−2; 2], B=[3; −3]?",
+      "options": [
+        "[5; −5]",
+        "[−1/2; 1/2]",
+        "[1/2; −1/2]"
+      ],
+      "answer": 2,
+      "explanation": "Souřadnice středu jsou (−2+3)/2 a (2−3)/2.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-4",
+      "prompt": "Kolik dvojic kontroluje úplná tabulka šesti bodů?",
+      "options": [
+        "15",
+        "30",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "AB a BA nejsou dvě různé neorientované dvojice: 6·5/2=15.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-5",
+      "prompt": "A=[1;3], B=[x;2], |AB|=1. Jaké je x?",
+      "options": [
+        "0 nebo 2",
+        "1",
+        "−1"
+      ],
+      "answer": 1,
+      "explanation": "(x−1)²+1=1, tedy x=1.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-6",
+      "prompt": "E=[2;y], F=[−2;1], |EF|=2√5. Jaká jsou y?",
+      "options": [
+        "Pouze 1",
+        "−3 a 5",
+        "−1 a 3"
+      ],
+      "answer": 2,
+      "explanation": "16+(y−1)²=20, tedy y−1=±2.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-7",
+      "prompt": "Co lze říci o požadavku na vzdálenost −2?",
+      "options": [
+        "Nemá řešení",
+        "Vzdálenost je −2 i +2",
+        "Stačí umocnit a přijmout každý výsledek"
+      ],
+      "answer": 0,
+      "explanation": "Původní podmínka nezáporné vzdálenosti se umocněním nezruší.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-8",
+      "prompt": "Jaká je vzdálenost prostorových A=[1;3;0], B=[−4;2;1]?",
+      "options": [
+        "√26",
+        "3√3",
+        "27"
+      ],
+      "answer": 1,
+      "explanation": "Součet čtverců rozdílů je25+1+1=27.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-9",
+      "prompt": "Jaký obsah má čtverec ze snímku30 se stranou √2?",
+      "options": [
+        "√2",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Obsah je druhá mocnina délky strany.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-10",
+      "prompt": "Jak dopadne test trojice [3;1], [2;3], [−1;9]?",
+      "options": [
+        "Netvoří trojúhelník",
+        "Je rovnostranná",
+        "Je pravoúhlá"
+      ],
+      "answer": 0,
+      "explanation": "Posun BC je trojnásobek posunu AB, body jsou kolineární.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-11",
+      "prompt": "Jaká je délka těžnice z A=[−3;−1] do S_a=[4;3]?",
+      "options": [
+        "11",
+        "√65",
+        "65"
+      ],
+      "answer": 1,
+      "explanation": "Rozdíly7a4 dávají√(49+16)=√65.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "quiz-analytic-12",
+      "prompt": "Jaké je těžiště A=[−3;−1],B=[5;1],C=[3;5]?",
+      "options": [
+        "[5;5]",
+        "[1;0]",
+        "[5/3;5/3]"
+      ],
+      "answer": 2,
+      "explanation": "Každou souřadnici získáme součtem tří souřadnic děleným třemi.",
+      "source_refs": [
+        {
+          "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+          "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+          "page": 5
+        }
+      ]
+    }
+  ],
+  "schema": 1,
+  "topic": "section-d9398b472d1e88907d2516d558936679",
+  "sources": [
+    {
+      "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+      "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+      "title": "Analytická geometrie — studijní průvodce",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9.pdf",
+      "extraction_url": "./extracted/5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9.zip"
+    },
+    {
+      "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+      "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+      "title": "Analytická geometrie — vyřešená cvičení",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927.pdf",
+      "extraction_url": "./extracted/18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927.zip"
+    }
+  ]
+}

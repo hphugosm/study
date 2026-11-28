@@ -3320,13 +3320,30 @@ export const courseUnits = [
     "section_order": 3,
     "available": true,
     "listed_current": true,
-    "title": "Nová sekce",
+    "title": "Analytická Geometrie",
     "label": "JU3AB",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma je v kurzu; zveřejněné podklady ani výpisky zatím nejsou k dispozici.",
-    "materials": []
+    "sourceCount": 2,
+    "lessonCount": 7,
+    "questionCount": 12,
+    "description": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace.",
+    "materials": [
+      {
+        "title": "Analytická geometrie — studijní průvodce",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9.pdf",
+        "sourceId": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
+        "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9"
+      },
+      {
+        "title": "Analytická geometrie — vyřešená cvičení",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927.pdf",
+        "sourceId": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
+        "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927"
+      }
+    ],
+    "content_url": "modules/course-notes/content/mathematics/section-d9398b472d1e88907d2516d558936679.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-mathematics-4f8c20eab603d8ad36ce93345bce8fc8",

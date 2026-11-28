@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+  "units": [
+    {
+      "kind": "page",
+      "label": "page 1",
+      "number": 1,
+      "text": "Studilo | Analytická geometrie\n1\nAnalytická geometrie\nSouřadnice, vzdálenosti, středy a těžiště | Studijní průvodce\nJak číst a zakreslit souřadnice\nV rovině zapisujeme bod A=[x; y]. První souřadnici čti vodorovně na ose x, druhou svisle na ose y.\nPočátek O=[0; 0] je průsečík os.\nBod [2; 3] získáš posunem o 2 doprava a o 3 nahoru. Záporné x vede doleva, záporné y dolů. Na\nsnímku 6 proto zakreslený bod B=[3; −3].\nÚloha ze snímku 7: A=[1; 3], B=[−4; 2], C=[0; −1], D=[3; −3], E=[2; −1], F=[−2; 1]. A leží\nvpravo nahoře; B a F vlevo nahoře; D a E vpravo dole; C na záporné části osy y.\n-5\n-5\n-4\n-4\n-3\n-3\n-2\n-2\n-1\n -1\n1\n1\n2\n2\n3\n3\n4\n4\n5\n5\nx\ny\nA\nB\nC\nD\nE\nF\nx nejdřív, y potom\nA=[1; 3]\nB=[−4; 2]\nC=[0; −1]\nD=[3; −3]\nE=[2; −1]\nF=[−2; 1]\n"
+    },
+    {
+      "kind": "page",
+      "label": "page 2",
+      "number": 2,
+      "text": "Studilo | Analytická geometrie\n2\nVzdálenost a střed v rovině\nPro A=[x₁; y₁], B=[x₂; y₂] označ Δx=x₂−x₁ a Δy=y₂−y₁. Vodorovná a svislá odvěsna mají délky |Δx|\na |Δy|. Z Pythagorovy věty plyne |AB|=√((Δx)²+(Δy)²).\nPříklad A=[−2; 2], B=[3; −3]: Δx=3−(−2)=5, Δy=−3−2=−5. Tedy |AB|=√(25+25)=√50=5√2.\nVzdálenost je nezáporná; znaménka rozdílů se po umocnění ztratí.\nStřed úsečky určíš průměrem odpovídajících souřadnic: S=[(x₁+x₂)/2; (y₁+y₂)/2]. V příkladu\nS=[1/2; −1/2]. Pro souřadnice středu sčítej, pro vzdálenost odčítej.\n-5\n-5\n-4\n-4\n-3\n-3\n-2\n-2\n-1\n -1\n1\n1\n2\n2\n3\n3\n4\n4\n5\n5\nx\ny\nA\nB\nS\nA=[−2; 2], B=[3; −3]\nVodorovná odvěsna: 5\nSvislá odvěsna: 5\n|AB|=√(25+25)=5√2\nS=[1/2; −1/2]\nJak uspořádat úplný výpočet dvojic\nŠest bodů tvoří 6·5/2=15 různých neorientovaných dvojic. AB a BA označují tutéž délku i tentýž\nstřed, proto každou dvojici počítáme jen jednou.\nUkázka AB: A=[1; 3], B=[−4; 2]. Δx=−5, Δy=−1; |AB|=√26, S_AB=[−3/2; 5/2]. Ostatní dvojice\nzapisuj v pořadí AB, AC, AD, AE, AF, BC, BD, BE, BF, CD, CE, CF, DE, DF, EF. Úplnou tabulku\nobsahuje samostatné vzorové řešení.\n"
+    },
+    {
+      "kind": "page",
+      "label": "page 3",
+      "number": 3,
+      "text": "Studilo | Analytická geometrie\n3\nNeznámá souřadnice: i nemožné zadání\nAB: A=[1; 3], B=[x; 2], |AB|=1. (x−1)²+1=1 ⇒ x=1. Kontrola: body se liší jen o 1 ve svislém\nsměru.\nCD: C=[3; 1], D=[x; 5], |CD|=5. (x−3)²+16=25 ⇒ (x−3)²=9 ⇒ x=0 nebo x=6.\nEF: E=[2; y], F=[−2; 1], |EF|=2√5. Důležité je přečíst i odmocninu. 16+(y−1)²=20 ⇒ (y−1)²=4 ⇒\ny=−1 nebo y=3.\nGH: G=[x; 1], H=[3; −5], |GH|=−2. Řešení neexistuje: vzdálenost nemůže být záporná. Umocnění\nby neodstranilo tuto původní podmínku.\nIJ: I=[x; 1], J=[3; −5], |IJ|=0. Řešení neexistuje: rozdíl souřadnic y je 6, takže vzdálenost je\nnejméně 6. Algebraicky (x−3)²+36=0 nemá reálné řešení.\nKL: K=[−5; y], L=[3; −5], |KL|=10. 64+(y+5)²=100 ⇒ (y+5)²=36 ⇒ y=1 nebo y=−11.\n"
+    },
+    {
+      "kind": "page",
+      "label": "page 4",
+      "number": 4,
+      "text": "Studilo | Analytická geometrie\n4\nVzdálenost a střed v prostoru\nV prostoru má bod tři souřadnice [x; y; z]. Vzdálenost je |AB|=√((x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²).\nStřed určuješ po složkách: S=[(x₁+x₂)/2; (y₁+y₂)/2; (z₁+z₂)/2].\nZadání snímku 29: A=[1; 3; 0], B=[−4; 2; 1], C=[0; −1; −3], D=[3; −3; 2], E=[2; −1; 3], F=[−2; 1;\n2].\nUkázka AB: rozdíly [−5; −1; 1], takže |AB|=√27=3√3 a S_AB=[−3/2; 5/2; 1/2]. Stejný postup\npoužiješ na dalších čtrnáct dvojic; úplná tabulka je v samostatném vzorovém řešení.\nKontrola výpočtu\nPro součet čtverců používej všechny tři rozdíly. Výslednou odmocninu krátit lze, ale z\nnezáporného součtu nevytvářej zápornou vzdálenost. Při hledání středu zůstávají znaménka\njednotlivých souřadnic zachovaná.\nŠkolní podklad: Analytická geometrie, 32 snímků. Průvodce nově formuluje matematický výklad; nepřebírá mapy,\nfotografie ani kartičky z odbočky o aplikacích. Úplné tabulky řešení příkladů jsou samostatným doplňkem.\n"
+    },
+    {
+      "kind": "page",
+      "label": "page 5",
+      "number": 5,
+      "text": "Studilo | Analytická geometrie\n5\nČtverec, kružnice a tři body na přímce\nČtverec A=[3; 1], B=[2; 2], C=[3; 3], D=[4; 2]: postupné strany AB, BC, CD, DA mají délku √2.\nÚhlopříčky AC a BD mají délku 2 a společný střed [3; 2]. Sousední posuny (−1; 1) a (1; 1) jsou\nkolmé (jeden vede vlevo nahoru, druhý vpravo nahoru pod stejným úhlem). Jde o čtverec s\nobsahem (√2)²=2.\nKružnice: A=[−3; 1], S=[0; −1]. Poloměr r=|SA|=√((−3)²+2²)=√13; průměr d=2√13. Je třeba\nzdvojnásobit délku, nikoli její druhou mocninu.\nTrojice A=[3; 1], B=[2; 3], C=[−1; 9] netvoří trojúhelník. Posuny AB=(−1; 2), BC=(−3; 6)=3·AB\nmají stejný směr. Také |AB|=√5, |BC|=3√5, |AC|=4√5, takže nastává rovnost místo ostré\ntrojúhelníkové nerovnosti. Body leží na přímce, B mezi A a C.\nTěžnice a těžiště trojúhelníku\nPro A=[−3; −1], B=[5; 1], C=[3; 5] spojuje těžnice vrchol se středem protější strany. S_a=[4; 3],\nS_b=[0; 2], S_c=[1; 0].\nt_a=|AS_a|=√(7²+4²)=√65; t_b=|BS_b|=√((−5)²+1²)=√26; t_c=|CS_c|=√((−2)²+(−5)²)=√29.\nTěžiště T=[(−3+5+3)/3; (−1+1+5)/3]=[5/3; 5/3]. Na každé těžnici leží ve dvou třetinách cesty od\nvrcholu ke středu strany. Platí AT:TS_a=BT:TS_b=CT:TS_c=2:1.\nKontrola z vrcholu A: A+(2/3)(S_a−A)=[−3; −1]+(2/3)[7; 4]=[5/3; 5/3]. Tentýž bod vyjde z vrcholů\nB i C.\n"
+    }
+  ]
+}
