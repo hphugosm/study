@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+  "units": [
+    {
+      "kind": "slide",
+      "label": "slide 1",
+      "number": 1,
+      "text": "Computer Networks and LANs\n"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 2",
+      "number": 2,
+      "text": "What’s connected\nHow many different devices are involved when you connect your laptop your home’s Wi-Fi?\nWhat about the computers in the classroom?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 3",
+      "number": 3,
+      "text": "What’s connected\nHow many different devices are involved when you connect your laptop your home’s Wi-Fi?\nWhat about the computers in the classroom?\nPossible answers:\nWi-Fi router, server, internet, switch, other computers\n\nToday we’re going to discover what each of these things (and more) actually do."
+    },
+    {
+      "kind": "slide",
+      "label": "slide 4",
+      "number": 4,
+      "text": "What is a network?\nComputer network - A collection of connected devices that can communicate and share resources.\nNetworks allow devices to: \nWhat?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 5",
+      "number": 5,
+      "text": "What is a network?\nComputer network - A collection of connected devices that can communicate and share resources.\nNetworks allow devices to:\nShare files/printers\nAccess applications/the Internet\nCommunicate with others\nShare storage and other resources "
+    },
+    {
+      "kind": "slide",
+      "label": "slide 6",
+      "number": 6,
+      "text": "Questions\nIs Bluetooth between two phones a network?\nIs the school computer system a network?\nIs the Internet a network?\nYes - although it is a very small personal network.\nYes.\nYes, but more precisely, it is a network of interconnected networks."
+    },
+    {
+      "kind": "slide",
+      "label": "slide 7",
+      "number": 7,
+      "text": "LAN vs. WAN\nLAN\nWAN"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 8",
+      "number": 8,
+      "text": "LAN vs. WAN\nLAN - Local Area Network\nUsually covers a relatively small geographical area\nClassroom\nSchool\nOffice\nHome\nBuilding\nWAN"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 9",
+      "number": 9,
+      "text": "LAN vs. WAN\nLAN\nUsually covers a relatively small geographical area\nClassroom\nSchool\nOffice\nHome\nBuilding\nWAN - Wide Area Network\nConnects networks over larger geographical areas\nCities\nCountries\nContinents"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 10",
+      "number": 10,
+      "text": "LAN vs. WAN\nLAN\nUsually covers a relatively small geographical area\nClassroom\nSchool\nOffice\nHome\nBuilding\nWAN - Wide Area Network\nConnects networks over larger geographical areas\nCities\nCountries\nContinents\nQ: If 20 computers in this classroom are connected to the same switch, which is it?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 11",
+      "number": 11,
+      "text": "Network Hardware\nSwitch\nConnects devices within a network\nRouter\nConnects different networks\nServer\nFile/Web/Print/Game\nWireless access point\nWireless network access\n\n\n\n"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 12",
+      "number": 12,
+      "text": "Network Hardware\nSwitch\nConnects devices within a network\nRouter\nConnects different networks\nServer\nFile/Web/Print/Game\nWireless access point\nWireless network access\n\n\n\n\nWhat’s the difference between a switch and a router?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 13",
+      "number": 13,
+      "text": "Network Hardware\nWhat’s the difference between a switch and a router?\nSwitch = connects devices within a network\nRouter = connects different networks"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 14",
+      "number": 14,
+      "text": "What Does a Switch Actually Do?\nA switch connects devices inside a LAN and sends data toward the correct device.\nA port is a physical socket on the switch where an Ethernet cable is connected.\nSwitches may have 5, 8, 24, 48… ports (each connected device uses one port)\n\nHow does the switch know where to send data?\nDestination MAC → MAC table → correct port \t\t(MAC = Media Access Control)\nExample: Data for Printer → MAC table says Port 4 → send through Port 4\n\nTry it yourself — Windows:\nOpen Command Prompt (CMD) and type:\nipconfig /all\t\t\t\tifconfig en0 | grep ether (macOS)\n\n\nYour computer can have more than one MAC address — for example one for Ethernet and another for Wi-Fi.\n"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 15",
+      "number": 15,
+      "text": "Modem, Router, Switch, Wireless Access Point\n\nModem \nConnects your home or school network to the signal from your ISP = Internet Service Provider\n\nRouter\nConnects different networks. It decides where traffic should go between networks.\n\nSwitch\nConnects wired devices inside the same LAN.\n\nWireless Access Point\nConnects wireless devices to the LAN using Wi-Fi.\u000b\nBut at home:\nYour “Wi-Fi router” is often several devices combined into one box:\n\tRouter + Switch + Wi-Fi Access Point + Firewal"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 16",
+      "number": 16,
+      "text": "Server and Client\nServer\nA computer or system that provides a service or resource to other devices on a network.\nExamples:\nFile server → stores and shares files\nWeb server → sends webpages\nPrint server → manages printers\nGame server → manages the shared game world\u000b\nClient\nA device that requests a service from a server.\u000b\nHow they communicate\nClient → Request → Server\u000bClient ← Response ← Server\u000b\nQ: Can one computer be both a client and a server?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 17",
+      "number": 17,
+      "text": "Firewall — The Network Gatekeeper\nA firewall controls which network communication is allowed to pass.\nIt checks network traffic and applies rules\u000b\nExample: You open a website:\nYour computer sends a request → the website sends data back → allowed\nAn unknown device on the Internet tries to connect to your computer: The firewall may block the connection\n\nWhere can a firewall be?\nbuilt into your router\ninstalled as software on a computer\na separate network device in larger networks\n\nRouter vs Firewall\nRouter → connects different networks\u000bFirewall → controls what communication is allowed between them\n\nA firewall does not simply block everything — it follows a set of rules.\nQ: Would you want your school firewall to allow every connection from the Internet into the school network? Why not?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 18",
+      "number": 18,
+      "text": "What Protects a Network?\nNetwork security uses several layers — not just one device.\nFirewall: Controls which network communication is allowed or blocked.\nWi-Fi Security (WPA2 / WPA3) encrypts wireless communication.\nWithout encryption, nearby attackers could try to intercept Wi-Fi traffic.\nPasswords & Accounts control who is allowed to access:\ncomputers\nservers\nshared files\nnetwork services\nAntivirus: Detects and removes malicious software on a device.\nVPN: Creates an encrypted connection between your device and another network or VPN server.\u000b\nFirewall vs Antivirus\nFirewall → protects network communication\u000bAntivirus → protects the device from malicious software\n\nQuestion\nIf a computer has antivirus, does it still need a firewall?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 19",
+      "number": 19,
+      "text": "The Great Firewall of China\nA real-world example of firewall-like filtering on a huge scale\n\nChina operates a large system often called the Great Firewall.\nIt can:\nblock websites and online services\nfilter certain content or keywords\ninterfere with DNS requests\ninspect network traffic\nrestrict some VPN services\n\nExamples of services that have been blocked: major foreign news, social-media, and search platforms.\nHow is it different from a normal firewall?\nNormal firewall: Mainly protects a device or network from unwanted traffic\nGreat Firewall: Operates at a national scale and is also used to control which online information and services are accessible\n\nQ: Can the same technology be used both for security and for controlling access to information?\n"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 20",
+      "number": 20,
+      "text": "VPN (Virtual Private Network) - An Encrypted Tunnel\nA VPN creates an encrypted connection between your device and a VPN server.\n\nWithout VPN: Your device → Internet\nWith VPN: Your device →  Encrypted tunnel → VPN server → Internet\n\nWhy use a VPN?\nprotect communication on an untrusted network\nconnect securely to a school/company network from outside\nwebsites see the VPN server’s Internet address instead of your normal one\n\nImportant:\nVPN does not mean complete anonymity.\nA VPN protects the connection, but websites and the VPN provider may still know information about you.\n\nQ: Why might someone use a VPN on public airport Wi-Fi?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 21",
+      "number": 21,
+      "text": "Wired vs. Wireless\nWired\nEthernet cable\nPhysical connection\nUsually stable\nRequires cable\nCommon for desktop computers\nWireless\nWi-Fi\nRadio connection\nCan be affected by interference\nMore mobile\nCommon for phones/laptops\nWhy might a school use both?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 22",
+      "number": 22,
+      "text": "Wired vs. Wireless\nWired\nEthernet cable\nPhysical connection\nUsually stable\nRequires cable\nCommon for desktop computers\nWireless\nWi-Fi\nRadio connection\nCan be affected by interference\nMore mobile\nCommon for phones/laptops\nDesktop computers don’t have to move\nTeachers need mobile access\nWire connections can provide reliable connections\nWireless is convenient\nOther reasons?"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 23",
+      "number": 23,
+      "text": "Activity - Build a network\nIn pairs, Draw and label a network diagram\nACGA Network\n2 classrooms - 25 computers in each, hardwired\n25 teacher’s laptops, connected wirelessly\n10 printers, some wireless, others hardwired\nInternet connection"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 24",
+      "number": 24,
+      "text": "Possible Solution\n"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 25",
+      "number": 25,
+      "text": "Possible Solution"
+    },
+    {
+      "kind": "slide",
+      "label": "slide 26",
+      "number": 26,
+      "text": "Key Vocabulary"
+    }
+  ]
+}

@@ -2258,11 +2258,28 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Počítačové sítě a Internet",
     "label": "JU3AB",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma je v kurzu; zveřejněné podklady ani výpisky zatím nejsou k dispozici.",
-    "materials": []
+    "sourceCount": 2,
+    "lessonCount": 17,
+    "questionCount": 26,
+    "description": "Od místní sítě a síťových zařízení k paketům, adresám a cestám Internetem. Obsahuje vyřešený návrh školní LAN, původní schémata, interaktivní modely a opravy technických zjednodušení podkladů.",
+    "materials": [
+      {
+        "title": "Computer Networks and LANs — očištěná studijní kopie",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6.pptx",
+        "sourceId": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+        "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6"
+      },
+      {
+        "title": "Pakety a IP adresy — ověřený studijní průvodce",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.pdf",
+        "sourceId": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+        "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f"
+      }
+    ],
+    "content_url": "modules/course-notes/content/informatics/section-394b78fad40eff6696e9d17f728f4e2d.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-informatics-82e53b49c1573ef83a670137e16fb3d3",
