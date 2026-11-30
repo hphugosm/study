@@ -39,3 +39,34 @@ Spusť `npm run check`, `npm test` a `npm run build`. Zaměřené prohlížečov
 Záznam vyžaduje přesné `assignmentId`, `version`, předmět a téma, `scope: attachment-study-preparation`, výslovnou kontrolu, datum, popis rozsahu, konkrétní schválené `source_refs` a soubory s kanonickými adresami, SHA a velikostí. Změna verze zadání starou přípravu skryje. Soubory musí existovat a projít nezávislou kontrolou i ověřením Release; samotný záznam publikaci neprovádí. U domácího pokusu ponech vlastní předpoklad, pozorování a závěr uživateli, teoretická očekávání označ odděleně. Dokončení celého úkolu do redakční fronty nezapisuj.
 
 Je-li stejný soubor připojen i v `lesson.solutions`, označ jej `preparation: true`. Výpisky jej pak zobrazí jako studijní přípravu ke stažení; běžná dokončená řešení si zachovají původní označení.
+
+### Answers in the original assignment
+
+Reviewed records may declare `language: "cs"` or `"en"` and an `items` array. Each
+item has a unique lowercase slug `id`, plain-text `prompt` and `answer`, optional
+plain-text `explanation`, and nonempty `source_refs` matching the record's exact
+reviewed source IDs and SHA-256 versions. HTML, unknown item fields, duplicate IDs,
+empty answers and foreign sources fail validation. Items are ordered as supplied.
+
+The task panel shows each original question immediately followed by its model
+answer and explanation. The full teacher instructions remain available in the
+collapsed original-assignment panel, and completed downloads remain available.
+When items exist, the older separate text solution is not repeated. Records without
+items retain their existing presentation. Student content receives the declared
+HTML language and English answer labels for `en`; calendar and application controls
+remain Czech. An English subject's actual prompts, answers and downloads must be
+reviewed in English; setting the language field alone does not translate them.
+
+### Language policy enforced offline
+
+`src/content-language.js` requires explicitly reviewed English content for exact
+subject IDs `area-studies`, `american-literature`, `law`, `sociology`, `grammar`,
+and `writing`. The last two are future policy entries, not invented courses or
+aliases. Authored readers are checked during catalog generation and source
+verification; reviewed assignments are checked when rendered. Both build and
+project checks compare every canonical assignment/preparation record with the
+browser registry, including historical versions absent from the current feed.
+For these subjects missing language metadata or `cs` fails the check. Other
+subjects may omit it. Original quotations and the original bilingual Law
+vocabulary remain valid; no ASCII or word-based language detection is used.
+The Czech calendar, settings and navigation remain application controls.

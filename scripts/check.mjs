@@ -1,3 +1,4 @@
+import {checkAssignmentLanguages} from './check-content-language.mjs';
 import { readdir,readFile,access } from 'node:fs/promises';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -5,6 +6,7 @@ import assert from 'node:assert/strict';
 import {subjects,units,events,eventTypes} from '../src/data.js';
 import {approvedReleaseURL} from '../modules/moodle-sync/catalog.js';
 async function walk(dir){const result=[];for(const entry of await readdir(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(['.git','node_modules','dist','test-results','playwright-report'].includes(entry.name))continue;if(entry.isDirectory())result.push(...await walk(file));else result.push(file);}return result;}
+await checkAssignmentLanguages();
 const files=await walk('.');
 let checked=0;
 for(const file of files.filter(file=>/\.(js|mjs|cjs)$/.test(file))){

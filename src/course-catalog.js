@@ -717,11 +717,11 @@ export const courseUnits = [
     "description": "Propoj strukturní vzorce lipidů s jejich vlastnostmi, membránami a metabolismem. Procvičíš rozdíl mezi mastnou kyselinou a triacylglycerolem, vznik mýdla i rozlišení syntézy a odbourávání mastných kyselin.",
     "materials": [
       {
-        "title": "Lipidy pracovní list 2020.docx",
+        "title": "Lipidy — původní pracovní list (očištěná studijní kopie)",
         "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431.docx",
-        "sourceId": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-        "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431"
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.docx",
+        "sourceId": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+        "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
       },
       {
         "title": "Pracovní list lipidy vzorce zjednodušené 2021.docx",
@@ -2736,20 +2736,27 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Unit 3.1 - International Law and Courts",
     "label": "JU3",
-    "sourceCount": 2,
+    "sourceCount": 3,
     "lessonCount": 11,
     "questionCount": 13,
-    "description": "Základní pojmy mezinárodního práva, jeho prameny a rozlišení ICJ a ICC s českým vysvětlením anglické slovní zásoby.",
+    "description": "Key concepts and sources of international law, with an explanation of legal vocabulary and the differences between the ICJ and the ICC.",
     "materials": [
       {
-        "title": "International Law and Courts — studijní průvodce",
+        "title": "International Law and Courts — English study guide",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d.pdf",
+        "sourceId": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
+        "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
+      },
+      {
+        "title": "International Law and Courts — Czech supplementary guide",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389.pdf",
         "sourceId": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
         "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
       },
       {
-        "title": "ICC and ICJ — pracovní list (studijní kopie)",
+        "title": "ICC and ICJ — worksheet (study copy)",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1.docx",
         "sourceId": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",

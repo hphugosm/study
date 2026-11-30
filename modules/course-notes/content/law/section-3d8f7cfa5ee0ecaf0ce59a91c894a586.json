@@ -1,347 +1,347 @@
 {
   "flashcards": [
     {
-      "back": "Způsobilost mít práva a povinnosti podle mezinárodního práva.",
-      "front": "Co znamená international legal personality?",
+      "back": "The capacity to have rights and obligations under international law.",
+      "front": "What does international legal personality mean?",
       "id": "card-intl-personality",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Svrchovanost; v základním modelu ji spojuj s postavením státu.",
-      "front": "Jak přeložíš sovereignty?",
+      "back": "Supreme authority; in the introductory model, associate it with the status of a state.",
+      "front": "What does sovereignty mean?",
       "id": "card-intl-sovereignty",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Subjektivitu a pravomoci vymezené jejími funkcemi a právním rámcem.",
-      "front": "Co vystihuje functional personality mezinárodní organizace?",
+      "back": "Personality and powers defined by its functions and legal framework.",
+      "front": "What does an international organization’s functional personality describe?",
       "id": "card-intl-io",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Non-governmental organization, nevládní organizace.",
-      "front": "Co znamená NGO?",
+      "back": "Non-governmental organization.",
+      "front": "What does NGO stand for?",
       "id": "card-intl-ngo",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Mezinárodní smlouvy, mezinárodní obyčej a obecné právní zásady.",
-      "front": "Jaké tři základní prameny rozlišuje přehled?",
+      "back": "International treaties, international custom and general principles of law.",
+      "front": "Which three basic sources does the overview distinguish?",
       "id": "card-intl-sources",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Obecnou praxi a její přijímání jako práva, opinio juris.",
-      "front": "Jaké dvě složky sleduješ u obyčeje?",
+      "back": "General practice and its acceptance as law: opinio juris.",
+      "front": "Which two elements identify international custom?",
       "id": "card-intl-custom",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Kodifikaci; smlouva může písemně zachytit obyčejové pravidlo.",
-      "front": "Co znamená codification?",
+      "back": "Putting rules into written form; a treaty may set out an existing customary rule.",
+      "front": "What does codification mean?",
       "id": "card-intl-codification",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Od kogentní normy není dovolena odchylka.",
-      "front": "Co je klíčové u jus cogens?",
+      "back": "No derogation from a peremptory norm is permitted.",
+      "front": "What is the key feature of jus cogens?",
       "id": "card-intl-cogens",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Vnitrostátní začlenění mezinárodního pravidla.",
-      "front": "Co zdůrazňuje dualistický model?",
+      "back": "The domestic incorporation of an international rule.",
+      "front": "What does the dualist model emphasize?",
       "id": "card-intl-dualism",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 3,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Státy; musí existovat příslušný jurisdikční základ.",
-      "front": "Kdo jsou strany sporného řízení u ICJ?",
+      "back": "States; an appropriate basis of jurisdiction must exist.",
+      "front": "Who are the parties in contentious proceedings before the ICJ?",
       "id": "card-intl-icj",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Poradní posudek; odliš jej od rozsudku zavazujícího strany konkrétního sporu.",
-      "front": "Co je advisory opinion?",
+      "back": "An opinion on a legal question; distinguish it from a judgment binding the parties to a particular dispute.",
+      "front": "What is an advisory opinion?",
       "id": "card-intl-advisory",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Trestní odpovědností jednotlivců.",
-      "front": "Čí trestní odpovědností se zabývá ICC?",
+      "back": "The criminal responsibility of individuals.",
+      "front": "Whose criminal responsibility does the ICC address?",
       "id": "card-intl-icc",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Komplementaritu: ICC doplňuje vnitrostátní trestní soudnictví.",
-      "front": "Co znamená complementarity?",
+      "back": "The ICC complements national criminal jurisdictions.",
+      "front": "What does complementarity mean?",
       "id": "card-intl-complementarity",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Ne; oba soudy sídlí v Haagu.",
-      "front": "Lze odlišit ICJ a ICC pouze podle sídla?",
+      "back": "No; both courts are seated in The Hague.",
+      "front": "Can the ICJ and ICC be distinguished solely by their location?",
       "id": "card-intl-hague",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
-      "back": "Na kolizi self-executing treaty a federálního zákona ve vnitrostátním právu USA; použije se pozdější norma.",
-      "front": "Na jaký druh kolize se v tomto přehledu vztahuje americké later-in-time rule?",
+      "back": "A conflict between a self-executing treaty and a federal statute in US domestic law; the later rule applies.",
+      "front": "What type of conflict does the US later-in-time rule address in this overview?",
       "id": "card-intl-later-in-time",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 3,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     }
   ],
-  "intro": "Základní pojmy mezinárodního práva, jeho prameny a rozlišení ICJ a ICC s českým vysvětlením anglické slovní zásoby.",
-  "language": "cs",
+  "intro": "Key concepts and sources of international law, with an explanation of legal vocabulary and the differences between the ICJ and the ICC.",
+  "language": "en",
   "lessons": [
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "International law označuje mezinárodní právo. International community je mezinárodní společenství, nikoli vláda jednoho státu.",
+          "text": "International law governs international legal relations. The international community is not the government of a single state.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Subject of international law je subjekt, kterému mohou náležet práva a povinnosti podle mezinárodního práva. Tato způsobilost se označuje international legal personality neboli mezinárodněprávní subjektivita.",
+          "text": "A subject of international law is an entity capable of holding rights and obligations under international law. This capacity is called international legal personality.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Podklad odlišuje subjects od objects: například území a přírodní zdroje jsou v tomto úvodním rozlišení předmětem práv a povinností, nikoli zaměnitelným názvem pro jejich nositele.",
+          "text": "The source distinguishes subjects from objects: in this introductory distinction, territory and natural resources are objects of rights and obligations, rather than alternative names for their holders.",
           "type": "paragraph"
         }
       ],
       "id": "international-personality",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Rozlišíš subjekt práva od předmětu práv a povinností a vysvětlíš international legal personality.",
-      "title": "Mezinárodní společenství a právní subjektivita"
+      "summary": "Distinguish a subject of law from the object of rights and obligations, and explain international legal personality.",
+      "title": "The international community and legal personality"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Prezentace pro základní model státu uvádí territory, population, government a sovereignty: území, obyvatelstvo, vládu a svrchovanost.",
+          "text": "The presentation identifies territory, population, government and sovereignty as features of its introductory model of a state.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Sovereignty znamená svrchovanost. Rovnost států v mezinárodních vztazích je právní princip, nikoli tvrzení, že mají stejnou rozlohu nebo politický vliv.",
+          "text": "Sovereignty means supreme authority. The equality of states in international relations is a legal principle, not a claim that states have the same area or political influence.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Horizontal relations popisují vztahy mezi svrchovanými státy. Při srovnání s vertical relations uvnitř státu sleduj, kdo má vůči komu pravomoc, ne pouze velikost území.",
+          "text": "Horizontal relations describe relations between sovereign states. When comparing them with vertical relations within a state, consider who has authority over whom, rather than simply the size of the territory.",
           "type": "paragraph"
         }
       ],
       "id": "states-sovereignty",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Propojíš území, obyvatelstvo, vládu a svrchovanost s učebním modelem státu a vztahy mezi státy.",
-      "title": "Stát a svrchovanost"
+      "summary": "Connect territory, population, government and sovereignty with the introductory model of a state and relations between states.",
+      "title": "States and sovereignty"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "International organization zde znamená mezivládní organizaci vytvořenou státy a upravenou mezinárodním právem. Její pravomoci se vztahují k přiděleným funkcím a zakládajícímu právnímu rámci.",
+          "text": "Here, an international organization means an intergovernmental organization created by states and governed by international law. Its powers relate to its assigned functions and founding legal framework.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Functional personality označuje funkčně vymezenou subjektivitu organizace. Nemůžeš z názvu organizace odvodit neomezenou pravomoc vytvářet pravidla pro cokoli.",
+          "text": "Functional personality describes an organization’s functionally defined legal personality. An organization’s name does not imply unlimited power to make rules on any subject.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Individual je jednotlivec, natural person fyzická osoba a legal person právnická osoba. Jednotlivci mohou mít mezinárodně chráněná práva i povinnosti, například ve vztahu k mezinárodním zločinům.",
+          "text": "An individual is a human being, also called a natural person; a legal person is a legally recognized entity. Individuals may have internationally protected rights and obligations, for example in relation to international crimes.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 1,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "NGO je non-governmental organization, tedy nevládní organizace. Odliš ji od mezivládní organizace; podobná zkratka sama neznamená stejné právní postavení.",
+          "text": "NGO stands for non-governmental organization. Distinguish it from an intergovernmental organization; similar abbreviations do not establish the same legal status.",
           "type": "paragraph"
         }
       ],
       "comparison": {
         "columns": [
-          "Stát",
-          "Mezivládní organizace",
-          "Jednotlivec"
+          "State",
+          "Intergovernmental organization",
+          "Individual"
         ],
         "rows": [
           {
-            "label": "Co sledovat",
+            "label": "What to examine",
             "values": [
-              "Svrchovanost a postavení státu",
-              "Přidělené funkce a zakládající pravidla",
-              "Konkrétní práva a povinnosti"
+              "Sovereignty and state status",
+              "Assigned functions and founding rules",
+              "Specific rights and obligations"
             ]
           },
           {
-            "label": "Anglický pojem",
+            "label": "Key terms",
             "values": [
               "State; sovereignty",
               "International organization; functional personality",
@@ -353,112 +353,112 @@
       "id": "organizations-persons",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Porovnáš státy, mezivládní organizace a jednotlivce podle rozsahu subjektivity a přidělených pravomocí.",
-      "title": "Organizace a jednotlivci"
+      "summary": "Compare states, intergovernmental organizations and individuals in terms of their legal personality and assigned powers.",
+      "title": "Organizations and individuals"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Základní přehled rozlišuje international treaties, international custom a general principles of law: mezinárodní smlouvy, mezinárodní obyčej a obecné právní zásady.",
+          "text": "The introductory overview distinguishes international treaties, international custom and general principles of law.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Judicial decisions a writings of scholars jsou soudní rozhodnutí a odborná literatura. V přehledu slouží jako podpůrné prostředky pro zjišťování právních pravidel.",
+          "text": "Judicial decisions and scholarly writings serve in the overview as subsidiary means for determining legal rules.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Pramen práva a prostředek, který pomáhá jeho obsah rozpoznat, nejsou dvě jména téže kategorie. Tento rozdíl si zachovej při třídění příkladů.",
+          "text": "A source of law and a means of identifying its content are different categories. Keep this distinction when classifying examples.",
           "type": "paragraph"
         }
       ],
       "id": "sources",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Odlišíš smlouvy, obyčej a obecné právní zásady od podpůrného využití rozhodnutí a odborné literatury.",
-      "title": "Prameny mezinárodního práva"
+      "summary": "Distinguish treaties, custom and general principles of law from the subsidiary use of judicial decisions and scholarly writings.",
+      "title": "Sources of international law"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "U customary international law sleduj dvě složky: obecnou praxi a její přijímání jako práva, tedy opinio juris. Samotný opakovaný zvyk ještě nevysvětluje, proč jde o právní pravidlo.",
+          "text": "Customary international law has two elements: general practice and its acceptance as law, or opinio juris. Repeated behaviour alone does not explain why it constitutes a legal rule.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Treaty je mezinárodní smlouva. Ve srovnání s obyčejem je důležité výslovné přijetí smluvních závazků příslušnými stranami.",
+          "text": "A treaty is an international agreement. Compared with custom, the express acceptance of treaty obligations by the relevant parties is important.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Codification je kodifikace: smlouva může písemně zachytit pravidlo, které již známe z obyčeje. To neznamená, že smlouva a obyčej mají totožný způsob vzniku.",
+          "text": "Codification means putting rules into written form: a treaty may set out a rule already recognized as custom. This does not mean that treaties and custom arise in the same way.",
           "type": "paragraph"
         }
       ],
       "comparison": {
         "columns": [
-          "Obyčej",
-          "Smlouva"
+          "Custom",
+          "Treaty"
         ],
         "rows": [
           {
-            "label": "Jak jej rozpoznat",
+            "label": "How to identify it",
             "values": [
-              "Obecná praxe přijímaná jako právo",
-              "Výslovně přijaté smluvní závazky"
+              "General practice accepted as law",
+              "Expressly accepted treaty obligations"
             ]
           },
           {
-            "label": "Anglický pojem",
+            "label": "Key terms",
             "values": [
               "Custom; opinio juris",
               "Treaty; consent"
@@ -469,108 +469,108 @@
       "id": "custom-treaties",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Spojíš státní praxi s opinio juris a rozlišíš obyčejové pravidlo od výslovně přijaté smlouvy.",
-      "title": "Obyčej a smlouva"
+      "summary": "Connect state practice with opinio juris and distinguish a customary rule from an expressly accepted treaty.",
+      "title": "Custom and treaties"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Jus cogens označuje kogentní normy obecného mezinárodního práva, od nichž není dovoleno se odchýlit. Klíčový výraz je no derogation: nepřípustnost odchylky.",
+          "text": "Jus cogens refers to peremptory norms of general international law from which no derogation is permitted. The key phrase is no derogation.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Prezentace mezi příklady uvádí zákaz mučení, otroctví a genocidy. Důležité je pravidlo, že pouhá dohoda států nečiní rozpor s takovou normou platným.",
+          "text": "The presentation gives the prohibitions of torture, slavery and genocide as examples. The important rule is that agreement between states alone cannot make a conflict with such a norm valid.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 2,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Při opakování odděl souhlas se smlouvou od otázky, zda její obsah může právně obstát.",
+          "text": "When revising, distinguish consent to a treaty from the question of whether its content can be legally valid.",
           "type": "paragraph"
         }
       ],
       "id": "jus-cogens",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Vysvětlíš kogentní pravidlo a proč smluvní dohoda sama neumožňuje odchylku od takové normy.",
-      "title": "Jus cogens jako mez smluvní volnosti"
+      "summary": "Explain peremptory rules and why a treaty agreement alone cannot permit derogation from such a norm.",
+      "title": "Jus cogens as a limit on treaty-making"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 3,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "International law a domestic law mají rozdílné prameny, instituce i mechanismy prosazování. Mezinárodní právo není prostým součtem právních řádů jednotlivých států.",
+          "text": "International and domestic law have different sources, institutions and enforcement mechanisms. International law is not simply the sum of individual states’ legal systems.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 3,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Monism a dualism jsou dva učební modely jejich vztahu. Monistický model zdůrazňuje propojení obou rovin; dualistický model potřebu vnitrostátního začlenění mezinárodního pravidla.",
+          "text": "Monism and dualism are two teaching models of their relationship. The monist model emphasizes the connection between the two levels; the dualist model emphasizes the need to incorporate an international rule into domestic law.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 3,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Podklad upozorňuje, že skutečné systémy mohou mít smíšené rysy. Ze zkratky monistický nebo dualistický proto nevyvozuj bez dalšího přesnou použitelnost každé konkrétní smlouvy.",
+          "text": "The source notes that actual systems may have mixed features. A system’s description as monist or dualist does not, by itself, establish the precise applicability of every particular treaty.",
           "type": "paragraph"
         }
       ],
       "comparison": {
         "columns": [
-          "Monistický model",
-          "Dualistický model"
+          "Monist model",
+          "Dualist model"
         ],
         "rows": [
           {
-            "label": "Hlavní učební důraz",
+            "label": "Main teaching emphasis",
             "values": [
-              "Propojení mezinárodního a vnitrostátního práva",
-              "Vnitrostátní začlenění mezinárodního pravidla"
+              "Connection between international and domestic law",
+              "Domestic incorporation of an international rule"
             ]
           }
         ]
@@ -578,199 +578,199 @@
       "id": "domestic-law",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 3,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Porovnáš monismus a dualismus jako modely vztahu mezinárodního a vnitrostátního práva.",
-      "title": "Mezinárodní a vnitrostátní právo"
+      "summary": "Compare monism and dualism as models of the relationship between international and domestic law.",
+      "title": "International and domestic law"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 3,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "U amerických Article II treaties prezident postupuje se souhlasem nejméně dvou třetin přítomných senátorů. Tento treaty-making process nezaměňuj za běžné přijetí zákona oběma komorami Kongresu.",
+          "text": "For US Article II treaties, the President acts with the consent of at least two thirds of the Senators present. Do not confuse this treaty-making process with ordinary legislation passed by both houses of Congress.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 3,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Later-in-time rule označuje při kolizi self-executing treaty a federálního zákona uplatnění pozdější normy ve vnitrostátním právu USA. Self-executing zde znamená ustanovení s přímým vnitrostátním účinkem; nejde automaticky o každou smlouvu.",
+          "text": "When a self-executing treaty conflicts with a federal statute, the later-in-time rule applies the later rule in US domestic law. Here, self-executing means a provision with direct domestic effect; it does not automatically describe every treaty.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 3,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Vnitrostátní účinek a mezinárodní závazek jsou odlišné otázky. Pravidlo pozdější normy samo nevysvětluje, zda stát splnil mezinárodní smluvní povinnost.",
+          "text": "Domestic effect and an international obligation are separate questions. The later-in-time rule alone does not establish whether a state has complied with its international treaty obligation.",
           "type": "paragraph"
         }
       ],
       "id": "us-treaties",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 3,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Odlišíš souhlas Senátu se smlouvou od přijetí zákona a vysvětlíš omezený význam later-in-time rule.",
-      "title": "Smlouvy ve vnitrostátním právu USA"
+      "summary": "Distinguish Senate consent to a treaty from passing a statute, and explain the limited scope of the later-in-time rule.",
+      "title": "Treaties in US domestic law"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "International Court of Justice, ICJ, je Mezinárodní soudní dvůr, hlavní soudní orgán OSN se sídlem v Haagu. V contentious cases, tedy sporném řízení, jsou stranami státy.",
+          "text": "The International Court of Justice (ICJ) is the principal judicial organ of the United Nations, seated in The Hague. States are the parties in contentious cases.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Pravomoc ve sporném řízení vyžaduje příslušný jurisdikční základ založený na souhlasu států. Souhlas může být vyjádřen různými právními způsoby; pouhé tvrzení žalobce nestačí.",
+          "text": "Jurisdiction in contentious proceedings requires an appropriate basis grounded in state consent. Consent can be expressed through different legal means; an applicant’s assertion alone is insufficient.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Advisory opinion je poradní posudek k právní otázce na žádost oprávněného orgánu nebo organizace. Takové posudky jsou zpravidla právně nezávazné.",
+          "text": "An advisory opinion addresses a legal question at the request of an authorized organ or organization. Such opinions are generally not legally binding.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Rozsudek ve sporném řízení naopak zavazuje strany v daném případu. Nezaměňuj jeho účinek s obecnou charakteristikou poradních posudků.",
+          "text": "A judgment in contentious proceedings, by contrast, binds the parties in that particular case. Do not confuse its effect with the general character of advisory opinions.",
           "type": "paragraph"
         }
       ],
       "id": "icj",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Rozlišíš spory mezi státy a poradní posudky a spojíš pravomoc ICJ se souhlasem států.",
-      "title": "ICJ neboli Mezinárodní soudní dvůr"
+      "summary": "Distinguish disputes between states from advisory opinions, and connect ICJ jurisdiction with state consent.",
+      "title": "ICJ: International Court of Justice"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "International Criminal Court, ICC, je Mezinárodní trestní soud. Zabývá se trestní odpovědností jednotlivců za zločiny vymezené Římským statutem; jeho sídlem je Haag.",
+          "text": "The International Criminal Court (ICC) addresses the criminal responsibility of individuals for crimes defined in the Rome Statute. Its seat is in The Hague.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Rome Statute zahrnuje genocide, crimes against humanity, war crimes a crime of aggression: genocidu, zločiny proti lidskosti, válečné zločiny a zločin agrese. U agrese platí zvláštní podmínky výkonu jurisdikce.",
+          "text": "The Rome Statute covers genocide, crimes against humanity, war crimes and the crime of aggression. Special conditions govern the exercise of jurisdiction over aggression.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Complementarity znamená komplementaritu: ICC doplňuje vnitrostátní trestní soudnictví. Posuzuje se mimo jiné skutečné vnitrostátní vyšetřování nebo stíhání; zároveň musí existovat příslušná jurisdikce ICC.",
+          "text": "Complementarity means that the ICC complements national criminal jurisdictions. Genuine national investigations or prosecutions are among the matters considered; an appropriate basis of ICC jurisdiction must also exist.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "ICC není hlavním soudním orgánem OSN. Jeho smluvní rámec zahrnuje Assembly of States Parties, Shromáždění smluvních stran; nezávislost soudu neznamená neexistenci tohoto institucionálního rámce.",
+          "text": "The ICC is not the principal judicial organ of the United Nations. Its treaty framework includes the Assembly of States Parties; judicial independence does not mean that this institutional framework does not exist.",
           "type": "paragraph"
         }
       ],
       "id": "icc",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Propojíš trestní odpovědnost jednotlivce s jurisdikcí ICC a principem komplementarity.",
-      "title": "ICC neboli Mezinárodní trestní soud"
+      "summary": "Connect individual criminal responsibility with ICC jurisdiction and the principle of complementarity.",
+      "title": "ICC: International Criminal Court"
     },
     {
       "blocks": [
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Při rozhodování nejdřív urči, kdo před soudem vystupuje a co se řeší. Mezinárodní trestní odpovědnost jednotlivce a právní spor mezi státy jsou různé typy řízení.",
+          "text": "First identify who appears before the court and what the case concerns. Individual international criminal responsibility and a legal dispute between states are different types of proceedings.",
           "type": "paragraph"
         },
         {
           "source_refs": [
             {
-              "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+              "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
               "page": 4,
-              "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+              "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
             }
           ],
-          "text": "Sídlo v Haagu není rozlišovací znak, protože jej mají oba soudy. U modelového případu se po určení typu soudu musí zvlášť posoudit jurisdikce.",
+          "text": "A seat in The Hague does not distinguish the courts, because both are based there. In a hypothetical case, jurisdiction must be assessed separately after identifying the type of court.",
           "type": "paragraph"
         }
       ],
@@ -781,38 +781,38 @@
         ],
         "rows": [
           {
-            "label": "Celý název",
+            "label": "Full name",
             "values": [
               "International Court of Justice",
               "International Criminal Court"
             ]
           },
           {
-            "label": "Základní rozlišení",
+            "label": "Basic distinction",
             "values": [
-              "Sporné řízení mezi státy; také poradní posudky",
-              "Trestní odpovědnost jednotlivců"
+              "Contentious proceedings between states; also advisory opinions",
+              "Individual criminal responsibility"
             ]
           },
           {
-            "label": "Institucionální rámec",
+            "label": "Institutional framework",
             "values": [
-              "Hlavní soudní orgán OSN",
-              "Soud zřízený Římským statutem"
+              "Principal judicial organ of the UN",
+              "Court established by the Rome Statute"
             ]
           },
           {
-            "label": "Sídlo",
+            "label": "Seat",
             "values": [
-              "Haag",
-              "Haag"
+              "The Hague",
+              "The Hague"
             ]
           },
           {
-            "label": "Co ještě ověřit",
+            "label": "What else to verify",
             "values": [
-              "Jurisdikční základ a podmínky konkrétního řízení",
-              "Jurisdikci a přípustnost včetně komplementarity"
+              "The basis of jurisdiction and the conditions for the particular proceedings",
+              "Jurisdiction and admissibility, including complementarity"
             ]
           }
         ]
@@ -820,307 +820,307 @@
       "id": "court-comparison",
       "solutions": [
         {
-          "format": "docx",
           "id": "icc-icj-explained-study-answers",
-          "sha256": "37a3bbe05ce1034a3a2aefd63af601fa37fe9486d637a4ee7b6015d266c07a1c",
-          "size": 39723,
+          "title": "ICC and ICJ — completed original worksheet",
+          "format": "docx",
+          "sha256": "496870e74af9f2d87b2190a3b9212bb695e93ba1dd154480068f4d31c5d9fbca",
+          "size": 72094,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/496870e74af9f2d87b2190a3b9212bb695e93ba1dd154480068f4d31c5d9fbca.docx",
           "source_refs": [
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 1",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 1"
             },
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 2",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 2"
             },
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 3",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 3"
             },
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 4",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 4"
             },
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 5",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 5"
             },
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 6",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 6"
             },
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 7",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 7"
             },
             {
               "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-              "locator": "worksheet question 8",
+              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
               "page": 1,
-              "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+              "locator": "worksheet question 8"
             }
-          ],
-          "title": "ICC and ICJ — eight explained worksheet answers",
-          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/37a3bbe05ce1034a3a2aefd63af601fa37fe9486d637a4ee7b6015d266c07a1c.docx"
+          ]
         }
       ],
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ],
-      "summary": "Podle stran, předmětu řízení a právního základu odlišíš oba haagské soudy v jednoduchých situacích.",
-      "title": "Jak neplést ICJ a ICC"
+      "summary": "Distinguish the two Hague courts in simple situations using the parties, the subject of proceedings and the legal basis.",
+      "title": "How to distinguish the ICJ and ICC"
     }
   ],
   "questions": [
     {
       "answer": 0,
-      "explanation": "Právní subjektivita se týká práv a povinností, nikoli rozlohy.",
+      "explanation": "Legal personality concerns rights and obligations, not territorial size.",
       "id": "quiz-intl-subject",
       "options": [
-        "Způsobilost mít práva a povinnosti",
-        "Pouze velikost území",
-        "Název pro přírodní zdroje"
+        "The capacity to have rights and obligations",
+        "Only the size of a territory",
+        "A term for natural resources"
       ],
-      "prompt": "Co vyjadřuje mezinárodněprávní subjektivita?",
+      "prompt": "What does international legal personality describe?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 1,
-      "explanation": "Functional personality souvisí s přidělenými funkcemi organizace.",
+      "explanation": "Functional personality relates to the organization’s assigned functions.",
       "id": "quiz-intl-io",
       "options": [
-        "Jsou vždy neomezené",
-        "Vztahují se k jejím funkcím a právnímu rámci",
-        "Jsou totožné s každou NGO"
+        "They are always unlimited",
+        "They relate to its functions and legal framework",
+        "They are identical to those of every NGO"
       ],
-      "prompt": "Co nejlépe vystihuje pravomoci mezivládní organizace?",
+      "prompt": "Which statement best describes an intergovernmental organization’s powers?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 1,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 2,
-      "explanation": "Přehled uvádí smlouvy, obyčej a obecné právní zásady.",
+      "explanation": "The overview identifies treaties, custom and general principles of law.",
       "id": "quiz-intl-sources",
       "options": [
-        "Libovolný komentář na síti",
-        "Název soudní budovy",
-        "Mezinárodní obyčej"
+        "Any comment on social media",
+        "The name of a courthouse",
+        "International custom"
       ],
-      "prompt": "Která položka patří mezi základní prameny přehledu?",
+      "prompt": "Which item is a basic source of law in the overview?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 0,
-      "explanation": "Opinio juris je přijímání praxe jako práva.",
+      "explanation": "Opinio juris means the acceptance of practice as law.",
       "id": "quiz-intl-custom",
       "options": [
         "Opinio juris",
-        "Počet soudních budov",
-        "Pouze název státu"
+        "The number of courthouses",
+        "Only a state’s name"
       ],
-      "prompt": "Co musíš u obyčeje sledovat vedle obecné praxe?",
+      "prompt": "Besides general practice, what must be identified for international custom?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 1,
-      "explanation": "Kogentní normu nelze obejít pouhou dohodou smluvních stran.",
+      "explanation": "A peremptory norm cannot be circumvented merely by agreement between treaty parties.",
       "id": "quiz-intl-cogens",
       "options": [
-        "Stačí jakákoli dvoustranná dohoda",
-        "Není dovolena",
-        "Rozhoduje pouze délka textu smlouvy"
+        "Any bilateral agreement is sufficient",
+        "It is not permitted",
+        "Only the length of the treaty text matters"
       ],
-      "prompt": "Co platí pro odchylku od normy jus cogens?",
+      "prompt": "What is true of derogation from a jus cogens norm?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 2,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 2,
-      "explanation": "Jde o model vztahu mezinárodní a vnitrostátní roviny.",
+      "explanation": "This is a model of the relationship between the international and domestic levels.",
       "id": "quiz-intl-dualism",
       "options": [
-        "Totožnost všech právních řádů",
-        "Zánik vnitrostátního práva",
-        "Vnitrostátní začlenění mezinárodního pravidla"
+        "The identity of all legal systems",
+        "The disappearance of domestic law",
+        "Domestic incorporation of an international rule"
       ],
-      "prompt": "Co zdůrazňuje dualistický model?",
+      "prompt": "What does the dualist model emphasize?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 3,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 0,
-      "explanation": "ICJ má spornou jurisdikci pro právní spory mezi státy.",
+      "explanation": "The ICJ has contentious jurisdiction over legal disputes between states.",
       "id": "quiz-intl-states",
       "options": [
         "ICJ",
         "ICC",
-        "Libovolná NGO"
+        "Any NGO"
       ],
-      "prompt": "Který soud typově rozhoduje právní spor mezi státy při existenci jurisdikčního základu?",
+      "prompt": "Which court deals with legal disputes between states when a basis of jurisdiction exists?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 1,
-      "explanation": "Je potřeba odlišit sporné a poradní řízení.",
+      "explanation": "Contentious and advisory proceedings must be distinguished.",
       "id": "quiz-intl-binding",
       "options": [
-        "Všechny akty ICJ jsou nezávazné",
-        "Rozsudek ve sporném řízení zavazuje strany daného případu; poradní posudek je zpravidla nezávazný",
-        "Poradní posudek vždy odsuzuje jednotlivce"
+        "All ICJ acts are non-binding",
+        "A contentious judgment binds the parties to that case; an advisory opinion is generally non-binding",
+        "An advisory opinion always convicts an individual"
       ],
-      "prompt": "Které rozlišení účinků je správné?",
+      "prompt": "Which distinction between legal effects is correct?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 2,
-      "explanation": "ICC je trestní soud; další podmínky jurisdikce se posuzují samostatně.",
+      "explanation": "The ICC is a criminal court; further jurisdictional conditions must be assessed separately.",
       "id": "quiz-intl-individual",
       "options": [
-        "ICJ jako obecný trestní soud",
-        "Mezinárodní společenství jako jedna vláda",
+        "The ICJ as a general criminal court",
+        "The international community as a single government",
         "ICC"
       ],
-      "prompt": "Který soud je určen pro trestní odpovědnost jednotlivců za vymezené mezinárodní zločiny?",
+      "prompt": "Which court addresses individual criminal responsibility for defined international crimes?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 0,
-      "explanation": "Komplementarita není jedinou podmínkou jurisdikce a přípustnosti ICC.",
+      "explanation": "Complementarity is not the only condition of ICC jurisdiction and admissibility.",
       "id": "quiz-intl-complementarity",
       "options": [
-        "ICC doplňuje vnitrostátní trestní soudnictví",
-        "ICC automaticky přijme každý případ kdekoli",
-        "ICJ se mění na trestní soud"
+        "The ICC complements national criminal jurisdictions",
+        "The ICC automatically accepts every case anywhere",
+        "The ICJ becomes a criminal court"
       ],
-      "prompt": "Co nejlépe vystihuje komplementaritu?",
+      "prompt": "Which statement best describes complementarity?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 1,
-      "explanation": "Oba soudy sídlí v Haagu, ale mají odlišné funkce.",
+      "explanation": "Both courts are seated in The Hague, but their functions differ.",
       "id": "quiz-intl-hague",
       "options": [
-        "Řešení státní trestní odpovědnosti",
-        "Sídlo v Haagu",
-        "Totožná pravomoc ve všech případech"
+        "Dealing with state criminal responsibility",
+        "A seat in The Hague",
+        "Identical jurisdiction in every case"
       ],
-      "prompt": "Která společná vlastnost sama nerozliší ICJ a ICC?",
+      "prompt": "Which shared feature does not, by itself, distinguish the ICJ from the ICC?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 2,
-      "explanation": "Contentious cases odlišuj od advisory proceedings.",
+      "explanation": "Distinguish contentious cases from advisory proceedings.",
       "id": "quiz-intl-terms",
       "options": [
-        "Překlad pro členství v NGO",
-        "Trestní stíhání jednotlivce u ICC",
-        "Sporné řízení mezi státy"
+        "A term for NGO membership",
+        "Criminal prosecution of an individual before the ICC",
+        "Dispute proceedings between states"
       ],
-      "prompt": "Co znamená contentious case u ICJ?",
+      "prompt": "What is a contentious case before the ICJ?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 4,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     },
     {
       "answer": 1,
-      "explanation": "Treaty Clause se týká prezidenta a souhlasu Senátu, nikoli běžného legislativního hlasování obou komor.",
+      "explanation": "The Treaty Clause concerns the President and Senate consent, rather than an ordinary legislative vote in both houses.",
       "id": "quiz-intl-treaty-consent",
       "options": [
-        "Obě komory Kongresu jako u každého zákona",
-        "Nejméně dvě třetiny přítomných senátorů",
-        "ICJ v poradním posudku"
+        "Both houses of Congress, as for every statute",
+        "At least two thirds of the Senators present",
+        "The ICJ in an advisory opinion"
       ],
-      "prompt": "Kdo dává v postupu Article II treaties ústavou požadovaný souhlas prezidentovi?",
+      "prompt": "Who gives the President the constitutionally required consent for Article II treaties?",
       "source_refs": [
         {
-          "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
+          "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
           "page": 3,
-          "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+          "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
         }
       ]
     }
@@ -1128,11 +1128,19 @@
   "schema": 1,
   "sources": [
     {
+      "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
+      "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d",
+      "title": "International Law and Courts — English study guide",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d.pdf",
+      "extraction_url": "./extracted/721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d.zip"
+    },
+    {
       "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389.zip",
       "extraction_url": "./extracted/83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389.json",
       "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
       "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389",
-      "title": "International Law and Courts — studijní průvodce",
+      "title": "International Law and Courts — Czech supplementary guide",
       "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389.pdf"
     },
     {
@@ -1140,7 +1148,7 @@
       "extraction_url": "./extracted/0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1.json",
       "id": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
       "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
-      "title": "ICC and ICJ — pracovní list (studijní kopie)",
+      "title": "ICC and ICJ — worksheet (study copy)",
       "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1.docx"
     }
   ],

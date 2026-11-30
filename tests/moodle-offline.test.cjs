@@ -11,8 +11,8 @@ test('build serves topic sources and derived payloads without eager offline down
   for(const folder of ['scripts','src','assets','modules'])await fs.mkdir(path.join(temp,folder),{recursive:true});
   // Copy the real generator and its runtime graph; use a small valid public dataset,
   // rather than stubbing/skipping the production notification build hook.
-  const runtimeFiles=['scripts/build.mjs','scripts/generate-notifications.mjs','scripts/check-calendar-sync.mjs',
-   'src/subject-layout.js','src/moodle-calendar.js','src/assignments.js',
+  const runtimeFiles=['scripts/build.mjs','scripts/check-content-language.mjs','scripts/generate-notifications.mjs','scripts/check-calendar-sync.mjs',
+   'src/content-language.js','src/subject-layout.js','src/moodle-calendar.js','src/assignments.js',
    'modules/moodle-sync/catalog.js','modules/moodle-sync/external.js',
    'modules/course-notes/index.js','modules/course-notes/interactions.js','modules/course-notes/stereometry.js',
    'modules/course-notes/analytic-geometry.js','modules/course-notes/geography-climate.js','modules/course-notes/pixels.js','modules/course-notes/pixel-data.js','modules/course-notes/stereometry.css','modules/course-notes/pixels.css'];
@@ -21,6 +21,8 @@ test('build serves topic sources and derived payloads without eager offline down
   const topic='section-'+'1'.repeat(32),unit={id:'moodle-mathematics-'+'1'.repeat(32),subjectId:'mathematics',topicId:topic,origin:'moodle',available:true,listed_current:true,title:'Fixture topic',materials:[]};
   await fs.writeFile(path.join(temp,'src/data.js'),'export const units='+JSON.stringify([unit])+'; export const events=[];');
   await fs.writeFile(path.join(temp,'src/assignment-content.js'),'export const reviewedAssignmentContent=[];export const reviewedAssignmentPreparations=[];');
+  await fs.mkdir(path.join(temp,'modules/course-notes/assignments'),{recursive:true});
+  await fs.writeFile(path.join(temp,'modules/course-notes/assignments/fixture.json'),JSON.stringify({schema:1,records:[],preparations:[]}));
   await fs.writeFile(path.join(temp,'src/calendar-associations.json'),JSON.stringify({schema:1,manual_event_ids:[],associations:[]}));
   await fs.mkdir(path.join(temp,'modules/moodle-sync'),{recursive:true});
   await fs.writeFile(path.join(temp,'modules/moodle-sync/feed.json'),JSON.stringify({schema:1,entries:[{id:'c'.repeat(64),version:'d'.repeat(64),kind:'assignment',title:'Fixture homework',subject:'mathematics',topic,due:1795073400,calendar_type:'homework'}]}));
@@ -36,6 +38,7 @@ test('build serves topic sources and derived payloads without eager offline down
   }
   const build=spawnSync(process.execPath,['scripts/build.mjs'],{cwd:temp,encoding:'utf8'});
   assert.equal(build.status,0,build.stderr);
+  assert.match(build.stdout,/Checked content language and registry equality for all 0 assignment versions and 0 preparations/);
   const manifest=JSON.parse(await fs.readFile(path.join(temp,'dist/offline-manifest.json'),'utf8'));
   const notifications=JSON.parse(await fs.readFile(path.join(temp,'dist/notifications.json'),'utf8'));
   assert.equal(notifications.schema,1);assert.match(notifications.revision,/^[a-f0-9]{64}$/);assert.equal(notifications.items.length,1);

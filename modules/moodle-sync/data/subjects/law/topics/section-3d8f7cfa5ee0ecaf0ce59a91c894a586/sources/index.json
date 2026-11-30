@@ -2,12 +2,21 @@
   "schema": 1,
   "sources": [
     {
+      "id": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
+      "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d",
+      "title": "International Law and Courts — English study guide",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d.pdf",
+      "size": 33985,
+      "source_kind": "manual",
+      "review_status": "approved"
+    },
+    {
       "id": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
       "review_status": "approved",
       "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389",
       "size": 35976,
       "source_kind": "manual",
-      "title": "International Law and Courts — studijní průvodce",
+      "title": "International Law and Courts — Czech supplementary guide",
       "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389.pdf"
     },
     {
@@ -16,7 +25,7 @@
       "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
       "size": 11680,
       "source_kind": "manual",
-      "title": "ICC and ICJ — pracovní list (studijní kopie)",
+      "title": "ICC and ICJ — worksheet (study copy)",
       "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1.docx"
     }
   ],

@@ -7,12 +7,12 @@
   "intro": "Propoj strukturní vzorce lipidů s jejich vlastnostmi, membránami a metabolismem. Procvičíš rozdíl mezi mastnou kyselinou a triacylglycerolem, vznik mýdla i rozlišení syntézy a odbourávání mastných kyselin.",
   "sources": [
     {
-      "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-      "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
-      "title": "Lipidy pracovní list 2020.docx",
-      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431.docx",
-      "extraction_url": "./extracted/786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431.json",
-      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431.zip"
+      "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+      "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
+      "title": "Lipidy — původní pracovní list (očištěná studijní kopie)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.docx",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.zip",
+      "extraction_url": "./extracted/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.json"
     },
     {
       "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
@@ -124,8 +124,8 @@
           "page": 7
         },
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431"
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
         }
       ],
       "blocks": [
@@ -144,8 +144,8 @@
               "page": 8
             },
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "locator": "otázky ke složení triacylglycerolů"
             }
           ]
@@ -701,8 +701,8 @@
           "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
         },
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431"
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
         }
       ],
       "blocks": [
@@ -743,8 +743,8 @@
               "locator": "zadání a obrázek vzorců"
             },
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431"
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
             }
           ]
         }
@@ -815,8 +815,8 @@
       "summary": "Vysvětlíš společné vlastnosti lipidů a dvě odlišné části polárních lipidů.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 1"
         },
@@ -837,8 +837,8 @@
           "text": "Zadání: Co jsou to lipidy?",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 1"
             }
@@ -849,8 +849,8 @@
           "text": "Vzorové studijní řešení všech deseti otázek přiloženého pracovního listu Lipidy. Úplné zadání v Moodlu je ověřeno a požaduje právě odpovědi na přiložené otázky. Nejde o odevzdání za uživatele.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 1"
             }
@@ -861,8 +861,8 @@
           "text": "Lipidy jsou chemicky rozmanitá skupina organických látek, které jsou převážně hydrofobní: ve vodě se nerozpouštějí nebo jen málo, zato se rozpouštějí v nepolárních rozpouštědlech. Nejde jen o tuky. Některé, například fosfolipidy, mají nepolární i polární část; tuto vlastnost využívají při stavbě membrán.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 1"
             },
@@ -882,23 +882,23 @@
       "solutions": [
         {
           "id": "lipidy-vypracovane-otazky",
-          "title": "Lipidy — všech 10 odpovědí s vysvětlením",
+          "title": "Lipidy — vyplněný původní pracovní list s vysvětlením",
           "format": "docx",
-          "sha256": "e5dd1d0551a1298ee4db8478af9bdeb9a38a4172493af926b1db03014c4c89f8",
-          "size": 37918,
-          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/e5dd1d0551a1298ee4db8478af9bdeb9a38a4172493af926b1db03014c4c89f8.docx",
+          "sha256": "bf5f0aa7b785116eea099a9cadbe14c8eebcd0b11ecaf385341c33851c709d22",
+          "size": 14435,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/bf5f0aa7b785116eea099a9cadbe14c8eebcd0b11ecaf385341c33851c709d22.docx",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "locator": "celý pracovní list, otázky 1–10",
               "page": 1,
-              "locator": "celý pracovní list, otázky 1–10"
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
             },
             {
               "id": "20cedbe4740735d8350ecfd90b7474d9f703ed3d551f10ce2d4f75e787850618",
-              "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912",
+              "locator": "výklad a vzorce, strany 2–8, 14–16, 21, 24 a 26",
               "page": 2,
-              "locator": "výklad a vzorce, strany 2–8, 14–16, 21, 24 a 26"
+              "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912"
             }
           ]
         }
@@ -910,8 +910,8 @@
       "summary": "Rozdělíš lipidy do hlavních skupin a odlišíš tuky od ostatních lipidů.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 2"
         },
@@ -937,8 +937,8 @@
           "text": "Zadání: Na jaké podskupiny dělíme lipidy?",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 2"
             }
@@ -949,8 +949,8 @@
           "text": "Ve školním přehledu rozlišujeme triacylglyceroly (tuky), vosky, polární lipidy (např. fosfolipidy) a isoprenoidy včetně steroidů (např. cholesterolu). Podskupiny mají různé stavby i funkce; tuky jsou jen jednou skupinou lipidů.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 2"
             },
@@ -979,8 +979,8 @@
       "summary": "Propojíš glycerol, tři mastné kyseliny a tři esterové vazby v molekule tuku.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 3"
         },
@@ -1001,8 +1001,8 @@
           "text": "Zadání: Co jsou to triacylglyceroly? - chemické složení.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 3"
             }
@@ -1013,8 +1013,8 @@
           "text": "Triacylglyceroly jsou triestery glycerolu a tří mastných kyselin. Každá ze tří hydroxylových skupin glycerolu je spojena esterovou vazbou s acylovým zbytkem mastné kyseliny. Zjednodušená struktura je CH₂[O-C(=O)-R₁]-CH[O-C(=O)-R₂]-CH₂[O-C(=O)-R₃]. R₁, R₂ a R₃ označují uhlovodíkové řetězce; mohou být stejné i různé. Formální bilance vzniku: glycerol + 3 mastné kyseliny → triacylglycerol + 3 H₂O.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 3"
             },
@@ -1038,8 +1038,8 @@
       "summary": "Rozlišíš samostatnou mastnou kyselinu od jejího zbytku zabudovaného v tuku.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 4"
         },
@@ -1060,8 +1060,8 @@
           "text": "Zadání: Jaký je rozdíl mezi triacylglycerolem a mastnou kyselinou?",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 4"
             }
@@ -1072,8 +1072,8 @@
           "text": "Mastná kyselina je karboxylová kyselina s uhlovodíkovým řetězcem, obecně R-COOH; má volnou karboxylovou skupinu. Triacylglycerol je naproti tomu ester obsahující glycerolovou část a tři zbytky mastných kyselin. Mastná kyselina tedy není totéž co tuk: při esterifikaci se stává součástí triacylglycerolu a její karboxyl již není volným -COOH.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 4"
             },
@@ -1097,8 +1097,8 @@
       "summary": "Přiřadíš lipidům zásobní, strukturní, ochrannou a tepelně izolační funkci.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 5"
         },
@@ -1114,8 +1114,8 @@
           "text": "Zadání: Jaké znáte funkce lipidů v organismu?",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 5"
             }
@@ -1126,8 +1126,8 @@
           "text": "Hlavní funkce lipidů jsou zásobní (zásobárna energie), strukturní (složky biologických membrán), ochranná (mechanická ochrana orgánů) a tepelně izolační. Různé skupiny lipidů plní různé role; nemusí všechny současně plnit tutéž funkci.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 5"
             },
@@ -1146,8 +1146,8 @@
       "summary": "Odlišíš skupiny omega-3 a omega-6 a opravíš nepřesnost podkladu o délce řetězce.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 6"
         },
@@ -1163,8 +1163,8 @@
           "text": "Zadání: Vysvětlete pojem esenciální mastné kyseliny. Jaké znáte dvě hlavní skupiny esenc. MK?",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 6"
             }
@@ -1175,8 +1175,8 @@
           "text": "Esenciální mastné kyseliny si lidský organismus nedokáže vytvořit v potřebné podobě, a proto je musí získat potravou. Základními zástupci jsou kyselina linolová, 18:2 n-6 (omega-6), a kyselina alfa-linolenová, 18:3 n-3 (omega-3, ALA). Dvě požadované skupiny jsou tedy omega-6 a omega-3. Ne každá mastná kyselina z těchto řad je automaticky základní esenciální MK: další jsou odvozené; u některých se podle situace rozlišuje podmíněná esencialita.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 6"
             },
@@ -1192,8 +1192,8 @@
           "text": "Upřesnění podkladu: tvrzení na straně 7 prezentace o 20-24 uhlících není obecným pravidlem esenciality; základní LA a ALA mají 18 uhlíků. Primární ověření: NIH Office of Dietary Supplements, Omega-3 Fatty Acids - Health Professional Fact Sheet, https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/ .",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 6"
             },
@@ -1212,8 +1212,8 @@
       "summary": "Zapíšeš vzorec kyseliny laurové a ověříš počet uhlíků v řetězci.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 7"
         },
@@ -1229,8 +1229,8 @@
           "text": "Zadání: Zapište vzorec kyseliny laurové.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 7"
             }
@@ -1241,8 +1241,8 @@
           "text": "Kyselina laurová: CH₃-(CH₂)₁₀-COOH. Sumární vzorec je C₁₂H₂₄O₂. Kontrola uhlíků: 1 v koncovém CH₃ + 10 ve skupinách CH₂ + 1 v COOH = 12. Jde o nasycenou mastnou kyselinu.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 7"
             },
@@ -1261,8 +1261,8 @@
       "summary": "Vysvětlíš zmýdelnění tuku a rozdíl mezi zmýdelnitelnými a nezmýdelnitelnými lipidy.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 8"
         },
@@ -1293,8 +1293,8 @@
           "text": "Zadání: Dají se ze všech lipidů vyrobit mýdla? Dělíme je na nějaké skupiny?",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 8"
             }
@@ -1305,8 +1305,8 @@
           "text": "Ne, mýdlo nelze tímto způsobem vyrobit ze všech lipidů. Zmýdelnitelné lipidy mají štěpitelné esterové vazby a při zásadité hydrolýze poskytují soli mastných kyselin (mýdla); patří sem triacylglyceroly, přírodní esterové vosky a fosfolipidy s esterovými vazbami. Nezmýdelnitelné lipidy takovou esterovou část nemají - příkladem je volný cholesterol a další isoprenoidy. U triacylglycerolu proběhne: triacylglycerol + 3 NaOH → glycerol + R₁COONa + R₂COONa + R₃COONa. Vznikají soli kyselin, nikoli samotné volné mastné kyseliny; to je rozdíl oproti kyselé hydrolýze.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 8"
             },
@@ -1340,8 +1340,8 @@
       "summary": "Zapíšeš vzorec kyseliny stearové a porovnáš jeho řetězec s kyselinou laurovou.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 9"
         },
@@ -1357,8 +1357,8 @@
           "text": "Zadání: Zapište vzorec kyseliny stearové.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 9"
             }
@@ -1369,8 +1369,8 @@
           "text": "Kyselina stearová: CH₃-(CH₂)₁₆-COOH. Sumární vzorec je C₁₈H₃₆O₂. Kontrola uhlíků: 1 + 16 + 1 = 18. Je to nasycená mastná kyselina; oproti laurové má o šest skupin CH₂ delší řetězec.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 9"
             },
@@ -1389,8 +1389,8 @@
       "summary": "Zapíšeš glycerol a propojíš jeho tři hydroxylové skupiny se vznikem tuku.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 10"
         },
@@ -1406,8 +1406,8 @@
           "text": "Zadání: Zapište chemický vzorec glycerolu.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 10"
             }
@@ -1418,8 +1418,8 @@
           "text": "Glycerol: HO-CH₂-CH(OH)-CH₂-OH, sumární vzorec C₃H₈O₃. Má tři hydroxylové skupiny, po jedné na každém uhlíku, proto je to trojsytný alkohol (propan-1,2,3-triol). Ve schématu triacylglycerolu jsou právě tyto tři -OH skupiny esterifikované.",
           "source_refs": [
             {
-              "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-              "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+              "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+              "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
               "page": 1,
               "locator": "otázka 10"
             },
@@ -1573,8 +1573,8 @@
       "back": "CH₃–(CH₂)₁₀–COOH; C₁₂H₂₄O₂. Uhlíky: 1 + 10 + 1 = 12.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 7"
         },
@@ -1591,8 +1591,8 @@
       "back": "CH₃–(CH₂)₁₆–COOH; C₁₈H₃₆O₂. Uhlíky: 1 + 16 + 1 = 18.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 9"
         },
@@ -1609,8 +1609,8 @@
       "back": "HO–CH₂–CH(OH)–CH₂–OH; C₃H₈O₃. Tři uhlíky a tři hydroxylové skupiny.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 10"
         },
@@ -1835,8 +1835,8 @@
       "explanation": "CH₃–(CH₂)₁₀–COOH; C₁₂H₂₄O₂. Uhlíky: 1 + 10 + 1 = 12.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 7"
         },
@@ -1860,8 +1860,8 @@
       "explanation": "CH₃–(CH₂)₁₆–COOH; C₁₈H₃₆O₂. Uhlíky: 1 + 16 + 1 = 18.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 9"
         },
@@ -1885,8 +1885,8 @@
       "explanation": "HO–CH₂–CH(OH)–CH₂–OH; C₃H₈O₃. Tři uhlíky a tři hydroxylové skupiny.",
       "source_refs": [
         {
-          "id": "0c4e78fa1e178dbc8b49f36ae06b9e23b7779bf179877de1f5e536aa7562d066",
-          "sha256": "786db8517e1c70489e03eaff1f597a9245b8e63c7ebc23219fc300aa49295431",
+          "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+          "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
           "page": 1,
           "locator": "otázka 10"
         },

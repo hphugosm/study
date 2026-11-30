@@ -1,3 +1,4 @@
+import {checkAssignmentLanguages} from './check-content-language.mjs';
 import { cp, mkdir, rm, readdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -6,6 +7,7 @@ import {generateNotifications} from './generate-notifications.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = path.join(root, 'dist');
+await checkAssignmentLanguages(root);
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
 for (const name of ['index.html', 'styles.css', 'themes.css', 'settings.css', 'src', 'assets', 'modules', 'manifest.webmanifest']) {

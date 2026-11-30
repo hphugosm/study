@@ -1,3 +1,4 @@
+import {validateContentLanguage} from '../src/content-language.js';
 /** Source identity and complete extraction coverage are verified without network downloads. */
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -84,6 +85,7 @@ for(const unit of units){
   assert.equal(unit.lessonCount,0);assert.equal(unit.questionCount,0);assert.equal(unit.sourceCount,ids.size);
   pending.add(key);continue;
  }
+ validateContentLanguage(content,{subject:unit.subjectId,kind:'reader'});
  assert.equal(content.subject,unit.subjectId);assert.equal(content.topic,unit.topicId);assert.equal(content.title,unit.title);
  assert.deepEqual(new Set(content.sources.map(source=>source.id)),ids,'A source was omitted or imported from another topic');
  for(const source of content.sources){const entry=original.get(source.id);assert.equal(source.sha256,entry.sha256);assert.equal(source.url,entry.url);assert.ok(extractedHashes.has(source.sha256),'Reviewed notes require complete source extraction');assert.equal(source.extraction_url,`./extracted/${source.sha256}.json`);assert.equal(source.archive_url,`https://github.com/hphugosm/study/releases/download/studylo-learning-v1/${source.sha256}.zip`);}
