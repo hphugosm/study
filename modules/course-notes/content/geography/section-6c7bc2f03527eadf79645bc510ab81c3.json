@@ -1,0 +1,1771 @@
+{
+  "schema": 1,
+  "subject": "geography",
+  "topic": "section-6c7bc2f03527eadf79645bc510ab81c3",
+  "title": "Nová sekce",
+  "language": "cs",
+  "intro": "Asie: školní seznam 80 mapových pojmů a přesné požadavky na prezentaci. Procvičíš rubriky a přípravu práce; polohový klíč ani hotovou prezentaci bez zvoleného státu tyto podklady neposkytují.",
+  "sources": [
+    {
+      "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+      "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+      "title": "ASIE – POJMY DO SLEPÉ MAPY",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613.pdf",
+      "extraction_url": "./extracted/0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613.zip"
+    },
+    {
+      "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+      "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+      "title": "Regiony Asie – zadání prezentace",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23.pdf",
+      "extraction_url": "./extracted/7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23.zip"
+    },
+    {
+      "id": "637fbea096e31eb1cb166abe4a1b547b92981eba9f77a49516c4995747afc55e",
+      "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96",
+      "title": "Asie — němá mapa (očištěná studijní kopie)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96.jpg",
+      "extraction_url": "./extracted/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96.zip"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "asia-map-practice",
+      "title": "Jak pracovat se slepou mapou",
+      "summary": "Seznam má 80 pojmů ve 12 rubrikách. Kartičky ověřují zařazení do seznamu; polohy si ověř v atlasu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nejprve si vyber jednu rubriku, zkus vyjmenovat její pojmy a pak porovnej odpověď se seznamem. Následně je hledej v atlasu a zakresluj do prázdné mapy. Kartičky a otázky zde procvičují názvy a rubriky podkladu; nejsou prostorovým klíčem k mapě.",
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pozor na rubriku Moře: podklad zde uvádí také Mrtvé a Kaspické. Zachováváme její přesné znění pro práci se školním seznamem; společný název rubriky sám neurčuje hydrologický typ všech uvedených vodních ploch. Otázky proto vždy výslovně míří na zařazení v tomto seznamu.",
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/1ae13cbf73ba663618a202b9b5056b183a664847a32a4aada1ed78e26566a81d.webp",
+          "alt": "Nepopsaná historická obrysová mapa Asie pro vlastní práci s atlasem",
+          "caption": "Prázdná historická podkladová mapa pro vlastní procvičování s atlasem. Není vyplněným řešením ani ověřením současných státních hranic.",
+          "source_refs": [
+            {
+              "id": "637fbea096e31eb1cb166abe4a1b547b92981eba9f77a49516c4995747afc55e",
+              "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96",
+              "page": 1
+            }
+          ],
+          "source_media": "extracted/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96/media/original.jpg",
+          "width": 750,
+          "height": 498
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-1",
+      "title": "Ostrovy",
+      "summary": "8 pojmů ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Cejlon",
+            "Maledivy",
+            "Velké Sundy",
+            "Malé Sundy",
+            "Japonské o.",
+            "Taiwan",
+            "Filipínské souostroví",
+            "Sachalin"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-2",
+      "title": "Poloostrovy",
+      "summary": "9 pojmů ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Malá Asie",
+            "Sinajský",
+            "Arabský",
+            "Přední Indie",
+            "Malajský",
+            "Zadní Indie",
+            "Korejský",
+            "Kamčatka",
+            "Čukotský"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-3",
+      "title": "Pohoří",
+      "summary": "11 pojmů ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Velký Kavkaz",
+            "Taurus",
+            "Elborz",
+            "Zagros",
+            "Hindúkuš",
+            "Ťan – Šan",
+            "Himaláj",
+            "Pamír",
+            "Karákoram",
+            "Altaj",
+            "Sajanské"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-4",
+      "title": "Vysočiny",
+      "summary": "2 pojmy ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Středosibiřská",
+            "Íránská"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-5",
+      "title": "Plošiny",
+      "summary": "3 pojmy ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kazašská",
+            "Dekánská",
+            "Tibetská"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-6",
+      "title": "Pouště",
+      "summary": "8 pojmů ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Syrská",
+            "Rub al-Chálí",
+            "Karakum",
+            "Kyzilkum",
+            "Thár",
+            "Velká solná",
+            "Taklamakan",
+            "Gobi"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-7",
+      "title": "Nížiny",
+      "summary": "6 pojmů ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Severosibiřská",
+            "Západosibiřská",
+            "Turanská",
+            "Indoganžská",
+            "Mezopotámská",
+            "Velká čínská"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-8",
+      "title": "Moře",
+      "summary": "9 pojmů ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Mrtvé",
+            "Kaspické",
+            "Arabské",
+            "Andamanské",
+            "Jihočínské",
+            "Žluté",
+            "Východočínské",
+            "Japonské",
+            "Ochotské"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-9",
+      "title": "Zálivy",
+      "summary": "4 pojmy ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Perský",
+            "Ománský",
+            "Bengálský",
+            "Thajský"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-10",
+      "title": "Průlivy",
+      "summary": "2 pojmy ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Malacký",
+            "Korejský"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-11",
+      "title": "Jezera",
+      "summary": "4 pojmy ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Aralské",
+            "Balchaš",
+            "Bajkal",
+            "Tonlesap"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-map-category-12",
+      "title": "Řeky",
+      "summary": "14 pojmů ze školního seznamu. Rozbal jejich úplný přehled a procvičuj zařazení do rubriky.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Amudarja",
+            "Syrdarja",
+            "Eufrat",
+            "Tigris",
+            "Ganga",
+            "Indus",
+            "Brahmaputra",
+            "Mekong",
+            "Huang He",
+            "Chang Jiang",
+            "Amur",
+            "Lena",
+            "Jenisej",
+            "Ob"
+          ],
+          "source_refs": [
+            {
+              "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+              "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-presentation-task",
+      "title": "Prezentace o vybraném státě",
+      "summary": "Vybereš si jeden asijský stát a zapíšeš se k němu. Prezentace má trvat přibližně 8 minut a mít alespoň tři zdroje.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Každý si má vybrat jeden asijský stát, zapsat se k němu a připravit prezentaci v PowerPointu nebo Canvě. Prezentuje se v pořadí států v tabulce. Délka je přibližně 8 minut a váha hodnocení 5. Z každého regionu mají být obsazeny nejméně tři státy, s výjimkou Severní Asie.",
+          "source_refs": [
+            {
+              "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+              "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tabulka rozlišuje Jihozápadní Asii, Zakavkazsko, Jižní Asii, Jihovýchodní Asii, Východní Asii, Střední Asii a Severní Asii. Pokračování států a regionů je na druhé straně. Prázdná kolonka pro tvůrce v podkladu nepotvrzuje, že je stát aktuálně volný.",
+          "source_refs": [
+            {
+              "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+              "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+              "page": 1
+            },
+            {
+              "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+              "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-presentation-checklist",
+      "title": "Co musí prezentace obsahovat",
+      "summary": "Kontrolní seznam obsahu: stát, příroda, obyvatelstvo, hospodářství, památky a zajímavosti; k tomu vizuály a zdroje.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Základní údaje: vymezení polohy, státní zřízení, administrativní členění a hlava státu.",
+            "Přírodní podmínky: vodstvo, povrch a podnebí.",
+            "Obyvatelstvo: demografické údaje, jazyky, náboženství, kultura a společenské problémy. Úplné původní znění požadavků zůstává v přiloženém PDF.",
+            "Hospodářství: zemědělství, průmysl a služby.",
+            "Památky a zajímavosti: například známé osobnosti nebo vynálezy.",
+            "Obrázky, mapky nebo grafy vztahující se k danému státu.",
+            "Alespoň tři zdroje použité při tvorbě prezentace."
+          ],
+          "source_refs": [
+            {
+              "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+              "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia-presentation-missing-inputs",
+      "title": "Co ještě chybí k hotové prezentaci",
+      "summary": "Chybí vybraný nebo přidělený stát a skutečný den prezentace. Bez nich nelze dokončit konkrétní práci ani určit datum odeslání.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Zadání žádá poslat prezentaci e-mailem nejpozději den před vystoupením. Konkrétní datum vystoupení v podkladu není, proto zde není vymyšlený termín ani nová kalendářová událost.",
+          "source_refs": [
+            {
+              "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+              "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "K dokončení konkrétní prezentace potřebujeme vědět, který stát máš vybraný nebo přidělený a zda jsi k němu zapsaný, a kdy skutečně prezentuješ. Následně je nutné ověřit aktuální údaje o zemi v důvěryhodných zdrojích. Tento přehled je příprava a kontrolní seznam, nikoli hotová prezentace ani odevzdání.",
+          "source_refs": [
+            {
+              "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+              "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "asia-map-1-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Cejlon“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-1-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Maledivy“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-1-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Velké Sundy“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-1-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Malé Sundy“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-1-5",
+      "front": "Do které rubriky školního seznamu ASIE patří „Japonské o.“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-1-6",
+      "front": "Do které rubriky školního seznamu ASIE patří „Taiwan“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-1-7",
+      "front": "Do které rubriky školního seznamu ASIE patří „Filipínské souostroví“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-1-8",
+      "front": "Do které rubriky školního seznamu ASIE patří „Sachalin“?",
+      "back": "Rubrika „Ostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Malá Asie“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Sinajský“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Arabský“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Přední Indie“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-5",
+      "front": "Do které rubriky školního seznamu ASIE patří „Malajský“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-6",
+      "front": "Do které rubriky školního seznamu ASIE patří „Zadní Indie“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-7",
+      "front": "Korejský poloostrov: jak je ve školním seznamu pojmenována jeho rubrika?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-8",
+      "front": "Do které rubriky školního seznamu ASIE patří „Kamčatka“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-2-9",
+      "front": "Do které rubriky školního seznamu ASIE patří „Čukotský“?",
+      "back": "Rubrika „Poloostrovy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Velký Kavkaz“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Taurus“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Elborz“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Zagros“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-5",
+      "front": "Do které rubriky školního seznamu ASIE patří „Hindúkuš“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-6",
+      "front": "Do které rubriky školního seznamu ASIE patří „Ťan – Šan“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-7",
+      "front": "Do které rubriky školního seznamu ASIE patří „Himaláj“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-8",
+      "front": "Do které rubriky školního seznamu ASIE patří „Pamír“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-9",
+      "front": "Do které rubriky školního seznamu ASIE patří „Karákoram“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-10",
+      "front": "Do které rubriky školního seznamu ASIE patří „Altaj“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-3-11",
+      "front": "Do které rubriky školního seznamu ASIE patří „Sajanské“?",
+      "back": "Rubrika „Pohoří“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-4-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Středosibiřská“?",
+      "back": "Rubrika „Vysočiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-4-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Íránská“?",
+      "back": "Rubrika „Vysočiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-5-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Kazašská“?",
+      "back": "Rubrika „Plošiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-5-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Dekánská“?",
+      "back": "Rubrika „Plošiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-5-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Tibetská“?",
+      "back": "Rubrika „Plošiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Syrská“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Rub al-Chálí“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Karakum“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Kyzilkum“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-5",
+      "front": "Do které rubriky školního seznamu ASIE patří „Thár“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-6",
+      "front": "Do které rubriky školního seznamu ASIE patří „Velká solná“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-7",
+      "front": "Do které rubriky školního seznamu ASIE patří „Taklamakan“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-6-8",
+      "front": "Do které rubriky školního seznamu ASIE patří „Gobi“?",
+      "back": "Rubrika „Pouště“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-7-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Severosibiřská“?",
+      "back": "Rubrika „Nížiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-7-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Západosibiřská“?",
+      "back": "Rubrika „Nížiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-7-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Turanská“?",
+      "back": "Rubrika „Nížiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-7-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Indoganžská“?",
+      "back": "Rubrika „Nížiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-7-5",
+      "front": "Do které rubriky školního seznamu ASIE patří „Mezopotámská“?",
+      "back": "Rubrika „Nížiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-7-6",
+      "front": "Do které rubriky školního seznamu ASIE patří „Velká čínská“?",
+      "back": "Rubrika „Nížiny“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Mrtvé“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Kaspické“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Arabské“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Andamanské“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-5",
+      "front": "Do které rubriky školního seznamu ASIE patří „Jihočínské“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-6",
+      "front": "Do které rubriky školního seznamu ASIE patří „Žluté“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-7",
+      "front": "Do které rubriky školního seznamu ASIE patří „Východočínské“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-8",
+      "front": "Do které rubriky školního seznamu ASIE patří „Japonské“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-8-9",
+      "front": "Do které rubriky školního seznamu ASIE patří „Ochotské“?",
+      "back": "Rubrika „Moře“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-9-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Perský“?",
+      "back": "Rubrika „Zálivy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-9-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Ománský“?",
+      "back": "Rubrika „Zálivy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-9-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Bengálský“?",
+      "back": "Rubrika „Zálivy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-9-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Thajský“?",
+      "back": "Rubrika „Zálivy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-10-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Malacký“?",
+      "back": "Rubrika „Průlivy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-10-2",
+      "front": "Korejský průliv: jak je ve školním seznamu pojmenována jeho rubrika?",
+      "back": "Rubrika „Průlivy“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-11-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Aralské“?",
+      "back": "Rubrika „Jezera“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-11-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Balchaš“?",
+      "back": "Rubrika „Jezera“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-11-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Bajkal“?",
+      "back": "Rubrika „Jezera“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-11-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Tonlesap“?",
+      "back": "Rubrika „Jezera“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-1",
+      "front": "Do které rubriky školního seznamu ASIE patří „Amudarja“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-2",
+      "front": "Do které rubriky školního seznamu ASIE patří „Syrdarja“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-3",
+      "front": "Do které rubriky školního seznamu ASIE patří „Eufrat“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-4",
+      "front": "Do které rubriky školního seznamu ASIE patří „Tigris“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-5",
+      "front": "Do které rubriky školního seznamu ASIE patří „Ganga“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-6",
+      "front": "Do které rubriky školního seznamu ASIE patří „Indus“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-7",
+      "front": "Do které rubriky školního seznamu ASIE patří „Brahmaputra“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-8",
+      "front": "Do které rubriky školního seznamu ASIE patří „Mekong“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-9",
+      "front": "Do které rubriky školního seznamu ASIE patří „Huang He“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-10",
+      "front": "Do které rubriky školního seznamu ASIE patří „Chang Jiang“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-11",
+      "front": "Do které rubriky školního seznamu ASIE patří „Amur“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-12",
+      "front": "Do které rubriky školního seznamu ASIE patří „Lena“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-13",
+      "front": "Do které rubriky školního seznamu ASIE patří „Jenisej“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-map-12-14",
+      "front": "Do které rubriky školního seznamu ASIE patří „Ob“?",
+      "back": "Rubrika „Řeky“. Jde o zařazení v podkladu, nikoli určení polohy na mapě.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "asia-category-check-1",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Cejlon“?",
+      "options": [
+        "Ostrovy",
+        "Vysočiny",
+        "Pouště"
+      ],
+      "answer": 0,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Cejlon“ do rubriky „Ostrovy“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-category-check-2",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Malá Asie“?",
+      "options": [
+        "Plošiny",
+        "Nížiny",
+        "Poloostrovy"
+      ],
+      "answer": 2,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Malá Asie“ do rubriky „Poloostrovy“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-category-check-3",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Velký Kavkaz“?",
+      "options": [
+        "Moře",
+        "Pohoří",
+        "Pouště"
+      ],
+      "answer": 1,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Velký Kavkaz“ do rubriky „Pohoří“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-category-check-4",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Středosibiřská“?",
+      "options": [
+        "Vysočiny",
+        "Nížiny",
+        "Zálivy"
+      ],
+      "answer": 0,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Středosibiřská“ do rubriky „Vysočiny“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-category-check-6",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Syrská“?",
+      "options": [
+        "Zálivy",
+        "Jezera",
+        "Pouště"
+      ],
+      "answer": 2,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Syrská“ do rubriky „Pouště“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-category-check-8",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Mrtvé“?",
+      "options": [
+        "Ostrovy",
+        "Moře",
+        "Jezera"
+      ],
+      "answer": 1,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Mrtvé“ do rubriky „Moře“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-category-check-10",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Malacký“?",
+      "options": [
+        "Průlivy",
+        "Ostrovy",
+        "Pohoří"
+      ],
+      "answer": 0,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Malacký“ do rubriky „Průlivy“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-category-check-12",
+      "prompt": "Ve které rubrice školního seznamu je uveden pojem „Amudarja“?",
+      "options": [
+        "Pohoří",
+        "Plošiny",
+        "Řeky"
+      ],
+      "answer": 2,
+      "explanation": "Podklad ASIE – POJMY DO SLEPÉ MAPY řadí „Amudarja“ do rubriky „Řeky“. Nejde o otázku na polohu.",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-task-duration",
+      "prompt": "Jak dlouhá má být prezentace podle zadání?",
+      "options": [
+        "Přibližně 8 minut",
+        "Přesně 30 minut",
+        "Nejvýše 1 minuta"
+      ],
+      "answer": 0,
+      "explanation": "Zadání uvádí „cca na 8 minut“.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-task-sources",
+      "prompt": "Kolik zdrojů má prezentace obsahovat nejméně?",
+      "options": [
+        "Jeden",
+        "Dva",
+        "Tři"
+      ],
+      "answer": 2,
+      "explanation": "Požadovány jsou alespoň tři zdroje, ze kterých autor čerpal.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-task-send",
+      "prompt": "Kdy se má prezentace poslat e-mailem?",
+      "options": [
+        "Nejpozději den před vystoupením",
+        "Až týden po vystoupení",
+        "Vždy 1. prosince bez ohledu na vystoupení"
+      ],
+      "answer": 0,
+      "explanation": "Termín je relativní k vlastnímu vystoupení. Konkrétní datum podklad nestanovuje.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "asia-task-coverage",
+      "prompt": "Která skupina odpovídá požadované části o hospodářství?",
+      "options": [
+        "Pouze jazyky a náboženství",
+        "Zemědělství, průmysl a služby",
+        "Pouze podnebí a vodstvo"
+      ],
+      "answer": 1,
+      "explanation": "Zadání pro charakteristiku hospodářství výslovně uvádí zemědělství, průmysl a služby.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "records": [],
+  "resource_records": [
+    {
+      "source_id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+      "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+      "subject": "geography",
+      "topic": "section-6c7bc2f03527eadf79645bc510ab81c3",
+      "reviewed": true,
+      "reviewed_on": "2026-12-01",
+      "language": "cs",
+      "title": "Regiony Asie – zadání prezentace",
+      "prompt": "Regiony Asie – zadání prezentace \nPožadavky ke zpracování prezentace: každý se prosím zapište k jednomu asijskému státu, na \nkterý následně zpracujete prezentaci v PowerPointu (v Canvě). Témata prezentací budou \nprezentována v takovém pořadí, v jakém jdou po sobě v tabulce. Prezentace si připravte cca \nna 8 minut. Váha prezentace bude 5. Z každého regionu musí být obsazeny minimálně 3 státy \n(vyjma Severní Asie).  \nPrezentace by měla zahrnovat: základní údaje o státu (vymezení polohy, státní zřízení, \nadministrativní členění, hlava státu atd.), přírodní podmínky (vodstvo, povrch, podnebí), \ncharakteristiku obyvatelstva (demografické údaje, rasy, jazyky, náboženství, kultura, \nproblémy) a charakteristiku hospodářství (zemědělství, průmysl, služby), památky a \nzajímavosti o daném státu (např. známe osobnosti, vynálezy apod.). Součástí prezentace by \nměly být obrázky, mapky / grafy tykající se daného státu a také alespoň tři zdroje, ze kterých \njste při tvorbě prezentace čerpali. Prezentaci mi prosím pošlete na email nejpozději den \npředem, než budete prezentovat, ať se na ní mohu ještě podívat. \n \nRegion  Stát Jméno tvůrce  \nJihozápadní Asie Bahrajn  \nIrák   \nIrán  \nIzrael   \n Jemen  \nJordánsko  \nKatar   \nKuvajt   \nLibanon  \nOmán   \nPalestina   \nSaúdská Arábie  \nSpojené arabské emiráty  \nSýrie  \nTurecko   \nZakavkazsko Arménie  \nÁzerbájdžán  \nGruzie  \nJižní Asie Afghánistán  \nBangladéš  \nBhútán  \nIndie  \nMaledivy  \nNepál  \nPákistán  \nSrí Lanka  \nJihovýchodní Asie Brunej  \n\nFilipíny  \nIndonésie  \nKambodža  \nLaos  \nMalajsie  \nMyanmar (Barma)  \nSingapur  \nThajsko  \nVietnam  \nVýchodní Timor  \nVýchodní Asie  Čína  \nJaponsko  \nJižní Korea  \nMongolsko  \nSeverní Korea  \nTchaj-wan  \nStřední Asie Kazachstán  \nKyrgyzstán  \nTádžikistán  \nTurkmenistán  \nUzbekistán  \nSeverní Asie Rusko",
+      "steps": [
+        "Vyber si asijský stát a ověř zápis do tabulky; z každého regionu mají být obsazeny alespoň tři státy s výjimkou Severní Asie.",
+        "Připrav přibližně osmiminutovou prezentaci v PowerPointu nebo Canvě podle úplného zadání. Zahrň základní údaje, přírodní podmínky, obyvatelstvo, hospodářství, památky a zajímavosti, obrázky, mapy nebo grafy a alespoň tři zdroje.",
+        "Termín prezentace ověř u vyučujícího. Podle zadání má být prezentace poslána e-mailem nejpozději den před prezentováním; konkrétní kalendářní datum v podkladu uvedeno není."
+      ],
+      "blocker": "K hotové prezentaci chybí tvůj vybraný stát, potvrzený zápis a datum prezentování. Tabulka v ověřeném podkladu má všechna pole jmen prázdná. Bez těchto údajů nelze připravit osobní výslednou prezentaci ani určit deadline. Zatím je zveřejněné celé zadání; žádný stát, zápis ani datum nejsou doplněné odhadem.",
+      "source_refs": [
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 1
+        },
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+          "page": 2
+        }
+      ]
+    }
+  ]
+}

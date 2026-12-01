@@ -2,5 +2,28 @@
   "schema": 1,
   "subject_id": "geography",
   "topic_id": "section-6c7bc2f03527eadf79645bc510ab81c3",
-  "artifacts": []
+  "artifacts": [
+    {
+      "id": "course-notes-v1",
+      "kind": "notes",
+      "path": "data/subjects/geography/topics/section-6c7bc2f03527eadf79645bc510ab81c3/derived/course-notes-v1/notes.json",
+      "review_status": "approved",
+      "sha256": "e8a8dc2ca6b971d4cce948f69bd17c189f1f908054ee792050e6f84288fd76b9",
+      "source_refs": [
+        {
+          "id": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+          "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613"
+        },
+        {
+          "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+          "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23"
+        },
+        {
+          "id": "637fbea096e31eb1cb166abe4a1b547b92981eba9f77a49516c4995747afc55e",
+          "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96"
+        }
+      ],
+      "title": "Nová sekce"
+    }
+  ]
 }

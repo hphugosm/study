@@ -1,0 +1,2319 @@
+{
+  "schema": 1,
+  "subject": "informatics",
+  "topic": "section-394b78fad40eff6696e9d17f728f4e2d",
+  "title": "Počítačové sítě a Internet",
+  "language": "cs",
+  "intro": "Od místní sítě a síťových zařízení k paketům, adresám a cestám Internetem. Obsahuje vyřešený návrh školní LAN, původní schémata, interaktivní modely a opravy technických zjednodušení podkladů.",
+  "sources": [
+    {
+      "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+      "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+      "title": "Computer Networks and LANs — očištěná studijní kopie",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6.pptx",
+      "extraction_url": "./extracted/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6.zip"
+    },
+    {
+      "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+      "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+      "title": "Pakety a IP adresy — ověřený studijní průvodce",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.pdf",
+      "extraction_url": "./extracted/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.zip"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lan-sit",
+      "title": "Co propojuje počítačová síť",
+      "summary": "Na příkladech domova a školy rozlišíš připojení zařízení, sdílení prostředků a síť sítí.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 4
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 5
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 6
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Počítačová síť (computer network) propojuje zařízení, která spolu mohou komunikovat a sdílet prostředky: soubory, tiskárny, úložiště nebo služby aplikací.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 4
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 5
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Propojení dvou telefonů přes Bluetooth je malá osobní síť. Školní počítačový systém je další příklad sítě. Internet je přesněji propojená síť sítí.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 4
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 5
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lan-lan-wan",
+      "title": "LAN a WAN: rozhoduje rozsah",
+      "summary": "Odlišíš místní síť od propojení sítí na větší vzdálenosti a zařadíš učebnu se switchem.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 8
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 9
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 10
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LAN (Local Area Network) obvykle pokrývá menší oblast, například domácnost, učebnu, školu či kancelář. WAN (Wide Area Network) propojuje sítě ve větším geografickém rozsahu, například mezi městy či zeměmi.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 8
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 9
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dvacet počítačů ve stejné učebně připojených ke stejnému switchi je v popsaném příkladu LAN. Samotný počet počítačů není definicí LAN.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 8
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 9
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "LAN",
+          "WAN"
+        ],
+        "rows": [
+          {
+            "label": "Rozsah",
+            "values": [
+              "Místní oblast",
+              "Větší geografické vzdálenosti"
+            ]
+          },
+          {
+            "label": "Příklad",
+            "values": [
+              "Učebna či škola",
+              "Propojení sítí mezi městy"
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/ceff229e173b93e17fb85949a6362c616e274d386e431d1490da4f6eb650b2c8.webp",
+          "alt": "Čtyři místní sítě propojené přes WAN",
+          "caption": "Původní schéma odlišuje zařízení uvnitř místních sítí a jejich propojení přes WAN (snímek 9).",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 9
+            }
+          ],
+          "source_media": "extracted/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6/media/package-image2.png",
+          "width": 576,
+          "height": 347
+        }
+      ]
+    },
+    {
+      "id": "lan-hardware",
+      "title": "Switch, router, modem a přístupový bod",
+      "summary": "Přiřadíš čtyřem síťovým prvkům jejich role a vysvětlíš domácí zařízení spojující více funkcí.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 11
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 12
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 13
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 15
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Switch propojuje kabelově připojená zařízení uvnitř LAN. Router propojuje různé sítě a rozhoduje o směrování provozu mezi nimi. Tyto role nejsou zaměnitelné.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 11
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 12
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 13
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Wireless access point (AP) připojuje bezdrátová zařízení do LAN pomocí Wi-Fi. Modem v úvodním modelu zajišťuje návaznost domácí či školní sítě na signál poskytovatele připojení (ISP).",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 11
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 12
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 13
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Domácí „Wi-Fi router“ často sdružuje router, switch, přístupový bod a firewall v jedné krabičce. Název výrobku tedy nemusí označovat jedinou funkci.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 11
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 12
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 13
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/32cf9408d7c48351fc10760f3a0a3b62b807a4f3a6022d7fb70a107abc1a757e.webp",
+          "alt": "Příklad LAN se serverem, switchem, routerem, modemem a bezdrátovými zařízeními",
+          "caption": "Původní příklad propojení různých typů zařízení; funkce switche, routeru a bezdrátového přístupu rozlišuj podle výkladu (snímky 8 a 11).",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 8
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 11
+            }
+          ],
+          "source_media": "extracted/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6/media/package-image1.png",
+          "width": 1041,
+          "height": 653
+        }
+      ]
+    },
+    {
+      "id": "lan-switch-mac",
+      "title": "Porty a cílová MAC adresa",
+      "summary": "Propojíš fyzický port switche s tabulkou MAC adres a rozpoznáš více rozhraní jednoho počítače.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 14
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Port switche je fyzická zásuvka pro ethernetový kabel. Každé takto připojené zařízení používá port; porty vyžadují také kabelová propojení mezi síťovými prvky.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 14
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 24
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 25
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Výukový model pro známý cíl: cílová MAC adresa → tabulka MAC adres → odpovídající port. Pokud je tiskárna v tabulce přiřazena k portu 4, switch pošle příslušná data tímto portem.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeden počítač může mít více MAC adres, například pro Ethernet a Wi-Fi. MAC (Media Access Control) v tomto výkladu souvisí se síťovým rozhraním; neztotožňuj ji s jediným jménem celého počítače.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lan-client-server",
+      "title": "Klient žádá, server poskytuje",
+      "summary": "Na souborové či webové službě poznáš směr požadavku a odpovědi mezi klientem a serverem.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 16
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Server je počítač nebo systém poskytující službu či prostředek jiným zařízením. Souborový server sdílí soubory, webový poskytuje webové stránky, tiskový spravuje tisk a herní sdílený herní svět.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Klient o službu žádá. Základní sled je klient → požadavek → server, následovaný odpovědí server → klient. Názvy popisují role v komunikaci.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lan-ochrana",
+      "title": "Ochrana sítě má více vrstev",
+      "summary": "Odlišíš pravidla firewallu, ochranu zařízení, účty a šifrování bezdrátové komunikace.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 17
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 18
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Firewall podle pravidel povoluje nebo blokuje síťovou komunikaci. Může být součástí routeru, softwarem v počítači nebo samostatným síťovým zařízením. Neznamená „blokuj úplně všechno“.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 17
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Antivirus řeší škodlivý software na zařízení; nenahrazuje proto roli firewallu při řízení síťové komunikace. Hesla a účty omezují přístup k počítačům, serverům, souborům a službám.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 17
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "WPA2/WPA3 v tomto přehledu zajišťují šifrování Wi-Fi komunikace. Jedna ochranná vrstva nenahrazuje všechny ostatní.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 17
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lan-vpn",
+      "title": "VPN: co pokrývá šifrovaný tunel",
+      "summary": "Sleduješ cestu přes VPN server a vysvětlíš, proč šifrované spojení neznamená úplnou anonymitu.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 18
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 20
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "VPN (Virtual Private Network) vytváří šifrované spojení mezi zařízením a VPN serverem. Model cesty je zařízení → šifrovaný tunel → VPN server → Internet.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 18
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mezi uvedené účely patří připojení do školní či firemní sítě zvenku nebo ochrana spojení v nedůvěryhodné síti. Web v uvedeném modelu vidí internetovou adresu VPN serveru místo běžné adresy připojení.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 18
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "VPN nezaručuje úplnou anonymitu. Webové služby i poskytovatel VPN mohou stále znát informace o uživateli; zakreslený tunel také nekončí „všude na Internetu“, ale u VPN serveru.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 18
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lan-kabel-wifi",
+      "title": "Kabel a Wi-Fi ve stejné škole",
+      "summary": "Porovnáš stabilní kabelové připojení se snadnějším pohybem zařízení při použití Wi-Fi.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 21
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 22
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kabelový Ethernet vyžaduje fyzické vedení a v prezentaci je uveden jako obvykle stabilní připojení. Wi-Fi používá rádiové spojení, umožňuje mobilitu a může ji ovlivnit rušení.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 21
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Škola může použít oba způsoby: stolní počítače zůstávají na místě, zatímco učitelé potřebují přenášet notebooky. Výhoda jednoho způsobu tedy nezakazuje využití druhého.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 21
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Ethernet",
+          "Wi-Fi"
+        ],
+        "rows": [
+          {
+            "label": "Přenos",
+            "values": [
+              "Kabel",
+              "Rádiové spojení"
+            ]
+          },
+          {
+            "label": "Praktické hledisko",
+            "values": [
+              "Fyzický kabel, obvykle stabilní",
+              "Mobilita, možné rušení"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lan-navrh",
+      "title": "Hotový návrh školní sítě",
+      "summary": "Propojíš 50 počítačů, 25 notebooků a 10 tiskáren a zkontroluješ rozpočet switchových portů.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Zadání požaduje dvě učebny po 25 kabelových počítačích, 25 učitelských notebooků přes Wi-Fi, deset tiskáren se smíšeným připojením a přístup k Internetu. Celkem je to 50+25+10=85 koncových zařízení, bez síťových prvků.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 23
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 24
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 25
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vzorová varianta volí podle modelu prezentace pět kabelových a pět bezdrátových tiskáren. Každá učebna má 48portový switch; oba jsou připojené k hlavnímu switchi. Hlavní switch spojuje také router/firewall, kabelové tiskárny a AP. Router má samostatnou návaznost na poskytovatele Internetu.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 23
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 24
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 25
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pro vlastní konkrétní rozpočet volíme hlavní 24portový switch a zakreslujeme jeden AP: 2 učební uplinky+1 router+5 tiskáren+1 AP=9 použitých portů, 15 volných. Každý učební switch využije 25 počítačových portů+1 uplink=26 z48, tedy 22 volných. Osmiporťák by pro tento hlavní switch nestačil.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 23
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 24
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 25
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeden symbol AP je logická varianta, nikoli doložený plán pokrytí budovy. Skutečný počet AP vyžaduje posoudit pokrytí a kapacitu; přidání každého samostatně kabelově připojeného AP spotřebuje další port. Notebooky a Wi-Fi tiskárny se do switchových portů samy přímo nezapočítávají.",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 23
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 24
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 25
+            }
+          ]
+        }
+      ],
+      "solutions": [
+        {
+          "format": "png",
+          "title": "Hotový diagram školní LAN",
+          "sha256": "04c9cd52742486c1d2cd80df8d9d9ad7f22568e6ea65536840f2039eab6df6f5",
+          "size": 127756,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/04c9cd52742486c1d2cd80df8d9d9ad7f22568e6ea65536840f2039eab6df6f5.png",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 23
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 24
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 25
+            }
+          ],
+          "width": 1600,
+          "height": 1184,
+          "id": "skolni-lan-png"
+        },
+        {
+          "format": "pdf",
+          "title": "Vzorové řešení LAN včetně portů a předpokladů",
+          "sha256": "5150a2ed65c4388bdbc9ea65069c964396a039ac4b36477962fe152a246b8487",
+          "size": 28873,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/5150a2ed65c4388bdbc9ea65069c964396a039ac4b36477962fe152a246b8487.pdf",
+          "source_refs": [
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 23
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 24
+            },
+            {
+              "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+              "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+              "page": 25
+            }
+          ],
+          "id": "skolni-lan-pdf"
+        }
+      ],
+      "interactive": {
+        "kind": "networking",
+        "title": "Navrhni kapacitu školní LAN",
+        "defaults": {
+          "mode": "lan",
+          "wiredPrinters": 5,
+          "mainPorts": 24
+        },
+        "source_refs": [
+          {
+            "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+            "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+            "page": 23
+          },
+          {
+            "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+            "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+            "page": 24
+          },
+          {
+            "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+            "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+            "page": 25
+          }
+        ]
+      }
+    },
+    {
+      "id": "packets-jednotky",
+      "title": "Paket a jeho obsah",
+      "summary": "Rozlišíš přenášená data od údajů pro jejich doručení a vysvětlíš, proč síť pracuje s menšími jednotkami.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Větší zpráva může cestovat jako více menších jednotek. Síť je může předávat jednotlivě; příjemce je zpracuje a podle použitého protokolu z nich sestaví původní informaci. Samotné rozdělení ještě nezaručuje doručení všech částí.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hlavička nese řídicí údaje, payload přenášený obsah. Podobá se to označenému balíku: adresní štítek pomáhá s doručením, obsah je tím, co posíláš. Analogie vysvětluje role, nikoli přesný formát síťových protokolů.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rozlišuj vrstvy hlaviček: zdrojová a cílová IP adresa patří IP; čísla portů patří TCP nebo UDP. Pole protokolu v IPv4 určuje, co IP přenáší dál. Nelze všechna pole zobrazená analyzátorem označit za jedinou IP hlavičku.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Délka IPv4 paketu a délka celého linkového rámce nejsou totéž. Rámec obaluje IP paket dalšími údaji pro místní přenos. Při čtení záznamu proto nejdřív urči, kterou vrstvu dané číslo popisuje.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "packets-adresy",
+      "title": "IPv4 IPv6 a MAC",
+      "summary": "Porovnáš délku IP adres a oddělíš adresování v IP síti od označení rozhraní při místním přenosu.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "IPv4 adresa má 32 bitů. V obvyklém desetinném zápisu jsou to čtyři čísla oddělená tečkami, každé od 0 do 255. Zdrojový příklad 192.168.1.25 je soukromá IPv4 adresa.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "IPv6 používá 128bitové adresy a větší adresní prostor. Zápis používá šestnáctkové skupiny oddělené dvojtečkami; příklad ze snímku je 2001:db8:85a3::8a2e:370:7334. Délka zapsaného řetězce není počet bitů adresy.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "MAC adresa se u Ethernetu a Wi‑Fi používá pro místní linkový přenos, IP adresa pro adresování a směrování v IP síti. Adresu vztahuj k síťovému rozhraní; notebook může mít více rozhraní.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Otázka ze snímku: co se spíše změní při přesunu notebooku z domova do školy? Očekávaná odpověď je IP adresa, protože se připojuješ k jiné IP síti. Není to však absolutní pravidlo o neměnné MAC adrese: operační systém může pro Wi‑Fi používat soukromou či měněnou MAC adresu.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "packets-nat",
+      "title": "Soukromé adresy a sdílená veřejná adresa",
+      "summary": "Vysvětlíš opakované soukromé adresy ve dvou domácnostech a běžný IPv4 překlad adres a portů.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dvě oddělené domácí sítě mohou obě používat například 192.168.1.20. Soukromé adresy nemají globálně jedinečný význam; v propojené soukromé síti ale musí adresování zůstat jednoznačné. Připojení dříve oddělených sítí se stejnými adresami může vytvořit konflikt.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Běžný domácí IPv4 router umožňuje více vnitřním zařízením sdílet veřejnou adresu pomocí překladu adres a portů, přesněji NAPT. Eviduje přeložené kombinace a odpovědi přesměruje příslušné komunikaci uvnitř sítě.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Jde o běžný model IPv4 připojení, nikoli o definici každé veřejné IP adresy nebo povinnost každé sítě. Neodvozuj z něj, že všechna zařízení na Internetu musí vždy sdílet jedinou adresu.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "packets-vrstvy",
+      "title": "Čtyři vrstvy a zapouzdření",
+      "summary": "Přiřadíš aplikaci transport IP a místní přenos k jejich rolím a projdeš obaly dat v obou směrech.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Čtyřvrstvý model rozděluje práci: aplikace určuje síťovou službu, transport přenos mezi aplikacemi, internetová vrstva IP adresování a směrování, přístupová vrstva přenos na aktuálním spoji. Jde o model funkcí, ne čtyři různé fyzické kabely.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Při odesílání se data zapouzdřují do dalších protokolových jednotek. U běžného příkladu s TCP dostanou TCP údaje, IP hlavičku a linkový obal. Na cíli probíhá zpracování v opačném pořadí. Payload nižší vrstvy přitom může obsahovat hlavičku i data vrstvy vyšší.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Příklady drž oddělené: HTTP a FTP patří k aplikacím, TCP a UDP k transportu, IP k internetové vrstvě, Ethernet a Wi‑Fi k místnímu přenosu. ICMP se týká internetové vrstvy, nikoli transportní služby TCP nebo UDP.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Vrstva",
+          "Příklady",
+          "Hlavní otázka"
+        ],
+        "rows": [
+          {
+            "label": "Aplikační",
+            "values": [
+              "Aplikační",
+              "HTTP, FTP",
+              "Jakou službu používáme?"
+            ]
+          },
+          {
+            "label": "Transportní",
+            "values": [
+              "Transportní",
+              "TCP, UDP",
+              "Jak přenášíme mezi aplikacemi?"
+            ]
+          },
+          {
+            "label": "Internetová",
+            "values": [
+              "Internetová",
+              "IP",
+              "Kam paket směrovat?"
+            ]
+          },
+          {
+            "label": "Přístupová",
+            "values": [
+              "Přístupová",
+              "Ethernet, Wi‑Fi",
+              "Jak přenést na aktuálním spoji?"
+            ]
+          }
+        ]
+      },
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "packets-vykon",
+      "title": "Kapacita latence a úzké místo",
+      "summary": "Rozlišíš množství přenesených dat za sekundu od zpoždění a najdeš omezující spoj v konkrétním řetězci.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Přenosová kapacita se udává například v Mbit/s nebo Gbit/s: říká, kolik bitů může spoj přenést za sekundu. Latence vyjadřuje zpoždění, typicky v milisekundách. Vyšší kapacita sama o sobě neznamená kratší dobu cesty jedné zprávy.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Příklad ze snímku 15: 1 Gbit/s → 100 Mbit/s → 1 Gbit/s. Omezující článek má 100 Mbit/s. Přenos přes celý řetězec nemůže dlouhodobě překonat kapacitu tohoto spoje; užitečná rychlost může být kvůli dalším vlivům i nižší.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Když do části sítě přichází více provozu, než může odcházet, pakety mohou čekat ve frontě. Čekání zvyšuje zpoždění; při zaplnění fronty se mohou zahazovat. Zahlcení proto může znamenat vyšší latenci i ztrátu paketů.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "packets-tcp-udp",
+      "title": "Co zajišťuje TCP a co UDP",
+      "summary": "Odlišíš spolehlivý uspořádaný proud TCP od datagramů UDP bez automatického doplňování ztracených zpráv.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "TCP nabízí aplikaci spolehlivý uspořádaný proud bajtů. Používá evidenci pořadí, potvrzování a opakování přenosu k nápravě ztrát. To není slib, že libovolně poškozené připojení bude vždy úspěšné: spojení může selhat.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "UDP přenáší datagramy bez vlastní záruky doručení a pořadí a samo neopakuje ztracená data. Potřebuje-li aplikace nad UDP spolehlivost nebo řazení, musí si příslušný mechanismus zajistit sama. UDP proto neznamená zaručeně rychlejší síť ani automaticky kratší latenci.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Při volbě přenosu uvažuj požadavek aplikace. U souboru bývá zásadní úplnost a pořadí; u živé komunikace mohou opožděná data ztratit cenu. Jsou to důvody pro návrh, nikoli pravidlo, že každý web vždy používá TCP a každé video vždy UDP.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Vlastnost",
+          "TCP",
+          "Samotné UDP"
+        ],
+        "rows": [
+          {
+            "label": "Doručení aplikaci",
+            "values": [
+              "Doručení aplikaci",
+              "Uspořádaný proud bajtů",
+              "Samostatné datagramy"
+            ]
+          },
+          {
+            "label": "Ztracená data",
+            "values": [
+              "Ztracená data",
+              "Mechanismy opakování přenosu",
+              "Bez automatického opakování"
+            ]
+          },
+          {
+            "label": "Pořadí",
+            "values": [
+              "Pořadí",
+              "Obnovuje pořadí proudu",
+              "Samo je nezaručuje"
+            ]
+          },
+          {
+            "label": "Síť bez zpoždění",
+            "values": [
+              "Síť bez zpoždění",
+              "Nezaručuje",
+              "Také nezaručuje"
+            ]
+          }
+        ]
+      },
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "packets-cesty",
+      "title": "Různé cesty a záloha",
+      "summary": "Sleduješ explicitní dvě trasy ze snímku 18 a vysvětlíš, kdy náhradní cesta pomůže při výpadku.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pakety nemusí vždy projít stejnou cestou ani dorazit ve stejném pořadí. Router vybírá, kam paket předat dál; různé cesty mohou mít odlišná zpoždění. Náhradní trasa pomůže jen tehdy, když existuje a síť ji umí použít.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ve slovním modelu snímku 18 je základní trasa A → R1 → R2 → R4 → B a alternativní A → R1 → R3 → R4 → B. Po výpadku R2 může fungovat druhá trasa. R1 a R4 jsou však v obou cestách: tento konkrétní model neřeší výpadek každého prvku.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Třídní aktivita na snímcích 4–5 rozděluje role mezi počítače, routery a čtyři nosiče částí zprávy. Samostatný obrázek snímku 5 ukazuje alternativu přes R3 přímo do B; není to totožná topologie jako slovní model snímku 18. Při vysvětlení vždy řekni, podle kterého modelu postupuješ.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rozděl role mezi A, R1–R4, B a čtyři nosiče částí zprávy.",
+            "Zvol model ze snímku 18: základní cesta vede přes R2 a R4, záložní přes R3 a R4.",
+            "Vyřaď R2 a sleduj, zda zbývá použitelná trasa. Současný výpadek R3 vyřadí obě uvedené větve.",
+            "Na příjmu porovnej pořadí příchodu s pořadím částí zprávy. Modelová čísla nejsou pole IP hlavičky."
+          ],
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 4
+        }
+      ],
+      "interactive": {
+        "kind": "networking",
+        "title": "Cesty paketů a pořadí částí zprávy",
+        "defaults": {
+          "mode": "packets"
+        },
+        "source_refs": [
+          {
+            "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+            "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+            "page": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "packets-fotografie",
+      "title": "Jak putuje fotografie",
+      "summary": "Sestavíš vysvětlení skutečné závěrečné otázky od dat fotografie přes směrování až po zpracování příjemcem.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fotografie je reprezentována daty. Aplikace je připraví k přenosu, nižší vrstvy doplní údaje potřebné pro doručení a informace cestuje po síti v menších jednotkách. Routery předávají IP pakety směrem k cíli.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na příjmu se zpracují protokolové obaly a data dostane příslušná aplikace. Zajištění úplnosti a pořadí záleží na použitých mechanismech; v příkladu s TCP je zajišťuje TCP. Z věty o „znovusestavení“ proto nevyvozuj, že síť sama vždy doručí všechno.",
+          "source_refs": [
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 4
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-lan-1",
+      "front": "Co je počítačová síť?",
+      "back": "Propojená zařízení, která mohou komunikovat a sdílet prostředky.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 4
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 5
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "card-lan-2",
+      "front": "Co znamená LAN?",
+      "back": "Local Area Network: síť v relativně malé oblasti, například učebně.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 8
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 9
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "card-lan-3",
+      "front": "Jaký je základní rozdíl WAN oproti LAN?",
+      "back": "WAN propojuje sítě na větších geografických vzdálenostech.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 8
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 9
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "card-lan-4",
+      "front": "Jak se liší switch a router?",
+      "back": "Switch propojuje zařízení uvnitř sítě; router propojuje různé sítě.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 11
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 12
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 13
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "card-lan-5",
+      "front": "K čemu slouží AP?",
+      "back": "Připojuje bezdrátová zařízení do LAN pomocí Wi-Fi.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 11
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 12
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 13
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "card-lan-6",
+      "front": "Co je port switche?",
+      "back": "Fyzická zásuvka pro ethernetový kabel.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "card-lan-7",
+      "front": "Jak může switch směrovat data ke známé tiskárně v modelu?",
+      "back": "Cílová MAC → tabulka MAC adres → odpovídající port.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "card-lan-8",
+      "front": "Kdo žádá o službu a kdo ji poskytuje?",
+      "back": "Klient žádá; server poskytuje službu a odpovídá.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "card-lan-9",
+      "front": "Nahrazuje antivirus firewall?",
+      "back": "Ne. Antivirus řeší škodlivý software na zařízení, firewall řídí komunikaci podle pravidel.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 17
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "card-lan-10",
+      "front": "Kde končí znázorněný VPN tunel?",
+      "back": "U VPN serveru; nejde o záruku úplné anonymity.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 18
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "card-lan-11",
+      "front": "Proč může škola kombinovat Ethernet a Wi-Fi?",
+      "back": "Pro pevné počítače využije kabely, pro mobilní notebooky bezdrátové připojení.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 21
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "id": "card-lan-12",
+      "front": "Kolik koncových zařízení vyžaduje školní úloha?",
+      "back": "85:50 počítačů+25 notebooků+10 tiskáren, bez síťových prvků.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "card-lan-13",
+      "front": "Kolik portů zabere učebna s25PC a jedním uplinkem?",
+      "back": "26; na48portovém switchi zůstane22 volných.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "card-lan-14",
+      "front": "Kolik hlavních portů používá naše varianta5wired tiskáren a1AP?",
+      "back": "9:2 učebny+1router+5tiskáren+1AP.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "card-packets-paket",
+      "front": "Proč lze větší zprávu rozdělit do paketů?",
+      "back": "Menší jednotky lze sítí přenášet a zpracovávat jednotlivě; příjemce z nich podle protokolu získá původní informaci.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-packets-hlavicka",
+      "front": "Jak se liší hlavička a payload?",
+      "back": "Hlavička obsahuje řídicí údaje pro přenos a zpracování; payload je přenášený obsah dané jednotky.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-packets-ip-delka",
+      "front": "Kolik bitů mají IPv4 a IPv6 adresy?",
+      "back": "IPv4 má 32 bitů, IPv6 128 bitů.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-packets-ipv4-cisla",
+      "front": "Jaký rozsah má jedno číslo v obvyklém zápisu IPv4?",
+      "back": "0 až 255; IPv4 se zapisuje čtyřmi takovými čísly oddělenými tečkami.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-packets-mac-ip",
+      "front": "Co odlišuje roli MAC a IP?",
+      "back": "MAC slouží místnímu linkovému přenosu, IP adresování a směrování v IP síti.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-packets-private-repeat",
+      "front": "Mohou dvě oddělené domácnosti mít zařízení 192.168.1.20?",
+      "back": "Ano. Soukromé adresy nemusí být globálně jedinečné; uvnitř propojené soukromé sítě musí být adresování jednoznačné.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-packets-ports",
+      "front": "Patří čísla TCP a UDP portů do samotné IP hlavičky?",
+      "back": "Ne. Patří do transportní hlavičky TCP nebo UDP, která je přenášena uvnitř IP paketu.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        },
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-packets-latence",
+      "front": "Čím se liší Mbit/s a ms?",
+      "back": "Mbit/s popisuje přenosovou kapacitu, ms zpoždění. Více kapacity samo nezaručuje menší latenci.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "card-packets-bottleneck",
+      "front": "Kde je úzké místo řetězce 1 Gbit/s → 100 Mbit/s → 1 Gbit/s?",
+      "back": "Ve spoji 100 Mbit/s; ostatní rychlejší spoje ho nezrychlí.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "card-packets-tcp",
+      "front": "Jakou podobu dat nabízí TCP aplikaci?",
+      "back": "Spolehlivý uspořádaný proud bajtů s mechanismy nápravy ztrát, nikoli záruku úspěchu při každém výpadku.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "card-packets-udp",
+      "front": "Opakuje samotné UDP ztracená data?",
+      "back": "Ne. Spolehlivost a pořadí musí případně zajistit aplikace či protokol nad UDP.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "card-packets-redundance",
+      "front": "Kdy náhradní trasa pomůže při výpadku?",
+      "back": "Když existuje použitelná jiná cesta a síť ji dokáže použít. Dvě trasy se společným prvkem nechrání před výpadkem tohoto prvku.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 4
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "quiz-lan-1",
+      "prompt": "Dvacet počítačů v učebně je připojeno ke stejnému switchi. Co je to v modelu?",
+      "options": [
+        "LAN",
+        "WAN mezi kontinenty",
+        "Samostatný VPN server"
+      ],
+      "answer": 0,
+      "explanation": "Místní učebna odpovídá příkladu LAN.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 8
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 9
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-2",
+      "prompt": "Který prvek propojuje různé sítě?",
+      "options": [
+        "Tiskárna",
+        "Router",
+        "Ethernetový kabel jako služba"
+      ],
+      "answer": 1,
+      "explanation": "Router má jinou roli než switch uvnitř LAN.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 11
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 12
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 13
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-3",
+      "prompt": "Co umožňuje AP?",
+      "options": [
+        "Pouze ukládání souborů",
+        "Přeměnu každé LAN na WAN",
+        "Bezdrátové připojení do LAN"
+      ],
+      "answer": 2,
+      "explanation": "AP připojuje zařízení pomocí Wi-Fi.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 11
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 12
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 13
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-4",
+      "prompt": "V tabulce je cílová MAC tiskárny u portu4. Kam směřuje popsaný přenos?",
+      "options": [
+        "Do portu4",
+        "Náhodně do jiného portu",
+        "Vždy do Internetu"
+      ],
+      "answer": 0,
+      "explanation": "Známá cílová MAC je přiřazená konkrétnímu portu.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-5",
+      "prompt": "Proč může mít jeden počítač více MAC adres?",
+      "options": [
+        "MAC vždy označuje tiskárnu",
+        "Může mít Ethernet i Wi-Fi rozhraní",
+        "Protože každá webová stránka přidá port"
+      ],
+      "answer": 1,
+      "explanation": "Prezentace uvádí například samostatné adresy pro Ethernet a Wi-Fi.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-6",
+      "prompt": "Kdo v základním modelu posílá požadavek na webovou službu?",
+      "options": [
+        "Pouze switch",
+        "Pouze firewall",
+        "Klient"
+      ],
+      "answer": 2,
+      "explanation": "Klient žádá server o službu; server odpovídá.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-7",
+      "prompt": "Jak firewall rozhoduje o komunikaci?",
+      "options": [
+        "Podle pravidel ji povoluje či blokuje",
+        "Vždy blokuje veškerý provoz",
+        "Pouze přidává tiskárny do sítě"
+      ],
+      "answer": 0,
+      "explanation": "Firewall není prosté vypnutí veškeré komunikace.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 17
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-8",
+      "prompt": "Které přiřazení odpovídá prezentaci?",
+      "options": [
+        "Antivirus nahrazuje všechny vrstvy",
+        "WPA2/WPA3: šifrování Wi-Fi",
+        "Firewall: jen sdílení souborů"
+      ],
+      "answer": 1,
+      "explanation": "Ochrana sítě využívá více různých vrstev.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 17
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-9",
+      "prompt": "Co VPN podle prezentace nezaručuje?",
+      "options": [
+        "Šifrované spojení k VPN serveru",
+        "Možnost přístupu do vzdálené sítě",
+        "Úplnou anonymitu"
+      ],
+      "answer": 2,
+      "explanation": "Informace o uživateli mohou stále znát služby nebo poskytovatel VPN.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 18
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-10",
+      "prompt": "Proč použít Wi-Fi pro učitelské notebooky?",
+      "options": [
+        "Umožňuje mobilitu",
+        "Nikdy ji neovlivní rušení",
+        "Nevyžaduje žádné síťové prvky"
+      ],
+      "answer": 0,
+      "explanation": "Mobilita je výhodou proti fyzickému kabelu.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 21
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-11",
+      "prompt": "Kolik koncových zařízení obsahuje přesné zadání?",
+      "options": [
+        "75",
+        "85",
+        "95"
+      ],
+      "answer": 1,
+      "explanation": "50PC+25notebooků+10tiskáren=85, síťové prvky se do tohoto součtu nezahrnují.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-12",
+      "prompt": "Kolik portů potřebuje učební switch pro25PC a1uplink?",
+      "options": [
+        "25",
+        "24",
+        "26"
+      ],
+      "answer": 2,
+      "explanation": "Uplink je také kabelové spojení a spotřebuje port.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-13",
+      "prompt": "Jaký je počet použitých hlavních portů naší varianty?",
+      "options": [
+        "9",
+        "8",
+        "85"
+      ],
+      "answer": 0,
+      "explanation": "2učebny+1router+5wired tiskáren+1AP=9.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "quiz-lan-14",
+      "prompt": "Co platí o jednom AP v našem výkresu?",
+      "options": [
+        "Dokazuje pokrytí celé školy",
+        "Je to logický model; počet v budově vyžaduje posouzení",
+        "Zaručuje neomezený počet klientů"
+      ],
+      "answer": 1,
+      "explanation": "Zadání neobsahuje měření pokrytí ani kapacitní plán.",
+      "source_refs": [
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 23
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 24
+        },
+        {
+          "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+          "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-ipv6",
+      "prompt": "Která dvojice správně uvádí délky IP adres?",
+      "options": [
+        "IPv4 128 bitů, IPv6 32 bitů",
+        "IPv4 32 bitů, IPv6 128 bitů",
+        "Obě 32 bitů"
+      ],
+      "answer": 1,
+      "explanation": "Délka v bitech není počet znaků adresy. IPv6 má větší adresní prostor.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-payload",
+      "prompt": "Co nejlépe odpovídá pojmu payload?",
+      "options": [
+        "Obsah přenášený danou jednotkou",
+        "Vždy pouze cílová IP adresa",
+        "Vždy jen seznam routerů"
+      ],
+      "answer": 0,
+      "explanation": "Hlavička nese řídicí údaje, payload obsah. U nižší vrstvy může payload zahrnovat i hlavičku vyšší vrstvy.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        },
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-ip-zmena",
+      "prompt": "Jaký závěr odpovídá přesunu notebooku z domova do školy?",
+      "options": [
+        "MAC je za všech okolností neměnná",
+        "IP se musí změnit každou sekundu",
+        "IP se při změně sítě může změnit; ani MAC není bez výjimek neměnná"
+      ],
+      "answer": 2,
+      "explanation": "Očekávaná změna v jiné IP síti je IP adresa. Soukromé a měněné MAC adresy ale vyvracejí absolutní pravidlo o MAC.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-private",
+      "prompt": "Dvě oddělené domácnosti mají adresu 192.168.1.20. Co platí?",
+      "options": [
+        "Je to automaticky globální konflikt",
+        "V oddělených soukromých sítích je takové opakování možné",
+        "Žádná soukromá adresa nesmí obsahovat číslo 20"
+      ],
+      "answer": 1,
+      "explanation": "Soukromý adresní prostor lze opakovaně použít. Konflikt může vzniknout při propojení překrývajících se sítí.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-porty",
+      "prompt": "Kde jsou v běžném TCP/IP přenosu TCP porty?",
+      "options": [
+        "V hlavičce TCP uvnitř IP paketu",
+        "V samotné IP hlavičce místo IP adres",
+        "Pouze v MAC adrese"
+      ],
+      "answer": 0,
+      "explanation": "IP a TCP jsou různé vrstvy. Analyzátor může zobrazovat obě současně.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 1
+        },
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-layer",
+      "prompt": "Která vrstva v uvedeném modelu řeší IP adresování a směrování?",
+      "options": [
+        "Aplikační",
+        "Přístupová",
+        "Internetová"
+      ],
+      "answer": 2,
+      "explanation": "Transport řeší TCP/UDP mezi aplikacemi; přístupová vrstva místní spoj.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-bandwidth",
+      "prompt": "Které tvrzení správně odlišuje latenci od kapacity?",
+      "options": [
+        "Ms a Mbit/s jsou dvě jednotky stejné veličiny",
+        "Vyšší kapacita sama nezaručuje kratší latenci",
+        "Každá1Gbit/s síť má nulovou latenci"
+      ],
+      "answer": 1,
+      "explanation": "Kapacita popisuje přenos za sekundu, latence dobu zpoždění.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-limit",
+      "prompt": "Který článek omezuje řetězec 1 Gbit/s → 100 Mbit/s → 1 Gbit/s?",
+      "options": [
+        "Spoj 100 Mbit/s",
+        "Součet všech tří rychlostí",
+        "Žádný, celek musí mít 1 Gbit/s"
+      ],
+      "answer": 0,
+      "explanation": "Data musí projít i nejpomalejším článkem. Užitečný přenos může být ještě nižší.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-udp",
+      "prompt": "Co zajišťuje samotné UDP?",
+      "options": [
+        "Automatické opakování všech ztracených dat",
+        "Zaručené zachování pořadí",
+        "Datagramový přenos bez vlastní záruky doručení a pořadí"
+      ],
+      "answer": 2,
+      "explanation": "Aplikace nad UDP mohou doplnit vlastní mechanismy; UDP samo je neposkytuje.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-fronta",
+      "prompt": "Co může způsobit plná fronta při zahlcení?",
+      "options": [
+        "Vytvoří novou nekonečně rychlou linku",
+        "Zahazování paketů",
+        "Automaticky změní IPv4 na IPv6"
+      ],
+      "answer": 1,
+      "explanation": "Čekání před plnou frontou zvyšuje latenci; plná fronta může znamenat ztrátu dat.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-router2",
+      "prompt": "Kudy lze obejít R2 ve slovním modelu snímku18?",
+      "options": [
+        "A → R1 → R3 → R4 → B",
+        "A → R2 → R4 → B",
+        "A → R1 → R2 → R3 → B"
+      ],
+      "answer": 0,
+      "explanation": "Snímek18 výslovně uvádí alternativu přes R3 a R4. Nezaměňujeme ji s jiným obrázkem snímku5.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "quiz-packets-singlepoint",
+      "prompt": "Dvě trasy ze snímku18 sdílejí R4. Co znamená jeho výpadek v tomto modelu?",
+      "options": [
+        "Vždy se bez dalšího vytvoří třetí trasa",
+        "R4 se automaticky přejmenuje na R3",
+        "Ani jedna z těchto dvou tras už není průchozí"
+      ],
+      "answer": 2,
+      "explanation": "Redundance jedné větve neodstraňuje společné body selhání.",
+      "source_refs": [
+        {
+          "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+          "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+          "page": 4
+        }
+      ]
+    }
+  ]
+}

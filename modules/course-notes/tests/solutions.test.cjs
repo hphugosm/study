@@ -50,3 +50,13 @@ test('reader renders DOCX as a download only and retains PNG lazy preview and XL
   assert.ok(walk(boxes[2]).some(n=>n.tagName==='a'&&n.href.endsWith('.xlsx')));assert.ok(!walk(boxes[2]).some(n=>['img','iframe','object','embed'].includes(n.tagName)));assert.equal(calls.length,1);assert.ok(calls[0].endsWith('.json'));
  }finally{dispose?.();global.document=previous.document;global.fetch=previous.fetch;if(previous.storage)Object.defineProperty(global,'localStorage',previous.storage);else delete global.localStorage;}
 });
+
+test('PDF study solutions remain bound to their exact release digest, format and evidence',async()=>{
+ const {validateContent,safeSolutionURL}=await load(),base=await content();
+ const value={...structuredClone(lesson(base).solutions[0]),id:'worked-network-plan',format:'pdf',title:'Vysvětlený návrh sítě',sha256:'c'.repeat(64)};
+ value.url=`https://github.com/hphugosm/study/releases/download/studylo-learning-v1/${value.sha256}.pdf`;
+ lesson(base).solutions=[value];assert.equal(validateContent(base),base);assert.equal(safeSolutionURL(value),value.url);
+ for(const change of [v=>v.url=v.url.replace('.pdf','.docx'),v=>v.sha256='d'.repeat(64),v=>v.url=v.url.replace('studylo-learning-v1','studylo-materials-v1'),v=>v.format='svg',v=>v.size=25000001,v=>v.source_refs=[]]){
+  const invalid=structuredClone(base);change(lesson(invalid).solutions[0]);assert.throws(()=>validateContent(invalid));
+ }
+});

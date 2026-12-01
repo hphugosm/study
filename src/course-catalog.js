@@ -2258,11 +2258,28 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Počítačové sítě a Internet",
     "label": "JU3AB",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma je v kurzu; zveřejněné podklady ani výpisky zatím nejsou k dispozici.",
-    "materials": []
+    "sourceCount": 2,
+    "lessonCount": 17,
+    "questionCount": 26,
+    "description": "Od místní sítě a síťových zařízení k paketům, adresám a cestám Internetem. Obsahuje vyřešený návrh školní LAN, původní schémata, interaktivní modely a opravy technických zjednodušení podkladů.",
+    "materials": [
+      {
+        "title": "Computer Networks and LANs — očištěná studijní kopie",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6.pptx",
+        "sourceId": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
+        "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6"
+      },
+      {
+        "title": "Pakety a IP adresy — ověřený studijní průvodce",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.pdf",
+        "sourceId": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+        "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f"
+      }
+    ],
+    "content_url": "modules/course-notes/content/informatics/section-394b78fad40eff6696e9d17f728f4e2d.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-informatics-82e53b49c1573ef83a670137e16fb3d3",
@@ -4238,11 +4255,35 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Nová sekce",
     "label": "JU3ABCDE",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma je v kurzu; zveřejněné podklady ani výpisky zatím nejsou k dispozici.",
-    "materials": []
+    "sourceCount": 3,
+    "lessonCount": 16,
+    "questionCount": 12,
+    "description": "Asie: školní seznam 80 mapových pojmů a přesné požadavky na prezentaci. Procvičíš rubriky a přípravu práce; polohový klíč ani hotovou prezentaci bez zvoleného státu tyto podklady neposkytují.",
+    "materials": [
+      {
+        "title": "Regiony Asie — zadání prezentace",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23.pdf",
+        "sourceId": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
+        "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23"
+      },
+      {
+        "title": "Asie — pojmy do slepé mapy",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613.pdf",
+        "sourceId": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
+        "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613"
+      },
+      {
+        "title": "Asie — němá mapa (očištěná studijní kopie)",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96.jpg",
+        "sourceId": "637fbea096e31eb1cb166abe4a1b547b92981eba9f77a49516c4995747afc55e",
+        "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96"
+      }
+    ],
+    "content_url": "modules/course-notes/content/geography/section-6c7bc2f03527eadf79645bc510ab81c3.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-geography-593da77ad93f6770be53c51b18ab885b",

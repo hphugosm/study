@@ -70,3 +70,23 @@ For these subjects missing language metadata or `cs` fails the check. Other
 subjects may omit it. Original quotations and the original bilingual Law
 vocabulary remain valid; no ASCII or word-based language detection is used.
 The Czech calendar, settings and navigation remain application controls.
+
+### Tasks explicitly assigned inside a source document
+
+A reviewed PDF can itself contain an assignment without being a Moodle `assign`
+activity. Such records live separately in canonical `resource_records` and in the
+browser `reviewedResourceAssignments` registry. They use `source_id` + exact
+`sha256`, subject/topic, explicit review/date/language, the original plain-text
+prompt, steps, nonempty source references and a concrete `blocker`. They cannot
+specify an activity version, deadline, calendar type, downloads or a completed
+solution. The stable card ID is `resource-<source_id>` and origin is
+`reviewed-resource`, never a fabricated Moodle assignment.
+
+The runtime admits a record only when its exact PDF is still an approved file in
+the current public feed and in the same available, current listed Moodle topic's
+published materials. Removed, held, unavailable, changed or differently filed
+sources do not display the old task. No extra document fetch is performed. The
+full teacher prompt remains in the task's instructions panel, while missing
+personal inputs remain visible. Relative instructions such as “the day before
+presenting” do not establish an absolute calendar deadline; these tasks do not
+enter the calendar.
