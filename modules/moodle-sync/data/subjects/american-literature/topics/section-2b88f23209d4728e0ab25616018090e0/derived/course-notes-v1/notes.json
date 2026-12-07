@@ -1,0 +1,1329 @@
+{
+  "schema": 1,
+  "subject": "american-literature",
+  "topic": "section-2b88f23209d4728e0ab25616018090e0",
+  "title": "The Contemporary Period: The Beat Generation",
+  "language": "en",
+  "intro": "Model interpretations for all 14 tasks in the attached America worksheet, with explanations and practice. These are attachment study preparation, not an official answer key or the student’s personal views. The full Moodle activity instructions remain unread, so this does not establish completion of the whole homework.",
+  "sources": [
+    {
+      "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+      "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+      "title": "America - original student worksheet",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4.pdf",
+      "extraction_url": "./extracted/e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4.zip"
+    },
+    {
+      "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+      "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+      "title": "America - model study answers in the original worksheet",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.pdf",
+      "extraction_url": "./extracted/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.zip"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "america-comprehension-1",
+      "title": "Who is the speaker addressing in the poem?",
+      "summary": "America is both a personified addressee and part of the speaker’s own identity.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-1 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-1 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Who is the speaker addressing in the poem?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "comprehension-1 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: He addresses America as if it were a person: its society, government and people. Later he identifies himself with America, making the address partly a conversation with himself.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-1 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: Personification makes a national argument intimate; the change to self-address complicates the division between critic and country.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-1 - model study answer"
+            }
+          ]
+        }
+      ],
+      "solutions": [
+        {
+          "id": "america-attachment-preparation-pdf",
+          "title": "Complete attached worksheet with model study answers",
+          "format": "pdf",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "size": 67745,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.pdf",
+          "preparation": true,
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "comprehension-1 - original question or instructions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-comprehension-2",
+      "title": "How does the speaker describe his relationship with America?",
+      "summary": "Anger, pressure and alienation coexist with emotional involvement and belonging.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-2 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: How does the speaker describe his relationship with America?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "comprehension-2 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: He feels exhausted, pressured and alienated, yet remains emotionally involved. His later identification with America shows that his anger also involves belonging and self-criticism.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-2 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: The opening complaint and the later shift in identity support an ambivalent relationship, rather than simple rejection.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-2 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-comprehension-3",
+      "title": "What complaints does the speaker make about America?",
+      "summary": "The speaker connects private vulnerability with war, consumer values, conformity and injustice.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-3 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-3 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: What complaints does the speaker make about America?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "comprehension-3 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: He attacks war and nuclear weapons, materialism, pressure to conform, media authority and injustice toward outsiders and the poor. National power contrasts with his own vulnerability.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-3 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: These complaints connect private distress with social structures; they are voiced by a poetic speaker, not presented as a neutral report.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-3 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-comprehension-4",
+      "title": "Why does the speaker mention Russia and communism?",
+      "summary": "Communist memories and an exaggerated Russian threat expose Cold War conformity and media fear.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-4 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-4 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Why does the speaker mention Russia and communism?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "comprehension-4 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: They expose Cold War fear and the treatment of political dissent. His communist memories challenge conformity; the exaggerated Russian-threat speech satirizes television propaganda rather than endorsing it.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-4 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: The speaker explicitly links the caricature to television and then questions it, signalling distance from its claims and prejudiced language.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-4 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-comprehension-5",
+      "title": "What examples of consumer culture appear in the poem?",
+      "summary": "Shopping, magazines, cars and the comic sale of stanzas show the reach of commercial values.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-5 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-5 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: What examples of consumer culture appear in the poem?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "comprehension-5 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: The supermarket, Time magazine, cars, factories and the comic sale of poetic stanzas evoke consumer culture. Even poetry is advertised like a product with a price and down payment.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-5 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: The commercial vocabulary makes the pressure to measure value through money visible.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "comprehension-5 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-close-reading-1",
+      "title": "Which lines seem humorous, and which seem serious?",
+      "summary": "Comic exaggeration coexists with serious concerns about war, injustice and fear.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "close-reading-1 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "close-reading-1 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Which lines seem humorous, and which seem serious?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "close-reading-1 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: Humour appears in shopping with good looks and selling stanzas like cars. War, poverty and injustice are serious concerns. The Russian-threat caricature mixes absurd comedy with a serious attack on fear.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "close-reading-1 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: Humour does not cancel the criticism: shifts in tone make contradictions and suffering harder to ignore.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "close-reading-1 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-close-reading-2",
+      "title": "Why might Ginsberg repeat the word “America” throughout the poem?",
+      "summary": "Repeated direct address creates urgency, unity and an intimate national argument.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "close-reading-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "close-reading-2 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Why might Ginsberg repeat the word “America” throughout the poem?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "close-reading-2 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: The repeated direct address creates an insistent, speech-like rhythm, like an argument or litany. It holds the changing subjects together and makes national problems feel personal.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "close-reading-2 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: Repetition sustains the addressee even when the voice moves between accusation, confession, satire and commitment.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "close-reading-2 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-close-reading-3",
+      "title": "How does the poem reflect life in the 1950s?",
+      "summary": "Atomic anxiety, anti-communist suspicion, mass media and industrial consumption shape the 1956 setting.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "close-reading-3 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "close-reading-3 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: How does the poem reflect life in the 1950s?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "close-reading-3 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: Its 1956 setting includes atomic anxiety, anti-communist suspicion, mass media, cars and industrial prosperity. The outsider speaker resists the demand to be respectable, productive and politically conformist.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "close-reading-3 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: These details place personal rebellion within the social pressures represented by the poem; prosperity does not benefit everyone equally.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "close-reading-3 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-theme-symbol",
+      "title": "Theme and symbol: dissatisfaction and money",
+      "summary": "A model reading links dissatisfaction and money to unequal power and consumer definitions of worth.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "theme-symbol - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "theme-symbol - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Read America again and look for the following symbols and themes. Choose at least one theme and at least one symbol and write what you think it means and where you see it. How does it affect your overall understanding of the poem? Remember to take the time period into account. The 1950s in the USA was quite different than it is today.\n\nThemes:\nDissatisfaction\n(In)sanity/Madness\nSociety and Class in America\n\nSymbols:\nMoney\nAmerica\nDrugs/Alcohol",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1,
+              "locator": "theme-symbol - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: Model interpretation: dissatisfaction appears in the opening exhaustion and protests against national demands (p. 1). Money symbolizes unequal power: his small cash balance and the supermarket contrast need with purchasing power (p. 1). In the 1956 consumer setting, this makes the poem a protest against defining worth through wealth, while its self-identification complicates the protest.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "theme-symbol - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: This is one possible reading, not the student’s personal opinion. The theme and symbol work together: dissatisfaction is both intimate and social.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 1,
+              "locator": "theme-symbol - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-analysis-1",
+      "title": "Is the speaker criticizing America because he hates it or because he cares about it? Explain.",
+      "summary": "The speaker’s critical attachment combines anger with hope for a more humane country.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-1 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-1 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Is the speaker criticizing America because he hates it or because he cares about it? Explain.",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 2,
+              "locator": "analysis-1 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: A strong reading is that he criticizes because he cares, though affection and anger coexist. He asks for a more humane America, identifies with it and ends by offering to contribute on his own terms.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-1 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: The ending and self-identification support critical attachment; the intensity of the opening prevents a purely celebratory reading.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-1 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-analysis-2",
+      "title": "Does the poem offer solutions, or only criticism? Why might that matter?",
+      "summary": "The poem gestures toward peace and participation without providing a detailed political programme.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-2 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Does the poem offer solutions, or only criticism? Why might that matter?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 2,
+              "locator": "analysis-2 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: It offers no detailed political programme, but gestures toward peace, solidarity, self-examination and participation. The final commitment gives the criticism a direction: an outsider can help change the country without accepting all its demands.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-2 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: The absence of a blueprint leaves contradictions open, while the ending prevents criticism from becoming simple withdrawal.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-2 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-analysis-3",
+      "title": "In what ways is “America” both patriotic and anti-establishment?",
+      "summary": "Claiming a place in America can coexist with challenging its institutions and social pressures.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-3 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-3 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: In what ways is “America” both patriotic and anti-establishment?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 2,
+              "locator": "analysis-3 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: It is patriotic in claiming a place within America and caring about its future. It is anti-establishment in challenging militarism, commercial values, media power and conformity. Belonging becomes a reason to dissent.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-3 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: The speaker expands who can belong: participation need not mean obedience to institutions or conventional respectability.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-3 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-analysis-4",
+      "title": "How does Ginsberg portray mental health and identity in the poem?",
+      "summary": "Poetic distress and shifting identity invite interpretation, rather than a clinical diagnosis.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-4 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-4 - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: How does Ginsberg portray mental health and identity in the poem?",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 2,
+              "locator": "analysis-4 - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: The speaker describes distress, analysis and unstable self-perception while questioning a society that calls itself rational. His identity shifts between individual outsider and nation. The final reference to queerness connects difference with participation; the poetic persona does not establish a clinical diagnosis.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-4 - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: Private and national identities overlap. Provocative self-description and irony should not be treated as medical evidence about the author or reader.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "analysis-4 - model study answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "america-allusions",
+      "title": "Historical allusions: power, class and belonging",
+      "summary": "Historical allusions connect power, class, justice and the conversion of art into a commodity.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "allusions - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "allusions - model study answer"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Original worksheet task: Part of what makes America have poetic power, and although distant at times, relatability, is its historical references. Try to find some of these references and relate them to the themes and symbols you previously thought about. An example of a historical reference is the atomic bomb or Leon Trotsky. Good Luck!",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 2,
+              "locator": "allusions - original question or instructions"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Model answer: The atomic bomb (p. 1) evokes destructive national power and wartime anxiety. Trotskyites (p. 1) evoke a dissenting revolutionary tradition, complicating anti-communist conformity. The Wobblies (p. 1), a radical labour movement, connect to class and worker solidarity. Sacco and Vanzetti and the Scottsboro defendants (p. 2) evoke contested justice and excluded outsiders. Henry Ford (p. 2) evokes industrial mass production: the comparison with stanzas turns poetry into a commodity. Together these references link dissatisfaction to power, class, money and belonging.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "allusions - model study answer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Why this reading works: These are explanatory historical identifications, not endorsements of every political position evoked. The poem reuses earlier campaigns in its 1956 present; its appeals should not be read as a literal current-events timetable.",
+          "source_refs": [
+            {
+              "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+              "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+              "page": 2,
+              "locator": "allusions - model study answer"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-america-comprehension-1",
+      "front": "Who is the speaker addressing in the poem?",
+      "back": "Model reading: He addresses America as if it were a person: its society, government and people. Later he identifies himself with America, making the address partly a conversation with himself.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-1 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-1 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-comprehension-2",
+      "front": "How does the speaker describe his relationship with America?",
+      "back": "Model reading: He feels exhausted, pressured and alienated, yet remains emotionally involved. His later identification with America shows that his anger also involves belonging and self-criticism.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-2 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-comprehension-3",
+      "front": "What complaints does the speaker make about America?",
+      "back": "Model reading: He attacks war and nuclear weapons, materialism, pressure to conform, media authority and injustice toward outsiders and the poor. National power contrasts with his own vulnerability.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-3 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-3 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-comprehension-4",
+      "front": "Why does the speaker mention Russia and communism?",
+      "back": "Model reading: They expose Cold War fear and the treatment of political dissent. His communist memories challenge conformity; the exaggerated Russian-threat speech satirizes television propaganda rather than endorsing it.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-4 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-4 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-comprehension-5",
+      "front": "What examples of consumer culture appear in the poem?",
+      "back": "Model reading: The supermarket, Time magazine, cars, factories and the comic sale of poetic stanzas evoke consumer culture. Even poetry is advertised like a product with a price and down payment.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-5 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-5 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-close-reading-1",
+      "front": "Which lines seem humorous, and which seem serious?",
+      "back": "Model reading: Humour appears in shopping with good looks and selling stanzas like cars. War, poverty and injustice are serious concerns. The Russian-threat caricature mixes absurd comedy with a serious attack on fear.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "close-reading-1 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "close-reading-1 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-close-reading-2",
+      "front": "Why might Ginsberg repeat the word “America” throughout the poem?",
+      "back": "Model reading: The repeated direct address creates an insistent, speech-like rhythm, like an argument or litany. It holds the changing subjects together and makes national problems feel personal.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "close-reading-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "close-reading-2 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-close-reading-3",
+      "front": "How does the poem reflect life in the 1950s?",
+      "back": "Model reading: Its 1956 setting includes atomic anxiety, anti-communist suspicion, mass media, cars and industrial prosperity. The outsider speaker resists the demand to be respectable, productive and politically conformist.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "close-reading-3 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "close-reading-3 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-theme-symbol",
+      "front": "Give one model interpretation linking a theme and symbol in America.",
+      "back": "Model reading: Model interpretation: dissatisfaction appears in the opening exhaustion and protests against national demands (p. 1). Money symbolizes unequal power: his small cash balance and the supermarket contrast need with purchasing power (p. 1). In the 1956 consumer setting, this makes the poem a protest against defining worth through wealth, while its self-identification complicates the protest.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "theme-symbol - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "theme-symbol - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-analysis-1",
+      "front": "Is the speaker criticizing America because he hates it or because he cares about it? Explain.",
+      "back": "Model reading: A strong reading is that he criticizes because he cares, though affection and anger coexist. He asks for a more humane America, identifies with it and ends by offering to contribute on his own terms.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-1 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-1 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-analysis-2",
+      "front": "Does the poem offer solutions, or only criticism? Why might that matter?",
+      "back": "Model reading: It offers no detailed political programme, but gestures toward peace, solidarity, self-examination and participation. The final commitment gives the criticism a direction: an outsider can help change the country without accepting all its demands.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-2 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-analysis-3",
+      "front": "In what ways is “America” both patriotic and anti-establishment?",
+      "back": "Model reading: It is patriotic in claiming a place within America and caring about its future. It is anti-establishment in challenging militarism, commercial values, media power and conformity. Belonging becomes a reason to dissent.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-3 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-3 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-analysis-4",
+      "front": "How does Ginsberg portray mental health and identity in the poem?",
+      "back": "Model reading: The speaker describes distress, analysis and unstable self-perception while questioning a society that calls itself rational. His identity shifts between individual outsider and nation. The final reference to queerness connects difference with participation; the poetic persona does not establish a clinical diagnosis.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-4 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-4 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "card-america-allusions",
+      "front": "How do historical allusions connect with the poem’s themes?",
+      "back": "Model reading: The atomic bomb (p. 1) evokes destructive national power and wartime anxiety. Trotskyites (p. 1) evoke a dissenting revolutionary tradition, complicating anti-communist conformity. The Wobblies (p. 1), a radical labour movement, connect to class and worker solidarity. Sacco and Vanzetti and the Scottsboro defendants (p. 2) evoke contested justice and excluded outsiders. Henry Ford (p. 2) evokes industrial mass production: the comparison with stanzas turns poetry into a commodity. Together these references link dissatisfaction to power, class, money and belonging.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "allusions - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "allusions - model study answer"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "quiz-america-1",
+      "prompt": "Who is the principal addressee in the model reading?",
+      "options": [
+        "Only a named political opponent",
+        "America, personified, and eventually also the speaker himself",
+        "Only a future generation"
+      ],
+      "answer": 1,
+      "explanation": "Personification makes the national argument intimate, and the speaker’s self-identification complicates the distinction between country and critic.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-1 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-1 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "quiz-america-2",
+      "prompt": "How should the exaggerated Russian-threat passage be read in this model interpretation?",
+      "options": [
+        "As an official foreign-policy proposal",
+        "As an unqualified endorsement of every claim it makes",
+        "As satire of fear amplified by television"
+      ],
+      "answer": 2,
+      "explanation": "The speaker attributes this threatening picture to television and questions it; the caricature therefore calls for critical reading.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-4 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-4 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "quiz-america-3",
+      "prompt": "What does the comic sale of poetic stanzas help criticize?",
+      "options": [
+        "The extension of commercial values even to poetry",
+        "The complete absence of money from public life",
+        "A technical rule about how many lines poems contain"
+      ],
+      "answer": 0,
+      "explanation": "Prices and a down payment present stanzas like consumer goods, exposing the pressure to measure value through money.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "comprehension-5 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "comprehension-5 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "quiz-america-4",
+      "prompt": "What is one effect of repeatedly addressing America?",
+      "options": [
+        "It removes the country from the speaker’s concerns",
+        "It guarantees that every statement is literal",
+        "It creates an insistent rhythm and holds changing subjects together"
+      ],
+      "answer": 2,
+      "explanation": "The repeated address sustains the intimate national argument through confession, accusation, satire and commitment.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "close-reading-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "close-reading-2 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "quiz-america-5",
+      "prompt": "Which pairing matches the model theme-and-symbol interpretation?",
+      "options": [
+        "Money as proof that everybody has equal power",
+        "Dissatisfaction as a theme; money as a symbol of unequal power",
+        "Dissatisfaction as evidence that the speaker feels no connection to America"
+      ],
+      "answer": 1,
+      "explanation": "The speaker’s limited money and the supermarket connect private need with purchasing power; his attachment complicates simple rejection.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1,
+          "locator": "theme-symbol - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1,
+          "locator": "theme-symbol - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "quiz-america-6",
+      "prompt": "What kind of solution does the model reading find in the poem?",
+      "options": [
+        "A gesture toward peace and participation, without a detailed programme",
+        "A complete legislative programme",
+        "A decision that all participation is impossible"
+      ],
+      "answer": 0,
+      "explanation": "The closing commitment gives criticism a direction while leaving its political contradictions unresolved.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-2 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-2 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "quiz-america-7",
+      "prompt": "Which approach best fits the worksheet’s mental-health question?",
+      "options": [
+        "Treat every statement as a clinical finding about the author",
+        "Infer a diagnosis for the reader from the poetic voice",
+        "Interpret the persona’s distress and shifting identity without treating them as a clinical diagnosis"
+      ],
+      "answer": 2,
+      "explanation": "Poetic persona, irony and provocative self-description do not supply a clinical diagnosis.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "analysis-4 - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "analysis-4 - model study answer"
+        }
+      ]
+    },
+    {
+      "id": "quiz-america-8",
+      "prompt": "What does the Henry Ford comparison contribute to the model reading?",
+      "options": [
+        "It makes factory production irrelevant to the poem",
+        "It links mass production with the comic treatment of poetry as a commodity",
+        "It proves that the speaker rejects all poetic individuality"
+      ],
+      "answer": 1,
+      "explanation": "The industrial comparison and stanza sale connect art with consumer culture and money.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2,
+          "locator": "allusions - original question or instructions"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2,
+          "locator": "allusions - model study answer"
+        }
+      ]
+    }
+  ]
+}

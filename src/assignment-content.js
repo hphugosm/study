@@ -640,6 +640,25 @@ export const reviewedAssignmentContent = Object.freeze([
     ]
   },
   {
+    "assignmentId": "5bb355064e90f08c938ed9ef92088118656746ae91ef1d1706dca5ec14f120a6",
+    "language": "en",
+    "prompt": "As promised during class today, you will be taking your quiz on the Northeast region of the US next week!\n\nAs usual, the material could come from my lectures, the slides, or any of the articles, videos, etc. that we've covered in class or done for homework. Regarding the slides, the ones we covered were between 15-56. If you see any slides there that are blocked out or that we didn't cover, then they of course won't appear on the quiz. You should of course know all the state names and capitals in the Northeast and be able to label them on the map as well.\n\nHave a great rest of your week, and as usual, just let me know if you have any questions.",
+    "reviewed": true,
+    "reviewed_on": "2026-12-07",
+    "solutions": [],
+    "source_refs": [],
+    "steps": [
+      "Review the teacher’s slides 15–56, leaving out slides that are blocked out or were not covered in your class.",
+      "Review your class lecture notes and the articles, videos and homework materials actually covered. The announcement does not give a complete list of those items.",
+      "Practise identifying all the Northeast states and their capitals, and labelling the states on a map. Use the teacher’s course materials to determine the exact regional list.",
+      "The Moodle deadline is 8 December 2026 at 14:35 Prague time. The announcement does not specify the test’s start time.",
+      "Full slide-by-slide revision notes are not yet available here. The announcement provides the scope to study and contains no actual quiz questions or answer key."
+    ],
+    "subject": "area-studies",
+    "topic": "section-57ebae4359c71a17acb53e96ea8717bd",
+    "version": "ecde193f96af5aff06cff48ec3edd21a4ff12e1b3a20dd8596c18469bb8d34ad"
+  },
+  {
     "assignmentId": "a927a951628dcfe0f60ec18c6080045ad26fe9bba7cb4fdbec0ec8333f01996e",
     "version": "c83bdbe1614181718827dfba7948aa50726384552d620c4723401b3f57785f3a",
     "subject": "law",
@@ -1309,6 +1328,62 @@ export const reviewedAssignmentContent = Object.freeze([
 ]);
 
 export const reviewedAssignmentPreparations = [
+  {
+    "assignmentId": "cdc6318c4ff90124350dbfa0de9413b383ef31f18b793f0b07d8302dd67cecd9",
+    "version": "64c4c00df3cfcffc48c7211b0ca4c3d2f1c11e91e24c5f806f045c5a15845dee",
+    "subject": "american-literature",
+    "topic": "section-2b88f23209d4728e0ab25616018090e0",
+    "language": "en",
+    "scope": "attachment-study-preparation",
+    "reviewed": true,
+    "reviewed_on": "2026-12-07",
+    "title": "America: completed classroom worksheet for study",
+    "description": "Fourteen model interpretations are written directly in the original two-page classroom worksheet. The complete Moodle activity instructions have not yet been reviewed. This attachment preparation does not establish that the entire homework is complete, and it does not represent your own submitted work or personal opinion.",
+    "source_refs": [
+      {
+        "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+        "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+        "page": 1
+      },
+      {
+        "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+        "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+        "page": 2
+      },
+      {
+        "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+        "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+        "page": 1
+      },
+      {
+        "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+        "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+        "page": 2
+      }
+    ],
+    "downloads": [
+      {
+        "id": "america-model-filled-worksheet",
+        "title": "America - model study answers in the original worksheet",
+        "format": "pdf",
+        "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+        "size": 67745,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.pdf",
+        "source_refs": [
+          {
+            "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+            "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+            "page": 1
+          },
+          {
+            "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+            "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+            "page": 2
+          }
+        ]
+      }
+    ]
+  },
   {
     "assignmentId": "df69549de7e2b1053fe7a8bf591c0dbbfd473f2237978b1c7794d0e3d0490fbb",
     "description": "Úplný popis úkolu je ověřen. Pokud pokus zkusíš doma, zadání vyžaduje fotografii skutečného výsledku a vyplněný protokol. Příprava obsahuje postup a teorii; vlastní předpoklad, pět pozorování, závěr a fotografii doplň podle svého pokusu.",

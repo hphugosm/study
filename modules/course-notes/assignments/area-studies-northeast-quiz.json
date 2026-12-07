@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "assignmentId": "5bb355064e90f08c938ed9ef92088118656746ae91ef1d1706dca5ec14f120a6",
+      "language": "en",
+      "prompt": "As promised during class today, you will be taking your quiz on the Northeast region of the US next week!\n\nAs usual, the material could come from my lectures, the slides, or any of the articles, videos, etc. that we've covered in class or done for homework. Regarding the slides, the ones we covered were between 15-56. If you see any slides there that are blocked out or that we didn't cover, then they of course won't appear on the quiz. You should of course know all the state names and capitals in the Northeast and be able to label them on the map as well.\n\nHave a great rest of your week, and as usual, just let me know if you have any questions.",
+      "reviewed": true,
+      "reviewed_on": "2026-12-07",
+      "solutions": [],
+      "source_refs": [],
+      "steps": [
+        "Review the teacher’s slides 15–56, leaving out slides that are blocked out or were not covered in your class.",
+        "Review your class lecture notes and the articles, videos and homework materials actually covered. The announcement does not give a complete list of those items.",
+        "Practise identifying all the Northeast states and their capitals, and labelling the states on a map. Use the teacher’s course materials to determine the exact regional list.",
+        "The Moodle deadline is 8 December 2026 at 14:35 Prague time. The announcement does not specify the test’s start time.",
+        "Full slide-by-slide revision notes are not yet available here. The announcement provides the scope to study and contains no actual quiz questions or answer key."
+      ],
+      "subject": "area-studies",
+      "topic": "section-57ebae4359c71a17acb53e96ea8717bd",
+      "version": "ecde193f96af5aff06cff48ec3edd21a4ff12e1b3a20dd8596c18469bb8d34ad"
+    }
+  ],
+  "schema": 1
+}

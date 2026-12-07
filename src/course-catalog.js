@@ -1775,15 +1775,32 @@ export const courseUnits = [
     "origin": "moodle",
     "course_variant": "JU3AB",
     "section_order": 5,
-    "available": false,
+    "available": true,
     "listed_current": true,
     "title": "The Contemporary Period: The Beat Generation",
     "label": "JU3AB",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma nyní není zpřístupněné.",
-    "materials": []
+    "sourceCount": 2,
+    "lessonCount": 14,
+    "questionCount": 8,
+    "description": "Model interpretations for all 14 tasks in the attached America worksheet, with explanations and practice. These are attachment study preparation, not an official answer key or the student’s personal views. The full Moodle activity instructions remain unread, so this does not establish completion of the whole homework.",
+    "materials": [
+      {
+        "title": "America - Student Worksheet",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4.pdf",
+        "sourceId": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+        "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4"
+      },
+      {
+        "title": "America - model study answers in the original worksheet",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.pdf",
+        "sourceId": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+        "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97"
+      }
+    ],
+    "content_url": "modules/course-notes/content/american-literature/section-2b88f23209d4728e0ab25616018090e0.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-american-literature-24c58f4fb1c15aefb1cfdf9b9e239be2",
@@ -4261,6 +4278,13 @@ export const courseUnits = [
     "description": "Asie: školní seznam 80 mapových pojmů a přesné požadavky na prezentaci. Procvičíš rubriky a přípravu práce; polohový klíč ani hotovou prezentaci bez zvoleného státu tyto podklady neposkytují.",
     "materials": [
       {
+        "title": "Asie — němá mapa (očištěná studijní kopie)",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96.jpg",
+        "sourceId": "637fbea096e31eb1cb166abe4a1b547b92981eba9f77a49516c4995747afc55e",
+        "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96"
+      },
+      {
         "title": "Regiony Asie — zadání prezentace",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23.pdf",
@@ -4273,13 +4297,6 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613.pdf",
         "sourceId": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
         "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613"
-      },
-      {
-        "title": "Asie — němá mapa (očištěná studijní kopie)",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96.jpg",
-        "sourceId": "637fbea096e31eb1cb166abe4a1b547b92981eba9f77a49516c4995747afc55e",
-        "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-6c7bc2f03527eadf79645bc510ab81c3.json",

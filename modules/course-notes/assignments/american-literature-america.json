@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "records": [],
+  "preparations": [
+    {
+      "assignmentId": "cdc6318c4ff90124350dbfa0de9413b383ef31f18b793f0b07d8302dd67cecd9",
+      "version": "64c4c00df3cfcffc48c7211b0ca4c3d2f1c11e91e24c5f806f045c5a15845dee",
+      "subject": "american-literature",
+      "topic": "section-2b88f23209d4728e0ab25616018090e0",
+      "language": "en",
+      "scope": "attachment-study-preparation",
+      "reviewed": true,
+      "reviewed_on": "2026-12-07",
+      "title": "America: completed classroom worksheet for study",
+      "description": "Fourteen model interpretations are written directly in the original two-page classroom worksheet. The complete Moodle activity instructions have not yet been reviewed. This attachment preparation does not establish that the entire homework is complete, and it does not represent your own submitted work or personal opinion.",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 1
+        },
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+          "page": 2
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 1
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "page": 2
+        }
+      ],
+      "downloads": [
+        {
+          "id": "america-model-filled-worksheet",
+          "title": "America - model study answers in the original worksheet",
+          "format": "pdf",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+          "size": 67745,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.pdf",
+          "source_refs": [
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 1
+            },
+            {
+              "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+              "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

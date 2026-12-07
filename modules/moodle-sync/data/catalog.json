@@ -734,7 +734,7 @@
           "origin": "moodle",
           "course_variant": "JU3AB",
           "section_order": 5,
-          "available": false,
+          "available": true,
           "listed_current": true
         },
         {

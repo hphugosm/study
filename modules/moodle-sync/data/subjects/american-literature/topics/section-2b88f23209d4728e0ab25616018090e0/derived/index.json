@@ -2,5 +2,24 @@
   "schema": 1,
   "subject_id": "american-literature",
   "topic_id": "section-2b88f23209d4728e0ab25616018090e0",
-  "artifacts": []
+  "artifacts": [
+    {
+      "id": "course-notes-v1",
+      "kind": "notes",
+      "path": "data/subjects/american-literature/topics/section-2b88f23209d4728e0ab25616018090e0/derived/course-notes-v1/notes.json",
+      "review_status": "approved",
+      "sha256": "3384c557e686550a9bf72a03d5c25530fc0c6ef4f1aac869cfac187c2c59cc35",
+      "source_refs": [
+        {
+          "id": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+          "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4"
+        },
+        {
+          "id": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
+          "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97"
+        }
+      ],
+      "title": "The Contemporary Period: The Beat Generation"
+    }
+  ]
 }
