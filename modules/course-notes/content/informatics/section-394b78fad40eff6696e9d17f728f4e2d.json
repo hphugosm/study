@@ -21,6 +21,14 @@
       "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.pdf",
       "extraction_url": "./extracted/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.json",
       "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.zip"
+    },
+    {
+      "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+      "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+      "title": "How the Internet Works — očištěná studijní kopie",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84.pptx",
+      "extraction_url": "./extracted/54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84.zip"
     }
   ],
   "lessons": [
@@ -1310,6 +1318,519 @@
           "page": 4
         }
       ]
+    },
+    {
+      "id": "internet-sit-siti",
+      "title": "Internet je síť sítí",
+      "summary": "Propojíš domácí a školní sítě s poskytovateli, páteřními spoji a datovými centry.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Internet není jeden velký počítač. Je to propojení mnoha sítí: domácích, školních, podnikových i sítí poskytovatelů. Komunikaci umožňují routery, servery a přenosové spoje. Datová centra soustřeďují výpočetní a síťové vybavení.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Zjednodušené schéma propojuje místní zařízení přes síťová zařízení a poskytovatele s Internetem. Router a switch rozlišuj podle jejich úlohy, i když je domácí zařízení může kombinovat v jedné krabičce.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 3
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "internet-web",
+      "title": "Internet a web nejsou totéž",
+      "summary": "Internet tvoří infrastrukturu; web je jedna ze služeb, které ji využívají.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Internet si můžeš představit jako síť silnic a web jako jeden druh provozu. WWW je služba využívající síťovou infrastrukturu, nikoli jiné jméno pro celý Internet.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Internet mohou využívat také e-mail, síťové hry, videohovory, přenos souborů a zprávy. Odpověď na otázku, zda lze používat Internet bez WWW, je tedy ano. Stejná činnost může mít i webovou podobu, například e-mail otevřený v prohlížeči.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 5
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 6
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Pojem",
+          "Co označuje",
+          "Příklad"
+        ],
+        "rows": [
+          {
+            "label": "Internet",
+            "values": [
+              "Internet",
+              "Propojené sítě a přenosová infrastruktura",
+              "Spojení domácí sítě s dalšími sítěmi"
+            ]
+          },
+          {
+            "label": "WWW",
+            "values": [
+              "WWW",
+              "Webová služba nad Internetem",
+              "Načtení stránky v prohlížeči"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "internet-sluzby",
+      "title": "DNS, webový server, router a ISP",
+      "summary": "Podle úkolu rozlišíš hledání adresy, poskytování obsahu, směrování a přístup k Internetu.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "DNS: v příkladech vyhledá IP adresu podle doménového jména.",
+            "Webový server: přijímá webové požadavky a poskytuje obsah, například stránku nebo fotografii.",
+            "Router: propojuje sítě a rozhoduje o dalším předání paketu podle směrovacích údajů.",
+            "ISP: poskytovatel přístupu k Internetu, u kterého se řeší například předplatné připojení."
+          ],
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Doménové jméno je jméno čitelné pro člověka, například example.com. DNS je Domain Name System; ISP znamená Internet Service Provider. Tyto role nezaměňuj: router není slovník doménových jmen a DNS server není dodavatel celé webové stránky.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "internet-cesta",
+      "title": "Od adresy v prohlížeči k hotové stránce",
+      "summary": "Projdi postupně vyhledání adresy, připojení, požadavek, odpověď a zobrazení obsahu.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Následující průchod je zjednodušený model návštěvy webu. Na každém kroku si řekni, která služba nebo zařízení plní hlavní úlohu.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "Schéma s urbandictionary.com je ilustrace, nikoli měření aktuální cesty ani ověření současného DNS. Konkrétní IP adresu z obrázku nepoužívej jako živý výsledek vyhledávání. Ne každé nasazení musí mít přesně všechny nakreslené prvky.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 13
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 7
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 13
+        }
+      ],
+      "steps": [
+        {
+          "title": "1. Adresa",
+          "text": "Do prohlížeče zadáš doménové jméno. Jméno slouží člověku k určení požadovaného webu.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "title": "2. DNS",
+          "text": "V modelu se podle jména vyhledá IP adresa, kterou lze použít pro síťové spojení.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "title": "3. Síťová cesta",
+          "text": "Zařízení komunikuje přes místní síť a poskytovatele. Routery předávají pakety mezi sítěmi směrem k cíli.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "title": "4. Chráněná webová komunikace",
+          "text": "Při HTTPS je HTTP komunikace chráněna TLS. Ochrana přenosu a poctivost obsahu webu jsou dvě různé otázky.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "title": "5. Požadavek",
+          "text": "Prohlížeč pošle požadavek na webový prostředek, například stránku nebo obrázek.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "title": "6. Odpověď",
+          "text": "Server vrátí požadovaný obsah. Přenášená data cestují sítí v menších jednotkách.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "title": "7. Zpracování",
+          "text": "Prohlížeč zpracuje přijaté soubory a zobrazí stránku. Úplnost a pořadí dat závisejí na použitých přenosových mechanismech.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            },
+            {
+              "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
+              "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/44895fff29c1793c8c76c526d5476b67283444fe50c9a42d8027e777e56bfde7.webp",
+          "alt": "Sedm kroků návštěvy webu od zadání adresy po zobrazení stránky",
+          "caption": "Původní přehled návštěvy webu, snímek 7. Jde o zjednodušené schéma.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 7
+            }
+          ],
+          "source_media": "extracted/54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84/media/package-image3.png",
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/b2258f7cfe52da70dd574b364195120ae5775744def03b52f89782c409c1dd51.webp",
+          "alt": "Ilustrační cesta požadavku přes místní síť, ISP, DNS a datové centrum",
+          "caption": "Původní modelové řešení, snímek 13. Uvedené IP a infrastruktura nejsou ověřením současného provozu webu.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 13
+            }
+          ],
+          "source_media": "extracted/54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84/media/package-image5.png",
+          "width": 1332,
+          "height": 674
+        }
+      ]
+    },
+    {
+      "id": "internet-http-https",
+      "title": "HTTP a HTTPS: obsah a ochrana přenosu",
+      "summary": "Odlišíš webový protokol od ochrany spojení a od důvěryhodnosti provozovatele.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "HTTP je protokol komunikace webového klienta a serveru. HTTPS znamená HTTP komunikaci chráněnou pomocí TLS. Šifrované spojení omezuje možnost odposlechu či změny dat po cestě.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "key",
+          "text": "HTTPS samo nezaručuje pravdivost obsahu ani poctivost provozovatele. Podvodná stránka může také používat chráněné spojení.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "internet-tls",
+      "title": "TLS a jeho hlavní úlohy",
+      "summary": "Při navázání spojení odlišíš dohodu parametrů, ověření serveru a šifrovaný přenos.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Snímek rozlišuje handshake, kontrolu certifikátu a šifrovanou relaci. Jde o související části navázání a používání chráněné komunikace: strany dohodnou parametry a klíčový materiál, server doloží identitu certifikátem a pro vlastní data se použije rychlé symetrické šifrování.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "TLS se neuplatňuje pouze u webu: podklad uvádí také e-mail, zprávy, API a hlasový provoz. Není z toho možné vyvozovat, že každá aplikace tyto služby vždy šifruje.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "SSL je starší předchůdce TLS. Prezentace uvádí TLS 1.3. Rozlišuj název konkrétní verze od neurčitého označení „SSL“, které se někdy používá pro certifikáty i při komunikaci pomocí TLS.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 10
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-kviz",
+      "title": "Deset scénářů: rozlišení síťových rolí",
+      "summary": "Vyřešíš přesných deset scénářů ze snímku s odpověďmi a zdůvodníš každou volbu.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Původní aktivita požaduje týmy po 2–3, jednu odpověď pro každý z deseti scénářů a uvedení jmen při odevzdání. Zde jde o samostatné studijní procvičování; žádná skutečná jména ani týmové odevzdání nedoplňujeme.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Původní čtyři možnosti jsou A – DNS Server, B – Web Server, C – Router a D – ISP. V Procvičování jsou scénáře v původním anglickém znění; vysvětlení jsou česky. Všech deset textů je viditelných na obrázkovém snímku 14, i když nejsou v nativním textu prezentace.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "1) I translate a domain name into an IP address. Odpověď: A - DNS. Převod doménového jména na IP adresu je v nabídce úloha DNS.",
+            "2) I store and deliver the school's website. Odpověď: B - Web server. Ukládání a poskytování webového obsahu zajišťuje webový server.",
+            "3) I decide where to forward a packet next. Odpověď: C - Router. Volba dalšího kroku paketu je směrování, tedy úloha routeru.",
+            "4) Your family pays me for Internet access. Odpověď: D - ISP. Za přístup k Internetu se v tomto scénáři platí poskytovateli ISP.",
+            "5) I receive an HTTP request and return a webpage. Odpověď: B - Web server. HTTP požadavek zpracuje a webovou odpověď poskytne webový server.",
+            "6) I connect different networks and forward traffic between them. Odpověď: C - Router. Router propojuje různé sítě a předává mezi nimi provoz.",
+            "7) You know a website's name but need to find its IP address. Odpověď: A - DNS. K vyhledání IP adresy podle známého jména se používá DNS.",
+            "8) You want to change your home Internet subscription. Odpověď: D - ISP. Změna předplatného připojení se řeší s poskytovatelem ISP.",
+            "9) I return a photograph when your browser requests it. Odpověď: B - Web server. Fotografie je webový prostředek, který na požadavek poskytne webový server.",
+            "10) I use a routing table to determine where to send data. Odpověď: C - Router. Směrovací tabulka slouží routeru při rozhodování, kam data předat dál."
+          ],
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 8
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-slovnicek",
+      "title": "Datové centrum, páteř a propojovací bod",
+      "summary": "Zařadíš hlavní infrastrukturní pojmy do cesty mezi místní sítí a webovou službou.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Datové centrum: zařízení soustřeďující výpočetní a síťové vybavení.",
+            "Páteřní síť: vysokokapacitní síťová infrastruktura.",
+            "Internet Exchange Point: místo, kde si sítě vyměňují provoz."
+          ],
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Týmová úloha ve snímku 12 požaduje diagram po zadání urbandictionary.com do prohlížeče a zapojení služeb i hardwaru. Snímek 13 ukazuje možné řešení. Toto vysvětlení samo nenahrazuje neotevřené úplné zadání nové projektové aktivity v Moodlu.",
+          "source_refs": [
+            {
+              "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+              "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 12
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 13
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 15
+        }
+      ]
     }
   ],
   "flashcards": [
@@ -1732,6 +2253,126 @@
           "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
           "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
           "page": 4
+        }
+      ]
+    },
+    {
+      "id": "internet-card-web",
+      "front": "Jaký je rozdíl mezi Internetem a WWW?",
+      "back": "Internet je propojená síťová infrastruktura; WWW je jedna ze služeb využívajících Internet.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "internet-card-dns",
+      "front": "Jaká je hlavní úloha DNS ve scénářích?",
+      "back": "Vyhledat IP adresu podle doménového jména.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-card-server",
+      "front": "Co poskytuje webový server?",
+      "back": "Na webový požadavek poskytuje obsah, například stránku či obrázek.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-card-router",
+      "front": "Co ve scénářích rozhoduje o dalším předání paketu?",
+      "back": "Router, který využívá směrovací údaje.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-card-isp",
+      "front": "S kým řešíš předplatné přístupu k Internetu?",
+      "back": "S poskytovatelem ISP.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-card-https",
+      "front": "Co znamená HTTPS a co samo nezaručuje?",
+      "back": "HTTP komunikaci chráněnou TLS; samo nezaručuje pravdivý obsah ani poctivého provozovatele.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "internet-card-tls",
+      "front": "Jaké tři části ochrany popisuje snímek o TLS?",
+      "back": "Handshake, kontrolu certifikátu a šifrovanou relaci.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "internet-card-ssl",
+      "front": "Jaký vztah má SSL k TLS?",
+      "back": "SSL je starší předchůdce TLS.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "internet-card-centrum",
+      "front": "Co je datové centrum?",
+      "back": "Zařízení soustřeďující výpočetní a síťové vybavení.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "internet-card-ixp",
+      "front": "K čemu slouží Internet Exchange Point?",
+      "back": "Jako místo výměny provozu mezi sítěmi.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 15
         }
       ]
     }
@@ -2312,6 +2953,196 @@
           "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
           "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
           "page": 4
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-1",
+      "prompt": "I translate a domain name into an IP address.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 0,
+      "explanation": "Převod doménového jména na IP adresu je v nabídce úloha DNS.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-2",
+      "prompt": "I store and deliver the school's website.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 1,
+      "explanation": "Ukládání a poskytování webového obsahu zajišťuje webový server.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-3",
+      "prompt": "I decide where to forward a packet next.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 2,
+      "explanation": "Volba dalšího kroku paketu je směrování, tedy úloha routeru.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-4",
+      "prompt": "Your family pays me for Internet access.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 3,
+      "explanation": "Za přístup k Internetu se v tomto scénáři platí poskytovateli ISP.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-5",
+      "prompt": "I receive an HTTP request and return a webpage.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 1,
+      "explanation": "HTTP požadavek zpracuje a webovou odpověď poskytne webový server.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-6",
+      "prompt": "I connect different networks and forward traffic between them.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 2,
+      "explanation": "Router propojuje různé sítě a předává mezi nimi provoz.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-7",
+      "prompt": "You know a website's name but need to find its IP address.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 0,
+      "explanation": "K vyhledání IP adresy podle známého jména se používá DNS.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-8",
+      "prompt": "You want to change your home Internet subscription.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 3,
+      "explanation": "Změna předplatného připojení se řeší s poskytovatelem ISP.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-9",
+      "prompt": "I return a photograph when your browser requests it.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 1,
+      "explanation": "Fotografie je webový prostředek, který na požadavek poskytne webový server.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "internet-mini-10",
+      "prompt": "I use a routing table to determine where to send data.",
+      "options": [
+        "A – DNS Server",
+        "B – Web Server",
+        "C – Router",
+        "D – ISP"
+      ],
+      "answer": 2,
+      "explanation": "Směrovací tabulka slouží routeru při rozhodování, kam data předat dál.",
+      "source_refs": [
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+          "page": 14
         }
       ]
     }

@@ -24,6 +24,7 @@ for(const subject of catalog.subjects){
   try{const stat=await lstat(externalPath);assert.ok(stat.isFile()&&!stat.isSymbolicLink()&&stat.size<=65536,'Unsafe external index');external=validateExternalResources(await readJSON(externalPath),{subjectId:subject.id,topicId:ref.id}).resources;}catch(error){if(error.code!=='ENOENT')throw error;}
   const generated=units.find(unit=>unit.subjectId===subject.id&&unit.topicId===ref.id);if(generated)assert.deepEqual(generated.externalResources||[],external,'Generated external resources differ');externalCount+=external.length;
   const sources=validateSources(await readJSON(path.join(dir,topic.sources_index)));
+  assert.equal(ref.has_archived_sources===true,sources.sources.some(source=>source.source_kind==='moodle-archive'),'Catalog archive scope differs from reviewed sources');
   const derived=validateDerived(await readJSON(path.join(dir,topic.derived_index)),sources);
   for(const index of [sources,derived]){assert.equal(index.subject_id,subject.id);assert.equal(index.topic_id,ref.id);}
   for(const entry of [...sources.sources,...derived.artifacts]){

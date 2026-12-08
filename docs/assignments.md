@@ -90,3 +90,9 @@ full teacher prompt remains in the task's instructions panel, while missing
 personal inputs remain visible. Relative instructions such as “the day before
 presenting” do not establish an absolute calendar deadline; these tasks do not
 enter the calendar.
+
+### Previously reviewed source versions
+
+An explicitly curated `source_kind: "moodle-archive"` retains an already reviewed immutable school source as provenance for existing notes after the activity becomes unavailable. It preserves the exact source ID, SHA and location; it does not restore an unavailable Moodle activity, enter the current raw feed, or attach a solution to a changed assignment version. The private publisher must validate its current exact approval and holds before retaining it. Unreviewed sources and changed bytes remain rejected.
+
+The catalog marks each such topic with `has_archived_sources: true`; offline checks require this flag to match the actual archived rows. Both publication routes check these catalog scopes even with empty or unchanged feeds, so an archive-only topic cannot bypass a later approval withdrawal or hold.

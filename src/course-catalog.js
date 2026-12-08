@@ -717,15 +717,8 @@ export const courseUnits = [
     "description": "Propoj strukturní vzorce lipidů s jejich vlastnostmi, membránami a metabolismem. Procvičíš rozdíl mezi mastnou kyselinou a triacylglycerolem, vznik mýdla i rozlišení syntézy a odbourávání mastných kyselin.",
     "materials": [
       {
-        "title": "Lipidy — původní pracovní list (očištěná studijní kopie)",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.docx",
-        "sourceId": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
-        "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
-      },
-      {
         "title": "Pracovní list lipidy vzorce zjednodušené 2021.docx",
-        "description": "Původní schválený zdroj",
+        "description": "Dříve zveřejněný schválený podklad",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed.docx",
         "sourceId": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
         "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
@@ -745,8 +738,15 @@ export const courseUnits = [
         "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912"
       },
       {
-        "title": "2 doplňek, obrázky lipidy.doc",
+        "title": "Lipidy — původní pracovní list (očištěná studijní kopie)",
         "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.docx",
+        "sourceId": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
+        "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
+      },
+      {
+        "title": "2 doplňek, obrázky lipidy.doc",
+        "description": "Dříve zveřejněný schválený podklad",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c.doc",
         "sourceId": "c8a2a2e0e3c053680a244da79b7f94ff59cc23e1d79702013b43f7562374a5b7",
         "sha256": "7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c"
@@ -1785,18 +1785,18 @@ export const courseUnits = [
     "description": "Model interpretations for all 14 tasks in the attached America worksheet, with explanations and practice. These are attachment study preparation, not an official answer key or the student’s personal views. The full Moodle activity instructions remain unread, so this does not establish completion of the whole homework.",
     "materials": [
       {
-        "title": "America - Student Worksheet",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4.pdf",
-        "sourceId": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
-        "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4"
-      },
-      {
         "title": "America - model study answers in the original worksheet",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.pdf",
         "sourceId": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
         "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97"
+      },
+      {
+        "title": "America - Student Worksheet",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4.pdf",
+        "sourceId": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
+        "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4"
       }
     ],
     "content_url": "modules/course-notes/content/american-literature/section-2b88f23209d4728e0ab25616018090e0.json",
@@ -2275,9 +2275,9 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Počítačové sítě a Internet",
     "label": "JU3AB",
-    "sourceCount": 2,
-    "lessonCount": 17,
-    "questionCount": 26,
+    "sourceCount": 3,
+    "lessonCount": 25,
+    "questionCount": 36,
     "description": "Od místní sítě a síťových zařízení k paketům, adresám a cestám Internetem. Obsahuje vyřešený návrh školní LAN, původní schémata, interaktivní modely a opravy technických zjednodušení podkladů.",
     "materials": [
       {
@@ -2293,6 +2293,13 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.pdf",
         "sourceId": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
         "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f"
+      },
+      {
+        "title": "How the Internet Works — očištěná studijní kopie",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84.pptx",
+        "sourceId": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+        "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84"
       }
     ],
     "content_url": "modules/course-notes/content/informatics/section-394b78fad40eff6696e9d17f728f4e2d.json",
@@ -3363,10 +3370,10 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Analytická Geometrie",
     "label": "JU3AB",
-    "sourceCount": 2,
-    "lessonCount": 7,
-    "questionCount": 12,
-    "description": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace.",
+    "sourceCount": 5,
+    "lessonCount": 24,
+    "questionCount": 24,
+    "description": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace. Doplněk přidává ověřené příklady, vektory, přímky a roviny z nových podkladů; původní procvičování zůstává zachováno.",
     "materials": [
       {
         "title": "Analytická geometrie — studijní průvodce",
@@ -3381,6 +3388,27 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927.pdf",
         "sourceId": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
         "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927"
+      },
+      {
+        "title": "Priklady_na_procvic_a_geom.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee.pdf",
+        "sourceId": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
+        "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee"
+      },
+      {
+        "title": "Vektory — očištěná studijní kopie",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998.pptx",
+        "sourceId": "dc1361191a40f9eda6b70821dc5d79b574c771d391ab2d643756970c1fda3938",
+        "sha256": "ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998"
+      },
+      {
+        "title": "Vyjádření přímky — očištěná studijní kopie",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a.pptx",
+        "sourceId": "6ae5b3a93f5fe642b5d0e88258b75cd0bf8e4510939cd66cc0b1b36b2ddba087",
+        "sha256": "deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a"
       }
     ],
     "content_url": "modules/course-notes/content/mathematics/section-d9398b472d1e88907d2516d558936679.json",

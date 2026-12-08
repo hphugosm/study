@@ -8,7 +8,7 @@
       "title": "Počítačové sítě a Internet",
       "kind": "notes",
       "path": "data/subjects/informatics/topics/section-394b78fad40eff6696e9d17f728f4e2d/derived/course-notes-v1/notes.json",
-      "sha256": "397c054f4f075424f0294e53167f17fb4573bdcdeaa44398673b574f5567f9f8",
+      "sha256": "7ffc167f14ad66ce2a2b14ba3a6e982319ba4de8b04c12c17fae44cbd536c529",
       "source_refs": [
         {
           "id": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
@@ -17,6 +17,10 @@
         {
           "id": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
           "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f"
+        },
+        {
+          "id": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
+          "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84"
         }
       ],
       "review_status": "approved"

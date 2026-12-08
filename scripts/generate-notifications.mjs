@@ -34,6 +34,8 @@ export function buildNotificationSnapshot({feed,units=trustedUnits,manualEvents=
  const publicRows=new Map(feed.entries.filter(active).map(row=>[row.id,row]));
  const groupedMaterials=new Map();
  for(const {unit,source}of sources.values()){
+  // Historical provenance is available to existing notes, not a new material announcement.
+  if(source.source_kind==='moodle-archive')continue;
   if(source.source_kind==='moodle'){const row=publicRows.get(source.id);if(!row)continue;assert.ok(row.kind==='file'&&row.sha256===source.sha256&&topicKey(row)===topicKey(unit),'Stale notification material binding');if(source.url)assert.equal(row.url,source.url,'Mismatched notification material URL');}
   // Manual source records are separately reviewed admission, never inferred from a filename.
   const key=topicKey(unit)+':'+source.sha256;const previous=groupedMaterials.get(key);if(!previous||source.title.localeCompare(previous.source.title,'cs')<0)groupedMaterials.set(key,{unit,source});

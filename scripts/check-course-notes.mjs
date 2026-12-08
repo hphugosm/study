@@ -16,18 +16,19 @@ const read=async name=>JSON.parse(await readFile(path.join(folder,name),'utf8'))
 const manifest=await read('learning-assets.json');
 assert.equal(manifest.schema,1);assert.equal(manifest.release,'studylo-learning-v1');
 const feed=JSON.parse(await readFile(path.join(root,'modules/moodle-sync/feed.json'),'utf8')).entries.filter(entry=>entry.kind==='file');
-// Reviewed manual copies keep their own IDs and hashes. They never replace or
-// relabel a held Moodle original, and must belong to this exact topic index.
+// Reviewed manual copies and explicitly archived school versions keep exact
+// identities in their topic index. Neither can replace a held original or
+// authorize an answer for a changed assignment version.
 const sourceRecords=[...feed];
 const original=new Map(feed.map(entry=>[entry.id,entry]));
 for(const unit of units){
  const indexPath=`modules/moodle-sync/data/subjects/${unit.subjectId}/topics/${unit.topicId}/sources/index.json`;
  const index=validateSources(JSON.parse(await readFile(path.join(root,indexPath),'utf8')));
  assert.equal(index.subject_id,unit.subjectId);assert.equal(index.topic_id,unit.topicId);
- for(const source of index.sources.filter(item=>item.source_kind==='manual')){
+ for(const source of index.sources.filter(item=>['manual','moodle-archive'].includes(item.source_kind))){
   const entry={...source,subject:unit.subjectId,topic:unit.topicId,url:source.url||`modules/moodle-sync/${source.path}`};
   const previous=original.get(source.id);
-  assert.ok(!previous||(previous.sha256===source.sha256&&previous.url===entry.url),'Conflicting manual source identity');
+  assert.ok(!previous||(previous.sha256===source.sha256&&previous.url===entry.url),'Conflicting curated source identity');
   original.set(source.id,entry);sourceRecords.push(entry);
  }
 }

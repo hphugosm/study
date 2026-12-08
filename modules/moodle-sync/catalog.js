@@ -34,7 +34,7 @@ export function validateCatalog(catalog) {
     subjects.add(subject.id);
     const topics=new Set();
     for(const topic of subject.topics) {
-      if(!exactKeys(topic,['id','title','index'],outlineFields) || !slug.test(topic.id) || topics.has(topic.id) || !text(topic.title) || topic.index!==`subjects/${subject.id}/topics/${topic.id}/index.json` || !outlineMetadata(topic)) throw new Error('invalid_topic_reference');
+      if(!exactKeys(topic,['id','title','index'],[...outlineFields,'has_archived_sources']) || (topic.has_archived_sources!==undefined&&topic.has_archived_sources!==true) || !slug.test(topic.id) || topics.has(topic.id) || !text(topic.title) || topic.index!==`subjects/${subject.id}/topics/${topic.id}/index.json` || !outlineMetadata(topic)) throw new Error('invalid_topic_reference');
       topics.add(topic.id);
     }
   }
@@ -63,7 +63,7 @@ export function validateSources(index) {
   if(!exactKeys(index,['schema','subject_id','topic_id','sources']) || !Array.isArray(index.sources)) throw new Error('invalid_sources_index');
   const seen=new Set();
   for(const source of index.sources) {
-    if(!exactKeys(source,['id','title','sha256','size','source_kind','review_status'],['path','url']) || !sha.test(source.id) || seen.has(source.id) || !text(source.title) || !sha.test(source.sha256) || !Number.isSafeInteger(source.size) || source.size<1 || source.size>25000000 || !['moodle','manual'].includes(source.source_kind) || source.review_status!=='approved') throw new Error('invalid_source');
+    if(!exactKeys(source,['id','title','sha256','size','source_kind','review_status'],['path','url']) || !sha.test(source.id) || seen.has(source.id) || !text(source.title) || !sha.test(source.sha256) || !Number.isSafeInteger(source.size) || source.size<1 || source.size>25000000 || !['moodle','moodle-archive','manual'].includes(source.source_kind) || source.review_status!=='approved') throw new Error('invalid_source');
     const hasPath=Object.hasOwn(source,'path'),hasURL=Object.hasOwn(source,'url');
     if(hasPath===hasURL)throw new Error('source_requires_exactly_one_location');
     if(hasURL){

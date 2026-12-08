@@ -46,7 +46,8 @@
           "source_kind": {
             "enum": [
               "moodle",
-              "manual"
+              "manual",
+              "moodle-archive"
             ]
           },
           "review_status": {

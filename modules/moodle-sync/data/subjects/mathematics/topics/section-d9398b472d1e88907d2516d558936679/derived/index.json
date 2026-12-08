@@ -8,7 +8,7 @@
       "title": "Analytická Geometrie",
       "kind": "notes",
       "path": "data/subjects/mathematics/topics/section-d9398b472d1e88907d2516d558936679/derived/course-notes-v1/notes.json",
-      "sha256": "4ac727d49345a59a85138282ee6bab6e19f669f2d7ce3aff7618f36d7765bdc0",
+      "sha256": "356b5ab20af4dd5c02177eeb94f2410643d553ae93b7f87906e17b1c8d51ac7e",
       "source_refs": [
         {
           "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
@@ -17,6 +17,18 @@
         {
           "id": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
           "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927"
+        },
+        {
+          "id": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
+          "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee"
+        },
+        {
+          "id": "dc1361191a40f9eda6b70821dc5d79b574c771d391ab2d643756970c1fda3938",
+          "sha256": "ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998"
+        },
+        {
+          "id": "6ae5b3a93f5fe642b5d0e88258b75cd0bf8e4510939cd66cc0b1b36b2ddba087",
+          "sha256": "deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a"
         }
       ],
       "review_status": "approved"

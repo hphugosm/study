@@ -289,7 +289,8 @@
           "course_variant": "JU3",
           "section_order": 4,
           "available": true,
-          "listed_current": true
+          "listed_current": true,
+          "has_archived_sources": true
         },
         {
           "id": "section-758ba4e39fb6410629e9a1843722330f",

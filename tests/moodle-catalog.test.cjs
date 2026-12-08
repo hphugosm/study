@@ -21,7 +21,8 @@ test('source scaffold preserves public subjects/topics and validates approved co
   const dir=path.posix.dirname(ref.index);
   const sources=validateSources(read(`modules/moodle-sync/data/${dir}/${topic.sources_index}`));
   const derived=validateDerived(read(`modules/moodle-sync/data/${dir}/${topic.derived_index}`),sources);
-  assert.ok(sources.sources.every(source=>['manual','moodle'].includes(source.source_kind)&&source.review_status==='approved'));
+  assert.ok(sources.sources.every(source=>['manual','moodle','moodle-archive'].includes(source.source_kind)&&source.review_status==='approved'));
+  assert.equal(ref.has_archived_sources===true,sources.sources.some(source=>source.source_kind==='moodle-archive'));
   assert.ok(derived.artifacts.every(artifact=>artifact.review_status==='approved'));
  }
 });
@@ -42,6 +43,18 @@ test('derived outputs reference exact current approved sources instead of silent
  for(const change of [{source_refs:[{id:digest,sha256:other}]},{source_refs:[]},{source_refs:[{id:other,sha256:digest}]},{review_status:'draft'},{path:'data/subjects/mathematics/topics/trig-functions/sources/notes.md'}]){
   assert.throws(()=>validateDerived(derived([{...artifact,...change}]),index([source])));
  }
+});
+
+test('reviewed archived Moodle provenance retains exact source checks without admitting a changed assignment version',async()=>{
+ const {validateSources,validateDerived}=await validators();
+ const archived={...source,source_kind:'moodle-archive'};
+ const sources=index([archived]);
+ assert.equal(validateSources(sources).sources[0].source_kind,'moodle-archive');
+ const derived={schema:1,subject_id:'mathematics',topic_id:'trig-functions',artifacts:[{id:'summary',title:'Schválený výtah',kind:'notes',path:'data/subjects/mathematics/topics/trig-functions/derived/summary/notes.json',sha256:other,source_refs:[{id:digest,sha256:digest}],review_status:'approved'}]};
+ assert.equal(validateDerived(derived,sources).artifacts.length,1);
+ assert.throws(()=>validateDerived(derived,index([{...archived,sha256:other}])));
+ assert.throws(()=>validateSources(index([{...archived,review_status:'hold'}])));
+ assert.throws(()=>validateSources(index([{...archived,assignment_version:other}])));
 });
 
 test('seeded source bytes match six explicit existing public originals and preserve their legacy paths',async()=>{

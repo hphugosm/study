@@ -60,6 +60,9 @@
                 },
                 "listed_current": {
                   "type": "boolean"
+                },
+                "has_archived_sources": {
+                  "const": true
                 }
               },
               "required": [

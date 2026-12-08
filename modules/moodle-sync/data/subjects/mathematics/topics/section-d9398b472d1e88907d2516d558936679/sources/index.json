@@ -20,6 +20,33 @@
       "size": 123789,
       "source_kind": "manual",
       "review_status": "approved"
+    },
+    {
+      "id": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
+      "title": "Priklady_na_procvic_a_geom.pdf",
+      "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee",
+      "size": 114043,
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee.pdf",
+      "source_kind": "moodle",
+      "review_status": "approved"
+    },
+    {
+      "id": "dc1361191a40f9eda6b70821dc5d79b574c771d391ab2d643756970c1fda3938",
+      "title": "Vektory — očištěná studijní kopie",
+      "sha256": "ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998",
+      "size": 1545614,
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998.pptx",
+      "source_kind": "manual",
+      "review_status": "approved"
+    },
+    {
+      "id": "6ae5b3a93f5fe642b5d0e88258b75cd0bf8e4510939cd66cc0b1b36b2ddba087",
+      "title": "Vyjádření přímky — očištěná studijní kopie",
+      "sha256": "deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a",
+      "size": 1559181,
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a.pptx",
+      "source_kind": "manual",
+      "review_status": "approved"
     }
   ]
 }
