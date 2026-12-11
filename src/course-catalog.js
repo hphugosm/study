@@ -724,20 +724,6 @@ export const courseUnits = [
         "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
       },
       {
-        "title": "ATP, NADPH 2023.docx",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063.docx",
-        "sourceId": "1d187122cf9421feba401eac0150d1ce5c7927447f4c484b556161c033f112f1",
-        "sha256": "47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063"
-      },
-      {
-        "title": "4 LIPIDY 2024.pdf",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912.pdf",
-        "sourceId": "20cedbe4740735d8350ecfd90b7474d9f703ed3d551f10ce2d4f75e787850618",
-        "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912"
-      },
-      {
         "title": "Lipidy — původní pracovní list (očištěná studijní kopie)",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.docx",
@@ -750,6 +736,20 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c.doc",
         "sourceId": "c8a2a2e0e3c053680a244da79b7f94ff59cc23e1d79702013b43f7562374a5b7",
         "sha256": "7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c"
+      },
+      {
+        "title": "ATP, NADPH 2023.docx",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063.docx",
+        "sourceId": "1d187122cf9421feba401eac0150d1ce5c7927447f4c484b556161c033f112f1",
+        "sha256": "47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063"
+      },
+      {
+        "title": "4 LIPIDY 2024.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912.pdf",
+        "sourceId": "20cedbe4740735d8350ecfd90b7474d9f703ed3d551f10ce2d4f75e787850618",
+        "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-e50b1d9503439050a4b416599d3b6a19.json",
@@ -2814,15 +2814,46 @@ export const courseUnits = [
     "origin": "moodle",
     "course_variant": "JU3",
     "section_order": 11,
-    "available": false,
+    "available": true,
     "listed_current": true,
     "title": "Unit 3.2 - Human Rights",
     "label": "JU3",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma nyní není zpřístupněné.",
-    "materials": []
+    "sourceCount": 4,
+    "lessonCount": 7,
+    "questionCount": 6,
+    "description": "Connect everyday needs with human rights, read the selected Convention cards, and prepare the fictional marketplace records. Personal classroom transactions remain incomplete until the real choices and prices are supplied.",
+    "materials": [
+      {
+        "title": "7. Human Rights Cards.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36.pdf",
+        "sourceId": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+        "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36"
+      },
+      {
+        "title": "Human beings recording sheet — sanitized blank.docx",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d.docx",
+        "sourceId": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+        "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d"
+      },
+      {
+        "title": "Human rights owners recording sheet — sanitized blank.docx",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278.docx",
+        "sourceId": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+        "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278"
+      },
+      {
+        "title": "Human Rights marketplace — instructional text-only classroom guide.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d.pdf",
+        "sourceId": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+        "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d"
+      }
+    ],
+    "content_url": "modules/course-notes/content/law/section-7db624e2cf9490c4619c7519f3dfea0b.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-law-50ee1ecd3e670f9308a30ee38dcd3126",
@@ -2831,15 +2862,39 @@ export const courseUnits = [
     "origin": "moodle",
     "course_variant": "JU3",
     "section_order": 12,
-    "available": false,
+    "available": true,
     "listed_current": true,
     "title": "Unit 3.3 - Balancing Human Rights and Discrimination",
     "label": "JU3",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma nyní není zpřístupněné.",
-    "materials": []
+    "sourceCount": 3,
+    "lessonCount": 6,
+    "questionCount": 6,
+    "description": "Distinguish discrimination from justified differences, apply rights-balancing tests, and examine the classroom cases with clearly identified legal qualifications. The downloads prepare the attachments; the complete Moodle homework instructions remain unread.",
+    "materials": [
+      {
+        "title": "Balancing Human Rights — sanitised study copy",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c.pptx",
+        "sourceId": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+        "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c"
+      },
+      {
+        "title": "Discrimination Homework — sanitised study copy",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9.docx",
+        "sourceId": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+        "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9"
+      },
+      {
+        "title": "What are the Limits? and Campbell — sanitised study copy",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9.docx",
+        "sourceId": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+        "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9"
+      }
+    ],
+    "content_url": "modules/course-notes/content/law/section-50ee1ecd3e670f9308a30ee38dcd3126.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-law-18f24af8ad07b35c95116fcfcfc78dee",
@@ -3390,13 +3445,6 @@ export const courseUnits = [
         "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927"
       },
       {
-        "title": "Priklady_na_procvic_a_geom.pdf",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee.pdf",
-        "sourceId": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
-        "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee"
-      },
-      {
         "title": "Vektory — očištěná studijní kopie",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998.pptx",
@@ -3409,6 +3457,13 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a.pptx",
         "sourceId": "6ae5b3a93f5fe642b5d0e88258b75cd0bf8e4510939cd66cc0b1b36b2ddba087",
         "sha256": "deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a"
+      },
+      {
+        "title": "Priklady_na_procvic_a_geom.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee.pdf",
+        "sourceId": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
+        "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee"
       }
     ],
     "content_url": "modules/course-notes/content/mathematics/section-d9398b472d1e88907d2516d558936679.json",

@@ -2,5 +2,28 @@
   "schema": 1,
   "subject_id": "law",
   "topic_id": "section-50ee1ecd3e670f9308a30ee38dcd3126",
-  "artifacts": []
+  "artifacts": [
+    {
+      "id": "course-notes-v1",
+      "kind": "notes",
+      "path": "data/subjects/law/topics/section-50ee1ecd3e670f9308a30ee38dcd3126/derived/course-notes-v1/notes.json",
+      "review_status": "approved",
+      "sha256": "1ea99f735e82c1fbb49f636582793bd5120f751fbc64a02bce8e6bde5e0b83df",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9"
+        },
+        {
+          "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+          "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9"
+        },
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c"
+        }
+      ],
+      "title": "Unit 3.3 - Balancing Human Rights and Discrimination"
+    }
+  ]
 }

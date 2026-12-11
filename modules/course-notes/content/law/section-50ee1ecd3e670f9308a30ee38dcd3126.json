@@ -1,0 +1,790 @@
+{
+  "schema": 1,
+  "subject": "law",
+  "topic": "section-50ee1ecd3e670f9308a30ee38dcd3126",
+  "title": "Unit 3.3 - Balancing Human Rights and Discrimination",
+  "language": "en",
+  "intro": "Distinguish discrimination from justified differences, apply rights-balancing tests, and examine the classroom cases with clearly identified legal qualifications. The downloads prepare the attachments; the complete Moodle homework instructions remain unread.",
+  "sources": [
+    {
+      "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+      "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+      "title": "Discrimination Homework — sanitised study copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9.docx",
+      "extraction_url": "./extracted/f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9.zip"
+    },
+    {
+      "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+      "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+      "title": "What are the Limits? and Campbell — sanitised study copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9.docx",
+      "extraction_url": "./extracted/4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9.zip"
+    },
+    {
+      "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+      "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+      "title": "Balancing Human Rights — sanitised study copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c.pptx",
+      "extraction_url": "./extracted/2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c.zip"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "discrimination",
+      "title": "Distinguish treatment, impact and association",
+      "summary": "Direct discrimination concerns the reason for worse treatment; indirect discrimination concerns an unjustified unequal impact.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Direct discrimination is worse treatment in a comparable situation because of a protected ground. Indirect discrimination concerns an apparently neutral rule that particularly disadvantages a protected group without adequate objective justification.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Discrimination by association concerns worse treatment because of a connection with another person who has a protected characteristic. Example: a service refuses someone because of their partner’s ethnicity. The precise claim depends on applicable law.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For the Czech homework, relevant grounds include race, ethnic origin, nationality (national origin), sex/gender, sexual orientation, age, disability, religion, and belief or worldview. Legal protection covers specified fields, including work, education, healthcare and publicly offered goods/services. It does not turn every unfair personal disagreement into a legal discrimination claim.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Legal checks: EU Directive 2000/43/EC, Articles 2–3; Czech Ombudsman, “I think I am being discriminated against”; EHRC Services Code, Chapter 4 (association, England/Scotland/Wales). These are different legal frameworks, so identify which one you are applying.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "type": "paragraph",
+          "text": "Primary legal checks: Council Directive 2000/43/EC, Articles 2–3 — https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000L0043; Czech Ombudsman, I think I am being discriminated against — https://www.ochrance.cz/en/potrebuji-pomoc/diskriminace/; EHRC Services Code, Chapter 4, Discrimination by association — https://www.equalityhumanrights.com/guidance/codes-practice/code-practice-services-public-functions-and-associations/chapter-four",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Direct",
+          "Indirect"
+        ],
+        "rows": [
+          {
+            "label": "Main question",
+            "values": [
+              "Why was this person treated worse?",
+              "What effect does an apparently neutral rule have?"
+            ]
+          },
+          {
+            "label": "Example",
+            "values": [
+              "Service refused because of ethnicity",
+              "Unnecessary language requirement disproportionately excludes an ethnic group"
+            ]
+          }
+        ]
+      },
+      "solutions": [
+        {
+          "id": "discrimination-homework-model-docx",
+          "title": "Discrimination homework — model answers in the original worksheet",
+          "format": "docx",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/fc01ccdc3e968ab215c3a63c5a64f0ea01766f5ea7c81ba1ab9a35e238000e72.docx",
+          "sha256": "fc01ccdc3e968ab215c3a63c5a64f0ea01766f5ea7c81ba1ab9a35e238000e72",
+          "size": 12750,
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ],
+          "preparation": true
+        },
+        {
+          "id": "discrimination-homework-model-pdf",
+          "title": "Discrimination homework — model answers in the original worksheet",
+          "format": "pdf",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4c795828d2ad58443adc29d5b143aff70d26540d539e9205b1916e1ee51de8b6.pdf",
+          "sha256": "4c795828d2ad58443adc29d5b143aff70d26540d539e9205b1916e1ee51de8b6",
+          "size": 72277,
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ],
+          "preparation": true
+        }
+      ]
+    },
+    {
+      "id": "dh-education",
+      "title": "D.H.: equal wording can conceal unequal effects",
+      "summary": "The 2007 Grand Chamber judgment concerned unjustified disadvantage to Roma children through special-school placement.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In D.H. and Others v. the Czech Republic, eighteen Roma children from Ostrava challenged special-school placements. The final Grand Chamber judgment of 13 November 2007 found a violation of Article 14 together with the right to education in Article 2 of Protocol No.1.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The issue was indirect discrimination: the placement system’s practical effects disadvantaged Roma children without sufficient justification. Reliable statistics helped establish a presumption; discriminatory intent was not necessary. Reduced educational opportunities and inadequate safeguards mattered.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This does not mean every specialised educational service is inherently discriminatory. Assess individual needs, fair evaluation, safeguards and educational access. Legal check: D.H. [GC], 57325/00, §§184–195 and 205–210, HUDOC 001-83256.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Primary legal checks: D.H. and Others v. the Czech Republic [GC], 57325/00, 13 November 2007, §§18–21, 184–195, 205–210 — https://hudoc.echr.coe.int/eng?i=001-83256",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Identify the practice",
+          "text": "Describe the placement criteria and how they operate.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "title": "Test the impact",
+          "text": "Compare outcomes using reliable evidence rather than assuming equal effects.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "title": "Assess justification",
+          "text": "Ask whether the difference has objective, reasonable and proportionate justification.",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualified-rights",
+      "title": "Balance qualified rights with reasons",
+      "summary": "A restriction needs a legal basis, a permitted purpose and a proportionate response; a conflict alone is insufficient.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 5
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Privacy (Article 8), expression (Article 10) and peaceful assembly (Article 11) are qualified rights under the ECHR. Public authorities must justify interference under the relevant Article: a legal basis, a permitted legitimate aim, and necessity in a democratic society. Proportionality asks whether the restriction goes further than the situation warrants.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the classroom search example as a question about justification, not automatic permission. A targeted search for a credible safety risk still needs lawful authority, safeguards and attention to less intrusive effective measures.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Legal check: ECHR Articles 8(2), 10(2) and 11(2). A simple classroom disagreement between preferences is only an analogy; legal rights are not decided by choosing the more popular opinion.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 4
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "type": "paragraph",
+          "text": "Primary legal checks: European Convention on Human Rights, Articles 3, 4, 8, 10, 11 and 14 — https://www.echr.coe.int/documents/d/echr/convention_ENG",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Name each right",
+          "text": "Identify the conduct and whose rights are affected.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "title": "Explain the reason",
+          "text": "Identify the legal basis, permitted aim and concrete evidence.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "title": "Choose a proportionate response",
+          "text": "Compare effective options and explain why the selected measure is needed.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/1d44269e68dfce4edc022b5e2f83aaad583354624b21828fb83a70e0cd456d60.webp",
+          "alt": "Four steps for restrictions of qualified rights: identify the right, legal basis, permitted aim, and necessity/proportionality. Absolute Article 3 risks follow a different rule.",
+          "caption": "Original study diagram based on the classroom rights conflicts, qualified by ECHR Articles 8, 10 and 11 and Chahal §§79–82. It is not a court decision flowchart.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 6
+            },
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 26
+            }
+          ],
+          "source_media": "authored/rights-test.svg",
+          "width": 1400,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "campbell",
+      "title": "Campbell: privacy and journalism both matter",
+      "summary": "The 2004 case distinguished correcting a misleading public statement from publishing intrusive treatment details.",
+      "source_refs": [
+        {
+          "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+          "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In Campbell v MGN Ltd [2004] UKHL 22, the House of Lords majority restored a £3,500 award. The conflict involved private treatment information and press freedom. Correcting Campbell’s misleading public claim did not justify every additional treatment detail or covert photograph.",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Neither Article 8 nor Article 10 automatically takes priority. Consider what contributes to public debate, the person’s reasonable privacy expectations, the detail and photographs disclosed, and likely harm. The worksheet’s broad “privacy wins” shorthand should not become a general ban on reporting about public figures.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Legal check: Campbell [2004] UKHL 22, especially §§105–117 and 134–158. The worksheet quotations are reported statements, not judicial guarantees that all treatment-related reporting is forbidden.",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "type": "paragraph",
+          "text": "Primary legal checks: Campbell v MGN Ltd [2004] UKHL 22, §§10, 12, 21–24, 105–117, 134–158 — https://publications.parliament.uk/pa/ld200304/ldjudgmt/jd040506/campbe-1.htm",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "solutions": [
+        {
+          "id": "balancing-rights-worksheet-model-docx",
+          "title": "Campbell and balancing rights — model answers in the original worksheet",
+          "format": "docx",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/ee5cbb26e55dbe04bda198730b8c7b6e7d07ae148038127942902f78cd9ab707.docx",
+          "sha256": "ee5cbb26e55dbe04bda198730b8c7b6e7d07ae148038127942902f78cd9ab707",
+          "size": 105536,
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ],
+          "preparation": true
+        },
+        {
+          "id": "balancing-rights-worksheet-model-pdf",
+          "title": "Campbell and balancing rights — model answers in the original worksheet",
+          "format": "pdf",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/6870cd3f44f689e0983a52e4fb843ab9da55be16ede56182c39190bc15b6c06f.pdf",
+          "sha256": "6870cd3f44f689e0983a52e4fb843ab9da55be16ede56182c39190bc15b6c06f",
+          "size": 133658,
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ],
+          "preparation": true
+        }
+      ]
+    },
+    {
+      "id": "debate-and-protest",
+      "title": "Protect discussion and peaceful protest",
+      "summary": "Offence or a vague risk of disorder does not by itself establish the need for a ban.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 16
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A debate may be moderated using fair, evidence-based rules. Criticism of religions or beliefs is not automatically outside expression rights. Specific threats, incitement and other unlawful conduct require their own assessment; do not infer danger from a speaker’s Muslim identity.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "The presentation’s suggested blanket ban on negative views is too broad. Article 10 protects ideas that can offend; restrictions must still satisfy the legal test. Legal check: ECtHR Article 10 Guide and ECHR Article 10.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 16
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "type": "paragraph",
+          "text": "For the proposed demonstration, assess a concrete risk and consider supervision or changes to place, time or route. A possible future disturbance does not automatically justify cancelling peaceful assembly. Legal check: ECHR Article 11.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Primary legal checks: ECtHR Guide on Article 10, freedom of expression — https://ks.echr.coe.int/web/echr-ks/article-10; European Convention on Human Rights, Articles 3, 4, 8, 10, 11 and 14 — https://www.echr.coe.int/documents/d/echr/convention_ENG",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "absolute-rights",
+      "title": "Absolute protection is different from balancing",
+      "summary": "Article 3 prohibits torture and inhuman or degrading treatment; public-safety arguments do not outweigh a real removal risk.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 8
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Article 3’s protection against torture and inhuman or degrading treatment is absolute. A state may not remove someone where substantial grounds show a real risk of such treatment. Once that risk is established, criminal conduct or national-security concerns cannot be weighed against it to justify removal. Legal check: Chahal v United Kingdom [GC], §§79–82.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Evidence and the required threshold still matter. Assess the actual risk; do not assume that any unpleasant treatment meets Article 3. This threshold question is different from balancing an established risk against someone’s dangerousness.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 25
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Correction to slide 9: Article 4 prohibits slavery and servitude, but not every required activity counts as forced labour. Article 4(3) excludes defined categories, such as normal civic obligations and certain emergency, military or detention-related service. “No one can ever force you to work” is therefore too broad.",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 9
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "type": "paragraph",
+          "text": "Primary legal checks: Chahal v United Kingdom [GC], 22414/93, 15 November 1996, §§79–82 — https://hudoc.echr.coe.int/eng?i=001-58004; European Convention on Human Rights, Articles 3, 4, 8, 10, 11 and 14 — https://www.echr.coe.int/documents/d/echr/convention_ENG",
+          "source_refs": [
+            {
+              "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+              "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+              "page": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-1",
+      "front": "Direct discrimination",
+      "back": "Worse treatment because of a protected ground in a comparable situation.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-2",
+      "front": "Indirect discrimination",
+      "back": "An apparently neutral rule has an unjustified disadvantageous impact on a protected group.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-3",
+      "front": "Discrimination by association",
+      "back": "Worse treatment because of a connection with someone with a protected characteristic.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-4",
+      "front": "D.H. (2007)",
+      "back": "A Grand Chamber finding of discrimination in education affecting Roma children through the placement system.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-5",
+      "front": "Qualified-right restriction",
+      "back": "Identify legal basis, permitted aim, necessity and proportionality.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "card-6",
+      "front": "Campbell conflict",
+      "back": "Article 8 private life and Article 10 expression; neither automatically prevails.",
+      "source_refs": [
+        {
+          "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+          "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-7",
+      "front": "Peaceful assembly",
+      "back": "A vague possibility of violence alone does not establish a justified total ban.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "card-8",
+      "front": "Article 3 removal risk",
+      "back": "An established real risk of prohibited ill-treatment cannot be outweighed by dangerousness.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 26
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "question-1",
+      "prompt": "A neutral admission rule disproportionately disadvantages one ethnic group. What should you examine?",
+      "options": [
+        "Only whether its wording names ethnicity",
+        "Its effects and objective justification",
+        "Whether every decision-maker admits prejudice"
+      ],
+      "answer": 1,
+      "explanation": "Indirect discrimination can arise through practical effects; discriminatory intent is not necessary in D.H.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "question-2",
+      "prompt": "Why is a school called “special” not enough to decide discrimination?",
+      "options": [
+        "The name alone establishes illegality",
+        "Only exam results matter",
+        "Placement, safeguards, justification and educational access must be examined"
+      ],
+      "answer": 2,
+      "explanation": "D.H. concerned the actual discriminatory system, not a rule that every specialised service is unlawful.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "question-3",
+      "prompt": "What did Campbell establish for this worksheet?",
+      "options": [
+        "All celebrity reporting is banned",
+        "Treatment details and covert photographs required a particular privacy/expression assessment",
+        "The press always wins if someone previously lied"
+      ],
+      "answer": 1,
+      "explanation": "The majority distinguished correcting the misleading claim from additional intrusive disclosure.",
+      "source_refs": [
+        {
+          "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+          "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "question-4",
+      "prompt": "A debate criticises a religion. Is that alone sufficient for a ban?",
+      "options": [
+        "Yes, all negative views are prohibited",
+        "No; the specific conduct and legal restriction test must be assessed",
+        "Yes, if the speaker belongs to another religion"
+      ],
+      "answer": 1,
+      "explanation": "Expression can protect offensive ideas; restrictions need lawful justification.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "question-5",
+      "prompt": "A peaceful demonstration might become violent. Which is the sound first step?",
+      "options": [
+        "Assess concrete evidence and proportionate safety options",
+        "Cancel automatically",
+        "Ignore every safety concern"
+      ],
+      "answer": 0,
+      "explanation": "Article 11 protection and safety require a reasoned assessment; a vague possibility is insufficient by itself.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "question-6",
+      "prompt": "A person is dangerous but would face a real Article 3 risk if removed. Can dangerousness outweigh that risk?",
+      "options": [
+        "Yes, if the crime is serious",
+        "Only after a popularity vote",
+        "No"
+      ],
+      "answer": 2,
+      "explanation": "Chahal distinguishes the absolute prohibition from qualified rights that can be restricted.",
+      "source_refs": [
+        {
+          "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+          "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+          "page": 26
+        }
+      ]
+    }
+  ]
+}

@@ -38,6 +38,8 @@ Spusť `npm run check`, `npm test` a `npm run build`. Zaměřené prohlížečov
 
 Záznam vyžaduje přesné `assignmentId`, `version`, předmět a téma, `scope: attachment-study-preparation`, výslovnou kontrolu, datum, popis rozsahu, konkrétní schválené `source_refs` a soubory s kanonickými adresami, SHA a velikostí. Změna verze zadání starou přípravu skryje. Soubory musí existovat a projít nezávislou kontrolou i ověřením Release; samotný záznam publikaci neprovádí. U domácího pokusu ponech vlastní předpoklad, pozorování a závěr uživateli, teoretická očekávání označ odděleně. Dokončení celého úkolu do redakční fronty nezapisuj.
 
+Příprava může obsahovat také `items` se skutečnými otázkami přílohy, modelovou odpovědí a vysvětlením. Používají stejné přísné kontroly pořadí, jedinečných ID a přesných zdrojů jako úplné zadání. Zobrazují se uvnitř označené studijní přípravy; chybějící úplné zadání i chybějící dokončení skutečného úkolu zůstávají výslovně uvedeny.
+
 Je-li stejný soubor připojen i v `lesson.solutions`, označ jej `preparation: true`. Výpisky jej pak zobrazí jako studijní přípravu ke stažení; běžná dokončená řešení si zachovají původní označení.
 
 ### Answers in the original assignment

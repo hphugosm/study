@@ -1163,7 +1163,7 @@
           "origin": "moodle",
           "course_variant": "JU3",
           "section_order": 11,
-          "available": false,
+          "available": true,
           "listed_current": true
         },
         {
@@ -1173,7 +1173,7 @@
           "origin": "moodle",
           "course_variant": "JU3",
           "section_order": 12,
-          "available": false,
+          "available": true,
           "listed_current": true
         },
         {

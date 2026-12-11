@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "records": [],
+  "preparations": [
+    {
+      "assignmentId": "e46ba8e0942b5651e406664376116d5a0ad49c4e9539f0b80d2ec457e3cf50ee",
+      "version": "620896a309e5caf0324f20d5b7e11446f71a0fedba552a271152407cdeb70fc5",
+      "subject": "law",
+      "topic": "section-50ee1ecd3e670f9308a30ee38dcd3126",
+      "language": "en",
+      "scope": "attachment-study-preparation",
+      "reviewed": true,
+      "reviewed_on": "2026-12-11",
+      "title": "Discrimination and balancing rights: worked classroom sheets",
+      "description": "Seven answers are written directly in the original discrimination worksheet. Seven further responses work through the related Campbell and rights-balancing classroom sheet. These are reviewed model examples, not your personal views or submitted work. The complete Moodle activity instructions remain unread, so this preparation does not establish that the entire homework is complete.",
+      "source_refs": [
+        {
+          "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+          "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+          "page": 1
+        },
+        {
+          "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+          "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+          "page": 1
+        }
+      ],
+      "items": [
+        {
+          "id": "hw-1",
+          "prompt": "1. What is the difference between Direct Discrimination and Indirect Discrimination?",
+          "answer": "Direct discrimination treats someone less favourably in a comparable situation because of a protected ground. Indirect discrimination uses an apparently neutral rule that particularly disadvantages a protected group, unless the rule is objectively justified by a legitimate aim and appropriate, necessary means.",
+          "explanation": "Example: refusing a service because a customer is Roma is direct discrimination. An unnecessary language requirement that disproportionately excludes an ethnic group may be indirect discrimination. Context and applicable law matter. Legal check: Council Directive 2000/43/EC, Articles 2–3 (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000L0043).",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "hw-2",
+          "prompt": "2. Find and list at least 8 prohibited grounds (protected grounds) of discrimination.",
+          "answer": "Examples under Czech anti-discrimination protection are race, ethnic origin, nationality (national origin), sex/gender, sexual orientation, age, disability, religion, and belief or worldview. This lists nine grounds; citizenship protection has a specific legal scope.",
+          "explanation": "Protected grounds differ across legal systems. Do not silently substitute the UK Equality Act’s list for the Czech framework. Legal check: Czech Ombudsman, I think I am being discriminated against (https://www.ochrance.cz/en/potrebuji-pomoc/diskriminace/).",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "hw-3",
+          "prompt": "3. Where are you protected from discrimination?",
+          "answer": "In the Czech framework, protection applies to employment and access to work or self-employment; education; social security; healthcare; professional associations and unions; and goods and services offered to the public, including housing.",
+          "explanation": "The scope depends on the applicable law and protected ground. A private disagreement is not automatically an anti-discrimination claim. Legal check: Czech Ombudsman, I think I am being discriminated against (https://www.ochrance.cz/en/potrebuji-pomoc/diskriminace/).",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "hw-4",
+          "prompt": "4. What is Discrimination by Association?",
+          "answer": "It is less favourable treatment because of a person’s connection with someone who has a protected characteristic, even if the person treated badly does not have that characteristic.",
+          "explanation": "Example: a service refuses a customer because the customer’s partner belongs to a particular ethnic group. The connection explains the unequal treatment; the exact legal claim depends on jurisdiction. Legal check: EHRC Services Code, Chapter 4, Discrimination by association (https://www.equalityhumanrights.com/guidance/codes-practice/code-practice-services-public-functions-and-associations/chapter-four).",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "hw-5",
+          "prompt": "5. What is the background for the case D.H. and Others v. the Czech Republic (2007)?",
+          "answer": "Eighteen Roma children from Ostrava challenged their placement in schools intended for children with intellectual disabilities. They experienced a reduced curriculum and separation from mainstream pupils. In its final Grand Chamber judgment on 13 November 2007, the ECtHR found discrimination in their right to education.",
+          "explanation": "The violation was Article 14 together with Article 2 of Protocol No.1. Use the 2007 Grand Chamber outcome, not the earlier 2006 Chamber judgment. Legal check: D.H. and Others v. the Czech Republic [GC], 57325/00, 13 November 2007, §§18–21, 184–195, 205–210 (https://hudoc.echr.coe.int/eng?i=001-83256).",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "hw-6",
+          "prompt": "6. Do you consider this direct or indirect discrimination? Why?",
+          "answer": "Indirect discrimination: formally neutral placement rules had a disproportionately harmful effect on Roma children without objective and reasonable justification.",
+          "explanation": "The Court assessed the operation and effects of the system, including reliable statistical evidence. Proof of a discriminatory intention was not required. Legal check: D.H. and Others v. the Czech Republic [GC], 57325/00, 13 November 2007, §§18–21, 184–195, 205–210 (https://hudoc.echr.coe.int/eng?i=001-83256).",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "hw-7",
+          "prompt": "7. Is the existence of “special schools” discriminatory?  Why or why not? ",
+          "answer": "Not automatically. Special educational support can meet genuine individual needs. It becomes discriminatory when unjustified placement or segregation based on a protected ground disadvantages children. In D.H., the actual system discriminated against Roma children.",
+          "explanation": "Assess fair individual evaluation, safeguards, educational opportunities and justification. The judgment does not declare every form of specialised educational provision unlawful. This is a reasoned model assessment, not a statement of your personal opinion. Legal check: D.H. and Others v. the Czech Republic [GC], 57325/00, 13 November 2007, §§18–21, 184–195, 205–210 (https://hudoc.echr.coe.int/eng?i=001-83256).",
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "campbell-1",
+          "prompt": "1. How do you think Naomi Campbell felt having this information exposed?",
+          "answer": "Possible inference: she may have felt exposed, distressed or worried that publicity would undermine her recovery. Her exact feelings cannot be established from the worksheet alone.",
+          "explanation": "This answers a discussion prompt as an inference, not a diagnosis or a claim to know her thoughts. Legal check: Campbell v MGN Ltd [2004] UKHL 22, §§10, 12, 21–24, 105–117, 134–158 (https://publications.parliament.uk/pa/ld200304/ldjudgmt/jd040506/campbe-1.htm).",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "campbell-2",
+          "prompt": "2. Do you think it was fair that the newspaper published this information?",
+          "answer": "Model argument: correcting a misleading public statement can serve a legitimate journalistic purpose, but publishing additional treatment details and covert photographs went further than necessary.",
+          "explanation": "This is one reasoned position, not your personal view. The majority’s outcome protected the private treatment information; it did not ban all reporting about her addiction. Legal check: Campbell v MGN Ltd [2004] UKHL 22, §§10, 12, 21–24, 105–117, 134–158 (https://publications.parliament.uk/pa/ld200304/ldjudgmt/jd040506/campbe-1.htm).",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "campbell-3",
+          "prompt": "3. Which human rights are in conflict? (Naomi Campbell’s and the newspaper’s)",
+          "answer": "Campbell’s respect for private life under Article 8 conflicts with the publisher’s freedom of expression under Article 10, including the public’s interest in receiving information.",
+          "explanation": "Neither right automatically wins; the particular information, public interest and likely harm must be assessed. Legal check: European Convention on Human Rights, Articles 3, 4, 8, 10, 11 and 14 (https://www.echr.coe.int/documents/d/echr/convention_ENG); Campbell v MGN Ltd [2004] UKHL 22, §§10, 12, 21–24, 105–117, 134–158 (https://publications.parliament.uk/pa/ld200304/ldjudgmt/jd040506/campbe-1.htm).",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "campbell-4",
+          "prompt": "4. Whose human rights do you think should be limited (if any)?",
+          "answer": "Model conclusion: restrict publication of unnecessary treatment details and covert photographs to protect privacy, while allowing proportionate reporting that corrects the public claim.",
+          "explanation": "The 2004 House of Lords majority restored the £3,500 award. The ruling addressed this particular disclosure, rather than giving celebrities a general veto over reporting. Your own reasoned view remains yours to supply. Legal check: Campbell v MGN Ltd [2004] UKHL 22, §§10, 12, 21–24, 105–117, 134–158 (https://publications.parliament.uk/pa/ld200304/ldjudgmt/jd040506/campbe-1.htm).",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "limits-1",
+          "prompt": "School suspects that a student has a knife in their bag. Student’s Human Rights… Right to respect for private and family life How should we balance/limit this right? Why?",
+          "answer": "A targeted bag search may be justified where there are credible safety grounds and lawful authority. Use the least intrusive effective procedure, protect dignity and avoid wider searches unrelated to the concern.",
+          "explanation": "Preventing serious harm is a legitimate aim, but suspicion alone is not unlimited authority. The relevant school-search law and safeguards must also be followed. Legal check: European Convention on Human Rights, Articles 3, 4, 8, 10, 11 and 14 (https://www.echr.coe.int/documents/d/echr/convention_ENG).",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "limits-2",
+          "prompt": "A Muslim student asks the Head Teacher if they can hold a debate about Islamic Fundamentalism. Student’s Human Rights… Right to express your views and opinions How should we balance/limit this right? Why?",
+          "answer": "Allow a lawful debate with fair moderation. Apply the same rules to everyone; restrict specific threats, incitement or other unlawful conduct where justified, rather than banning criticism of religions or beliefs as such.",
+          "explanation": "Article 10 protects discussion that can offend. Any restriction needs a legal basis, a legitimate aim and a proportionate response. The speaker’s Muslim identity is not a reason to suppress the debate. Legal check: European Convention on Human Rights, Articles 3, 4, 8, 10, 11 and 14 (https://www.echr.coe.int/documents/d/echr/convention_ENG); ECtHR Guide on Article 10, freedom of expression (https://ks.echr.coe.int/web/echr-ks/article-10).",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "limits-3",
+          "prompt": "Students hold a demonstration on school grounds against tuition fees, but the protest might turn violent. Student’s Human Rights… Right to get together with other people in a peaceful way How should we balance/limit this right? Why?",
+          "answer": "Assess the evidence of a concrete risk and try proportionate safety measures, such as a supervised place, time or route. Cancel only if a lawful, necessary response to a serious risk cannot be achieved by less restrictive measures.",
+          "explanation": "Peaceful assembly is protected by Article 11. A vague possibility of violence does not by itself establish that a total ban is justified. Legal check: European Convention on Human Rights, Articles 3, 4, 8, 10, 11 and 14 (https://www.echr.coe.int/documents/d/echr/convention_ENG).",
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "downloads": [
+        {
+          "id": "discrimination-homework-model-docx",
+          "title": "Discrimination homework — model answers in the original worksheet",
+          "format": "docx",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/fc01ccdc3e968ab215c3a63c5a64f0ea01766f5ea7c81ba1ab9a35e238000e72.docx",
+          "sha256": "fc01ccdc3e968ab215c3a63c5a64f0ea01766f5ea7c81ba1ab9a35e238000e72",
+          "size": 12750,
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "discrimination-homework-model-pdf",
+          "title": "Discrimination homework — model answers in the original worksheet",
+          "format": "pdf",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4c795828d2ad58443adc29d5b143aff70d26540d539e9205b1916e1ee51de8b6.pdf",
+          "sha256": "4c795828d2ad58443adc29d5b143aff70d26540d539e9205b1916e1ee51de8b6",
+          "size": 72277,
+          "source_refs": [
+            {
+              "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+              "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "balancing-rights-worksheet-model-docx",
+          "title": "Campbell and balancing rights — model answers in the original worksheet",
+          "format": "docx",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/ee5cbb26e55dbe04bda198730b8c7b6e7d07ae148038127942902f78cd9ab707.docx",
+          "sha256": "ee5cbb26e55dbe04bda198730b8c7b6e7d07ae148038127942902f78cd9ab707",
+          "size": 105536,
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "balancing-rights-worksheet-model-pdf",
+          "title": "Campbell and balancing rights — model answers in the original worksheet",
+          "format": "pdf",
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/6870cd3f44f689e0983a52e4fb843ab9da55be16ede56182c39190bc15b6c06f.pdf",
+          "sha256": "6870cd3f44f689e0983a52e4fb843ab9da55be16ede56182c39190bc15b6c06f",
+          "size": 133658,
+          "source_refs": [
+            {
+              "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+              "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

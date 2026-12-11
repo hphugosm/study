@@ -2,5 +2,33 @@
   "schema": 1,
   "subject_id": "law",
   "topic_id": "section-50ee1ecd3e670f9308a30ee38dcd3126",
-  "sources": []
+  "sources": [
+    {
+      "id": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
+      "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+      "size": 965828,
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c.pptx",
+      "title": "Balancing Human Rights — sanitised study copy",
+      "review_status": "approved",
+      "source_kind": "manual"
+    },
+    {
+      "id": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
+      "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+      "size": 10631,
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9.docx",
+      "title": "Discrimination Homework — sanitised study copy",
+      "review_status": "approved",
+      "source_kind": "manual"
+    },
+    {
+      "id": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
+      "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+      "size": 103846,
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9.docx",
+      "title": "What are the Limits? and Campbell — sanitised study copy",
+      "review_status": "approved",
+      "source_kind": "manual"
+    }
+  ]
 }

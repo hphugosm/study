@@ -1,0 +1,1024 @@
+{
+  "schema": 1,
+  "subject": "law",
+  "topic": "section-7db624e2cf9490c4619c7519f3dfea0b",
+  "title": "Unit 3.2 - Human Rights",
+  "language": "en",
+  "intro": "Connect everyday needs with human rights, read the selected Convention cards, and prepare the fictional marketplace records. Personal classroom transactions remain incomplete until the real choices and prices are supplied.",
+  "sources": [
+    {
+      "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+      "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+      "title": "7. Human Rights Cards.pdf",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36.pdf",
+      "extraction_url": "./extracted/d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36.zip"
+    },
+    {
+      "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+      "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+      "title": "Human Rights marketplace — instructional text-only classroom guide.pdf",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d.pdf",
+      "extraction_url": "./extracted/da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d.zip"
+    },
+    {
+      "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+      "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+      "title": "Human beings recording sheet — sanitized blank.docx",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d.docx",
+      "extraction_url": "./extracted/d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d.zip"
+    },
+    {
+      "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+      "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+      "title": "Human rights owners recording sheet — sanitized blank.docx",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278.docx",
+      "extraction_url": "./extracted/4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278.zip"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "needs-and-rights",
+      "title": "From needs to human rights",
+      "summary": "Connect basic needs with dignity, equal entitlement and examples of rights in everyday life.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 5"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 6"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 8"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 17"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 5"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 6"
+            }
+          ],
+          "text": "The presentation begins with what people need to survive, grow and develop: nutritious food, health care, education and protection from harm. A want is something desired; the lesson contrasts it with a basic need. Use that distinction to explain why rights matter to a person’s life."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 8"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 17"
+            }
+          ],
+          "text": "Human rights belong to every person. The class examples include education, thoughts and beliefs, voting at the appropriate age, and protection from slavery and forced labour. These examples connect personal development with how people and institutions treat us."
+        },
+        {
+          "type": "callout",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 9"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 17"
+            }
+          ],
+          "text": "The marketplace is a classroom simulation. In real life, a person does not buy human rights, earn them by winning a game, or lose all the rights left unpurchased.",
+          "tone": "key"
+        },
+        {
+          "type": "callout",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 17"
+            }
+          ],
+          "text": "Legal clarification: equal entitlement does not mean every right can be exercised without limits. OHCHR explains universality and interdependence alongside lawful restrictions in specific situations. Primary check (11 December 2026): https://bangkok.ohchr.org/what-are-human-rights",
+          "tone": "tip"
+        }
+      ]
+    },
+    {
+      "id": "reading-the-cards",
+      "title": "Read the sixteen Convention cards",
+      "summary": "Use the easy-read and article-labelled cards together; this is a selected set, with qualifications for simplified wording.",
+      "source_refs": [
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 1
+        },
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 2
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 1
+            },
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 2
+            }
+          ],
+          "text": "The two pages present the same selected sixteen rights: an easy-read version and a version with Convention or Protocol article labels. They are a classroom selection, not the complete list of Convention provisions."
+        },
+        {
+          "type": "list",
+          "source_refs": [
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 2
+            }
+          ],
+          "items": [
+            "Personal protection: life (Article 2); protection from torture (3); slavery and forced labour (4); liberty and security (5).",
+            "Justice and private life: fair trial (6); no punishment without law (7); private and family life (8); thought, conscience and religion (9).",
+            "Public life and relationships: expression (10); peaceful assembly and association (11); marriage (12); non-discrimination in enjoying Convention rights (14).",
+            "Protocol rights: property (Protocol 1, Article 1); education (Protocol 1, Article 2); free elections (Protocol 1, Article 3); death-penalty abolition (the card labels Protocol 6, Article 1)."
+          ]
+        },
+        {
+          "type": "callout",
+          "source_refs": [
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 1
+            },
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 2
+            }
+          ],
+          "text": "Scope correction: the easy-read death-penalty card says “for any crime”, but Protocol 6 retains a wartime exception in Article 2. Abolition in all circumstances is provided by Protocol 13. Protocol obligations depend on ratification. The official text also distinguishes Article 14’s Convention-rights scope and Protocol 1’s legislative elections. Primary check (11 December 2026): https://www.echr.coe.int/documents/d/echr/convention_ENG",
+          "tone": "warning"
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 1
+            },
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 2
+            }
+          ],
+          "text": "Use the cards as starting points. Their short wording does not reproduce every condition, exception or remedy in the treaties."
+        }
+      ]
+    },
+    {
+      "id": "marketplace-rules",
+      "title": "The fictional marketplace: roles and rules",
+      "summary": "Follow the buyer and owner instructions while keeping the purpose focused on the importance of rights.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 9"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 10"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 11"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 12"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 13"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 14"
+        },
+        {
+          "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+          "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+          "page": 1
+        },
+        {
+          "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+          "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+          "page": 1
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 10"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 13"
+            }
+          ],
+          "text": "Buyers (“human beings”) review all sixteen rights and rank them in groups of four from more to less important. They must buy four rights within a total budget of 16,690 Kč; availability may affect their choices. Buyers move around in pairs, discuss the rights with sellers, make offers and note asking prices."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 11"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 12"
+            }
+          ],
+          "text": "Owners review eight rights and choose four to sell. Their competitive aim is to make more sales and obtain high prices, while considering the buyers’ limited budget. The main learning purpose remains explaining a right’s benefit and the consequences of lacking its protection."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 13"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 14"
+            }
+          ],
+          "text": "In this game, a deal closes with a handshake and buyers record agreed purchases in the trading table. An asking price is an initial proposal; record the final agreed price when calculating spending."
+        }
+      ],
+      "comparison": {
+        "source_refs": [
+          {
+            "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+            "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+            "page": 1
+          },
+          {
+            "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+            "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+            "page": 1
+          },
+          {
+            "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+            "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+            "locator": "Original slide 10"
+          },
+          {
+            "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+            "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+            "locator": "Original slide 11"
+          }
+        ],
+        "columns": [
+          "Buyer role",
+          "Owner role"
+        ],
+        "rows": [
+          {
+            "label": "Preparation",
+            "values": [
+              "Review sixteen rights and rank them in groups of four.",
+              "Review eight rights and select four to sell."
+            ]
+          },
+          {
+            "label": "Record",
+            "values": [
+              "Four purchase rows: right, owner and agreed price.",
+              "A separate row for every sale, including repeated sales."
+            ]
+          },
+          {
+            "label": "Reflection",
+            "values": [
+              "Explain choices, benefits and total spending.",
+              "Explain popularity, promotion and total sales value."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "buyer-record",
+      "title": "Buyer sheet: record only actual purchases",
+      "summary": "Keep the four purchase rows and review prompts; completing them requires the real classroom transactions and personal choices.",
+      "source_refs": [
+        {
+          "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+          "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+          "page": 1,
+          "locator": "word/document.xml: trading and review tables"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 10"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 14"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 16"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: trading and review tables"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 10"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 14"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 16"
+            }
+          ],
+          "text": "Not completed: the source is a blank classroom record. Your four chosen rights, counterparties, agreed prices and personal reasons have not been supplied. No transactions, names or prices have been invented.",
+          "tone": "warning"
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: trading table"
+            }
+          ],
+          "text": "Original trading instruction: “Each time you buy a human right, record the details in the table below.” Preserve Sale # 1–4, Name of human right purchased, Name of human rights owner, and Price (kč). Fill these fields only from the actual game record."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: review table"
+            }
+          ],
+          "text": "Review prompt: “Why did you choose your human rights?” — Missing input: your actual choices and reasons. Explain each choice using the basic need or protection it supports."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: review table"
+            }
+          ],
+          "text": "Review prompt: “How will they benefit your life?” — Missing input: your own circumstances and reflection. Connect each selected right to a specific benefit without claiming a personal experience that has not been provided."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: review table"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 10"
+            }
+          ],
+          "text": "Review prompt: “How much budget did you spend in total?” — Missing input: the four actual agreed prices. Total spending = price 1 + price 2 + price 3 + price 4; check total ≤ 16,690 Kč. Remaining budget = 16,690 Kč − total spending."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Record the agreement",
+          "text": "For each of the four completed purchases, copy the right, actual owner and agreed price into its original row.",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: trading and review tables"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 10"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 14"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 16"
+            }
+          ]
+        },
+        {
+          "title": "Check the budget",
+          "text": "Add the four agreed prices and compare the total with 16,690 Kč. Asking prices alone do not establish the final total.",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: trading and review tables"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 10"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 14"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 16"
+            }
+          ]
+        },
+        {
+          "title": "Explain your choices",
+          "text": "Answer the two personal review prompts using your selected rights and your reasons. The supplied blank sheet cannot establish these answers.",
+          "source_refs": [
+            {
+              "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+              "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+              "page": 1,
+              "locator": "word/document.xml: trading and review tables"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 10"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 14"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "owner-record",
+      "title": "Owner sheet: sales and review",
+      "summary": "Record each real sale separately, then explain popularity and compute sales value from those records.",
+      "source_refs": [
+        {
+          "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+          "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+          "page": 1,
+          "locator": "word/document.xml: trading and review tables"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 11"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 15"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "source_refs": [
+            {
+              "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+              "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+              "page": 1,
+              "locator": "word/document.xml: trading and review tables"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 11"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 15"
+            }
+          ],
+          "text": "Not completed: the rights offered, actual buyers, transaction prices, sales counts and classroom popularity are missing. The blank sheet does not establish who won or which right sold best.",
+          "tone": "warning"
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+              "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+              "page": 1,
+              "locator": "word/document.xml: trading table"
+            }
+          ],
+          "text": "Original instruction: record each individual sale, even repeated sales of the same right. Keep Sale # 1–10, Name of human right sold, Name of human being, and Price (kč). If there are more than ten sales, continue on the back as instructed."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+              "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+              "page": 1,
+              "locator": "word/document.xml: review table"
+            }
+          ],
+          "text": "Review prompt: “Which human rights were most popular and how did you sell them?” — Missing input: actual sales and the promotion used. Count sales for each right; explain any tie rather than inventing a unique winner."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+              "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+              "page": 1,
+              "locator": "word/document.xml: review table"
+            }
+          ],
+          "text": "Review prompt: “Which human rights were least popular and why did you find these hard to sell?” — Missing input: actual sales and your observations. Separate a recorded low sales count from an interpretation of its cause."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+              "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+              "page": 1,
+              "locator": "word/document.xml: review table"
+            }
+          ],
+          "text": "Review prompt: “What was your total sales figure (add up the price of all your sales)?” — Missing input: every agreed transaction price. Add all sales, including repeated sales of the same right. Sales value is a monetary sum; number of sales is a transaction count."
+        }
+      ]
+    },
+    {
+      "id": "reflection",
+      "title": "Reflect on the game without ranking people’s entitlement",
+      "summary": "Explain benefits and consequences while recognising that every person retains entitlement to the full range of rights.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 12"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 15"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 16"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 17"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 16"
+            }
+          ],
+          "text": "The debrief asks buyers whether choosing was easy or hard, what they bought and why, how those rights benefit their lives, which rights they considered less important, and what the impact of lacking them would be. These are personal reflection prompts, not questions with a single supplied answer."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 12"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 15"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 17"
+            }
+          ],
+          "text": "Owners discuss their selected rights, most and least popular offers, promotion and sales performance. Use actual class records for these claims. A low game price or few sales do not show that a real human right is dispensable."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 17"
+            }
+          ],
+          "text": "The closing lesson reverses the game’s artificial scarcity: everyone is entitled to human rights. Use the exercise to notice how protections support life and development; do not treat its market results as legal valuations."
+        }
+      ]
+    },
+    {
+      "id": "nationality-discussion",
+      "title": "Nationality and the hotel discussion",
+      "summary": "Identify the questions raised by refusal of service; the text-only guide cannot establish the pictured facts or a legal outcome.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 18"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 19"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 20"
+        },
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 2
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 18"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 19"
+            }
+          ],
+          "text": "The teacher asks whether anything is wrong with a sign, whether an owner may deny service to a group, whether Russian citizens have a right to stay in a hotel, and how exclusion would feel to a guest. The approved text-only guide deliberately omits the sign image, so its exact terms cannot be established from this guide."
+        },
+        {
+          "type": "paragraph",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 19"
+            },
+            {
+              "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+              "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+              "page": 2
+            }
+          ],
+          "text": "A careful response separates the proposed reason for refusal, its effect on individuals, the owner’s asserted justification, and the law that applies in the relevant place and time. Article 14 is a starting point for discussing discrimination in the enjoyment of Convention rights; it does not alone resolve every private hotel-booking dispute."
+        },
+        {
+          "type": "callout",
+          "source_refs": [
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 19"
+            },
+            {
+              "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+              "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+              "locator": "Original slide 20"
+            }
+          ],
+          "text": "No court judgment or case outcome is supplied here. Do not equate nationality with support for a government, or infer an unconditional right to a particular hotel booking. The slide announces later work on discrimination and balancing rights; it gives no absolute deadline for that work.",
+          "tone": "tip"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-1",
+      "front": "What is the marketplace meant to teach?",
+      "back": "The importance of human rights: how they benefit lives and what lacking their protection would mean.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 12"
+        }
+      ]
+    },
+    {
+      "id": "card-2",
+      "front": "What does a buyer have to do in the game?",
+      "back": "Review sixteen rights, rank them in groups of four, and purchase four within a total budget of 16,690 Kč.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 10"
+        }
+      ]
+    },
+    {
+      "id": "card-3",
+      "front": "What does an owner prepare?",
+      "back": "Review eight rights and choose four to sell.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 11"
+        }
+      ]
+    },
+    {
+      "id": "card-4",
+      "front": "What closes a fictional marketplace deal?",
+      "back": "A handshake; the agreed purchase is then entered in the trading table.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 14"
+        }
+      ]
+    },
+    {
+      "id": "card-5",
+      "front": "Why record repeated sales separately?",
+      "back": "Each is an individual transaction and contributes separately to the sales count and total sales value.",
+      "source_refs": [
+        {
+          "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+          "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "card-6",
+      "front": "Which card links to private and family life?",
+      "back": "Article 8: private and family life, home and correspondence.",
+      "source_refs": [
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 1
+        },
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-7",
+      "front": "Which card links to no punishment without law?",
+      "back": "Article 7: the easy-read card focuses on conduct that was not unlawful when it occurred.",
+      "source_refs": [
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 1
+        },
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "card-8",
+      "front": "Does buying four rights mean losing the others?",
+      "back": "No. The market is fictional; human rights belong to everyone rather than being purchased.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 17"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "question-1",
+      "prompt": "Which buyer plan follows the classroom instructions?",
+      "options": [
+        "Buy four rights for a total of no more than 16,690 Kč",
+        "Buy any number with no budget limit",
+        "Buy only one right for 16,690 Kč"
+      ],
+      "answer": 0,
+      "explanation": "The instructions require four purchases and prohibit exceeding the total budget.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 10"
+        }
+      ]
+    },
+    {
+      "id": "question-2",
+      "prompt": "The owner sells the same right three times. How should the sheet record this?",
+      "options": [
+        "One row for that right only",
+        "Three separate sale rows",
+        "No rows until the debrief"
+      ],
+      "answer": 1,
+      "explanation": "The sheet explicitly requires an individual record even when the same right is sold repeatedly.",
+      "source_refs": [
+        {
+          "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+          "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "question-3",
+      "prompt": "Which number represents total sales value?",
+      "options": [
+        "The number of different rights offered",
+        "The number of buyers in the room",
+        "The sum of agreed prices for every sale"
+      ],
+      "answer": 2,
+      "explanation": "Sales value adds the transaction prices; it differs from counting sales or types of rights.",
+      "source_refs": [
+        {
+          "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+          "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "question-4",
+      "prompt": "Which right is labelled Article 7 on the cards?",
+      "options": [
+        "No punishment without law",
+        "Right to education",
+        "Protection of property"
+      ],
+      "answer": 0,
+      "explanation": "The article-labelled card associates Article 7 with no punishment without law.",
+      "source_refs": [
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "question-5",
+      "prompt": "What can the blank buyer sheet establish about your actual purchases?",
+      "options": [
+        "Their negotiated prices",
+        "The fields and review questions to complete",
+        "Your reasons for choosing them"
+      ],
+      "answer": 1,
+      "explanation": "The template supplies the structure. Actual purchases, names, prices and personal reasons require the classroom record.",
+      "source_refs": [
+        {
+          "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+          "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "question-6",
+      "prompt": "What is the key conclusion after the fictional market?",
+      "options": [
+        "Only expensive rights deserve protection",
+        "Unpurchased rights no longer belong to you",
+        "Everyone is entitled to human rights"
+      ],
+      "answer": 2,
+      "explanation": "The closing slide explains that real entitlement does not depend on choosing or buying rights.",
+      "source_refs": [
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+          "locator": "Original slide 17"
+        }
+      ]
+    }
+  ]
+}

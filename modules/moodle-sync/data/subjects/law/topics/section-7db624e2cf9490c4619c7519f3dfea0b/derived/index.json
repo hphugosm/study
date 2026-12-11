@@ -2,5 +2,32 @@
   "schema": 1,
   "subject_id": "law",
   "topic_id": "section-7db624e2cf9490c4619c7519f3dfea0b",
-  "artifacts": []
+  "artifacts": [
+    {
+      "id": "course-notes-v1",
+      "kind": "notes",
+      "path": "data/subjects/law/topics/section-7db624e2cf9490c4619c7519f3dfea0b/derived/course-notes-v1/notes.json",
+      "review_status": "approved",
+      "sha256": "cc462e7c9d59ad5222eb3ef286afddea1199260dff9d8d8e3b83b4e90b9949b1",
+      "source_refs": [
+        {
+          "id": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+          "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36"
+        },
+        {
+          "id": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
+          "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d"
+        },
+        {
+          "id": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
+          "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d"
+        },
+        {
+          "id": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
+          "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278"
+        }
+      ],
+      "title": "Unit 3.2 - Human Rights"
+    }
+  ]
 }
