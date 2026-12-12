@@ -4,6 +4,8 @@ const TYPES=new Set(['test','homework']);
 const seconds=value=>Number.isSafeInteger(value)&&value>0&&value<=253402214399;
 const duration=value=>Number.isSafeInteger(value)&&value>=0&&value<=31536000;
 const safeText=value=>typeof value==='string'&&value.trim()&&value.length<=500&&!/[<>\u0000-\u001f]/.test(value);
+/** A reviewed deadline is not a confirmed test start; explicit manual associations retain their confirmed meaning. */
+export function isTestDeadline(event){return event?.type==='test'&&event.isDeadline===true&&!event.manualFallback;}
 export function pragueDate(timestamp){
  if(!seconds(timestamp))throw new TypeError('invalid_public_calendar_timestamp');
  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(timestamp*1000));const part=name=>parts.find(item=>item.type===name)?.value;const date=`${part('year')}-${part('month')}-${part('day')}`;

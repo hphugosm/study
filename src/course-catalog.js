@@ -1809,14 +1809,14 @@ export const courseUnits = [
     "origin": "moodle",
     "course_variant": "JU3AB",
     "section_order": 6,
-    "available": false,
+    "available": true,
     "listed_current": true,
     "title": "Literature Semester Final",
     "label": "JU3AB",
     "sourceCount": 0,
     "lessonCount": 0,
     "questionCount": 0,
-    "description": "Téma nyní není zpřístupněné.",
+    "description": "Téma je v kurzu; zveřejněné podklady ani výpisky zatím nejsou k dispozici.",
     "materials": []
   },
   {
@@ -2824,13 +2824,6 @@ export const courseUnits = [
     "description": "Connect everyday needs with human rights, read the selected Convention cards, and prepare the fictional marketplace records. Personal classroom transactions remain incomplete until the real choices and prices are supplied.",
     "materials": [
       {
-        "title": "7. Human Rights Cards.pdf",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36.pdf",
-        "sourceId": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
-        "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36"
-      },
-      {
         "title": "Human beings recording sheet — sanitized blank.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d.docx",
@@ -2850,6 +2843,13 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d.pdf",
         "sourceId": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
         "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d"
+      },
+      {
+        "title": "7. Human Rights Cards.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36.pdf",
+        "sourceId": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
+        "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-7db624e2cf9490c4619c7519f3dfea0b.json",

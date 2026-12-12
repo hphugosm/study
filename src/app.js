@@ -8,7 +8,7 @@ import {initPreferences} from './preferences.js';
 import {mountSettings} from './settings.js';
 import {initPwa,notifyPwaRoute} from './pwa.js';
 import {mountAssignments} from './assignments.js';
-import {moodleCalendarEvents,mergeCalendarEvents} from './moodle-calendar.js';
+import {moodleCalendarEvents,mergeCalendarEvents,isTestDeadline} from './moodle-calendar.js';
 import {initNotificationCenter} from './notifications.js';
 import {openFeedbackDialog} from './feedback.js';
 import {mountPushSettings} from './push-settings.js';
@@ -56,7 +56,7 @@ const schoolEventStyle = {name:'Školní akce',color:'#527c8a',tint:'#edf4f6',ic
 const eventSubject = event => eventContext(event).subject || schoolEventStyle;
 const dateParts = key => ({day:parseDate(key).getDate(),month:new Intl.DateTimeFormat('cs-CZ',{month:'short'}).format(parseDate(key))});
 const eventTime=event=>Number.isSafeInteger(event.starts)&&event.starts>0?new Intl.DateTimeFormat('cs-CZ',{timeZone:'Europe/Prague',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(event.starts*1000)):null;
-const eventDateLabel=event=>fullDate(event.date)+(eventTime(event)?` · ${eventTime(event)} (Praha)`:event.allDay?' · celý den':'');
+const eventDateLabel=event=>(isTestDeadline(event)?'Uzávěrka testu · ':'')+fullDate(event.date)+(eventTime(event)?` · ${eventTime(event)} (Praha)`:event.allDay?' · celý den':'')+(isTestDeadline(event)?' · čas zahájení není potvrzen':'');
 async function retryCalendar(){
   if(calendarLoading)return;
   calendarLoading=true;
@@ -79,7 +79,7 @@ function externalResourcesHTML(resources){
 function eventCard(event,compact=false) {
   const {unit} = eventContext(event);
   const subject = eventSubject(event);
-  const subtitle = [compact?null:unit?.title,event.allDay?'Celý den':eventTime(event)?`${eventTime(event)} · Praha`:null].filter(Boolean).join(' · ');
+  const subtitle = [compact?null:unit?.title,isTestDeadline(event)?eventDateLabel(event):event.allDay?'Celý den':eventTime(event)?`${eventTime(event)} · Praha`:null].filter(Boolean).join(' · ');
   const date = dateParts(event.date);
   return `<a class="event-card ${compact?'compact':''}" href="#/events/${event.id}" style="${subjectStyle(subject)}">
     ${compact?'':`<div class="event-date"><strong>${date.day}</strong><span>${date.month}</span></div>`}

@@ -38,3 +38,5 @@ Před každým nasazením spustí `npm run check` také `npm run check:calendar`
 Quiz/Quizzes včetně názvů `Quiz2` a `QuizReminder` se vždy klasifikuje jako Test; `Quizlet` není název testu. Typ aktivity nesmí vytvořit chybějící datum nebo čas. Dva různé testy se neslučují jen podle podobného názvu či stejného dne. Nová doložená ruční vazba se přidává do datové mapy i původního záznamu a musí projít stejnou kontrolou.
 
 Spusť `npm run check`, `npm test` a `npm run build`. `tests/moodle-calendar.test.cjs` kontroluje časové posuny, verze, sloučení, změnu data a zachování ručních událostí. Prohlížečová sada `tests/moodle-calendar.spec.mjs` prochází skutečné měsíce a termíny ze schváleného feedu, odkaz z kalendáře do Úkolů a mobilní ovládání. Ve workflow Verify live Studilo vyber `calendar` pro desktop, mobilní Chromium a mobilní WebKit.
+
+Testy s metadaty `due` se zobrazují jako „Uzávěrka testu“ a výslovně uvádějí, že začátek není potvrzen. To platí i pro karty, detail a odkazy u tématu. Ručně potvrzený termín zachovaný přes `manualFallback`, zejména původní `law-test`, si ponechává svůj ověřený význam. Kategorie Test, přesný čas a zdrojové vazby se tím nemění.
