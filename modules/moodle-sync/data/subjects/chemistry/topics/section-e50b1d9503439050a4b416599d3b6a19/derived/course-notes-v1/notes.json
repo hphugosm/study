@@ -15,12 +15,12 @@
       "extraction_url": "./extracted/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.json"
     },
     {
-      "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-      "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed",
-      "title": "Pracovní list lipidy vzorce zjednodušené 2021.docx",
-      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed.docx",
-      "extraction_url": "./extracted/71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed.json",
-      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed.zip"
+      "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+      "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+      "title": "Lipidy — původní zadání vzorců (očištěná kopie)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578.docx",
+      "extraction_url": "./extracted/4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578.zip"
     },
     {
       "id": "1d187122cf9421feba401eac0150d1ce5c7927447f4c484b556161c033f112f1",
@@ -697,8 +697,8 @@
           "sha256": "7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c"
         },
         {
-          "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-          "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
         },
         {
           "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
@@ -738,8 +738,8 @@
           "text": "Pracovní list s lomenými vzorci procvičuje přepis do racionální podoby a pojmenování. U každého obrázku nejdřív určuj funkční skupinu, počet uhlíků a dvojné vazby; teprve potom rozhoduj, zda jde o mastnou kyselinu, ester, alkohol nebo sůl.",
           "source_refs": [
             {
-              "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-              "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed",
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
               "locator": "zadání a obrázek vzorců"
             },
             {
@@ -756,11 +756,11 @@
           "caption": "Při přepisu kontroluj funkční skupinu a počet uhlíků. Původní pracovní list.",
           "source_refs": [
             {
-              "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-              "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
             }
           ],
-          "source_media": "extracted/71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed/media/document-image-001.png",
+          "source_media": "extracted/4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578/media/document-image-001.png",
           "width": 1800,
           "height": 1200
         }
@@ -771,8 +771,8 @@
           "text": "V tabulce rozliš COOH, esterové spojení, OH a karboxylátovou sůl.",
           "source_refs": [
             {
-              "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-              "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
             }
           ]
         },
@@ -781,8 +781,8 @@
           "text": "Sleduj konce a vrcholy řetězce a zaznamenej každou vyznačenou dvojnou vazbu.",
           "source_refs": [
             {
-              "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-              "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
             }
           ]
         },
@@ -801,8 +801,8 @@
               "page": 6
             },
             {
-              "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-              "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
             }
           ]
         }
@@ -1429,6 +1429,421 @@
               "page": 4
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-1",
+      "title": "1) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "kyselina myristová (tetradekanová). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 1; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–COOH; kyselina myristová (tetradekanová)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 1; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Řetězec má 14 uhlíků včetně uhlíku COOH: jeden CH₃, dvanáct CH₂ a jeden karboxylový uhlík.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 1; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-2",
+      "title": "2) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "kyselina laurová (dodekanová). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 2; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–COOH; kyselina laurová (dodekanová)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 2; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Řetězec má 12 uhlíků včetně uhlíku COOH: jeden CH₃, deset CH₂ a jeden karboxylový uhlík.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 2; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-3",
+      "title": "3) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "kyselina stearová (oktadekanová). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 3; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–COOH; kyselina stearová (oktadekanová)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 3; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Řetězec má 18 uhlíků včetně uhlíku COOH: jeden CH₃, šestnáct CH₂ a jeden karboxylový uhlík.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 3; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-4",
+      "title": "4) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "kyselina palmitová (hexadekanová). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 4; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–COOH; kyselina palmitová (hexadekanová)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 4; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Řetězec má 16 uhlíků včetně uhlíku COOH: jeden CH₃, čtrnáct CH₂ a jeden karboxylový uhlík.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 4; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-5",
+      "title": "5) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "kyselina olejová (cis-oktadec-9-enová). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 5; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH=CH–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–COOH; kyselina olejová (cis-oktadec-9-enová)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 5; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Osmnáct uhlíků; od COOH je dvojná vazba mezi C9 a C10. Nakreslené řetězce jsou u dvojné vazby na stejné straně: cis (Z).",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 5; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-6",
+      "title": "6) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "kyselina linolová ((9Z,12Z)-oktadeka-9,12-dienová). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 6; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–CH=CH–CH₂–CH=CH–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–COOH; kyselina linolová ((9Z,12Z)-oktadeka-9,12-dienová)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 6; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Osmnáct uhlíků; od COOH jsou dvojné vazby C9=C10 a C12=C13. Obě jsou cis (Z), oddělené jedním CH₂.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 6; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-7",
+      "title": "7) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "trilaurin (glyceryl trilaurát). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 7; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₂–O–C(=O)–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₃\n│\nCH–O–C(=O)–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₃\n│\nCH₂–O–C(=O)–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₃; trilaurin (glyceryl trilaurát)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 7; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Glycerol je esterifikován třemi zbytky kyseliny laurové. Každý acyl má 12 uhlíků včetně karbonylového: C(=O), deset CH₂ a CH₃. Svislé čáry spojují uhlíky glycerolu.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 7; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-8",
+      "title": "8) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "glycerol (propan-1,2,3-triol). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 8; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "HO–CH₂–CH(OH)–CH₂–OH; glycerol (propan-1,2,3-triol)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 8; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tři uhlíky a tři hydroxylové skupiny. Popisky OH označují kyslík a vodík, nejsou dalšími uhlíky.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 8; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorec-9",
+      "title": "9) Přepište a pojmenujte vzorec z původního obrázku.",
+      "summary": "stearan sodný (oktadekanoát sodný). Přepis a vysvětlení původního obrázku.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, vzorec 9; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–C(=O)O⁻ Na⁺; stearan sodný (oktadekanoát sodný)",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 9; vykreslená strana 1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Osmnáct uhlíků včetně karbonylového; karboxylová skupina je ve formě aniontu COO⁻ s protiiontem Na⁺, tedy sůl kyseliny stearové.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, vzorec 9; vykreslená strana 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lipidy-vzorce-vyplnena-priprava",
+      "title": "Devět vzorců · vyplněný pracovní list",
+      "summary": "Vyplněné vzorce v původním pořadí; příprava podle přílohy, ne potvrzení splnění celého úkolu.",
+      "source_refs": [
+        {
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+          "page": 1,
+          "locator": "původní zadání, devět číslovaných vzorců; vykreslená strana 1"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "text": "Úplné instrukce aktivity v Moodlu dosud nebyly přečteny. Toto je ověřená studijní příprava podle přílohy, nikoli potvrzení splnění celého domácího úkolu ani osobní odevzdání. Původní otázky jsou zachovány.",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, devět číslovaných vzorců; vykreslená strana 1"
+            }
+          ]
+        }
+      ],
+      "solutions": [
+        {
+          "id": "lipidy-vzorce-vyplneny-docx",
+          "title": "Lipidy — devět vyřešených vzorců v původním zadání",
+          "format": "docx",
+          "sha256": "94bb23942dfb96aa88328914ea5544611cb4efdb30d34a3808ba9a5db3cb25be",
+          "size": 75279,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/94bb23942dfb96aa88328914ea5544611cb4efdb30d34a3808ba9a5db3cb25be.docx",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, devět číslovaných vzorců; vykreslená strana 1"
+            }
+          ],
+          "preparation": true
+        },
+        {
+          "id": "lipidy-vzorce-vyplneny-pdf",
+          "title": "Lipidy — devět vyřešených vzorců v původním zadání",
+          "format": "pdf",
+          "sha256": "ecb0a68fa7f904a052e04ad52a19f71eade429210c3c718c256a296a96974346",
+          "size": 132606,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/ecb0a68fa7f904a052e04ad52a19f71eade429210c3c718c256a296a96974346.pdf",
+          "source_refs": [
+            {
+              "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+              "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+              "page": 1,
+              "locator": "původní zadání, devět číslovaných vzorců; vykreslená strana 1"
+            }
+          ],
+          "preparation": true
         }
       ]
     }

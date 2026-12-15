@@ -8,15 +8,15 @@
       "title": "Lipidy a biomembrány",
       "kind": "notes",
       "path": "data/subjects/chemistry/topics/section-e50b1d9503439050a4b416599d3b6a19/derived/course-notes-v1/notes.json",
-      "sha256": "6b90dc1ce1467266c28cde433a6721213dad1cb83e1e43d2c4b66f3b1c368cf4",
+      "sha256": "c0d52a27eb96a2caa7e09a521b27305f53adeba98208a9ffa57b71e424e67cc8",
       "source_refs": [
         {
           "id": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
           "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
         },
         {
-          "id": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-          "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
+          "id": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+          "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
         },
         {
           "id": "1d187122cf9421feba401eac0150d1ce5c7927447f4c484b556161c033f112f1",

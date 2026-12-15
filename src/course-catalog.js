@@ -712,17 +712,10 @@ export const courseUnits = [
     "title": "Lipidy a biomembrány",
     "label": "JU3",
     "sourceCount": 5,
-    "lessonCount": 17,
+    "lessonCount": 27,
     "questionCount": 13,
     "description": "Propoj strukturní vzorce lipidů s jejich vlastnostmi, membránami a metabolismem. Procvičíš rozdíl mezi mastnou kyselinou a triacylglycerolem, vznik mýdla i rozlišení syntézy a odbourávání mastných kyselin.",
     "materials": [
-      {
-        "title": "Pracovní list lipidy vzorce zjednodušené 2021.docx",
-        "description": "Dříve zveřejněný schválený podklad",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed.docx",
-        "sourceId": "12b00df0a04892234275d27417b4b3ccd5da4538064cf7a8499f8b0491dcd3c3",
-        "sha256": "71343cb8f87ea5db602035415e41f51b8a708e442047fc0ce25474dbf3a330ed"
-      },
       {
         "title": "Lipidy — původní pracovní list (očištěná studijní kopie)",
         "description": "Původní schválený zdroj",
@@ -750,6 +743,13 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912.pdf",
         "sourceId": "20cedbe4740735d8350ecfd90b7474d9f703ed3d551f10ce2d4f75e787850618",
         "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912"
+      },
+      {
+        "title": "Lipidy — původní zadání vzorců (očištěná kopie)",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578.docx",
+        "sourceId": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
+        "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-e50b1d9503439050a4b416599d3b6a19.json",
@@ -3425,10 +3425,10 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Analytická Geometrie",
     "label": "JU3AB",
-    "sourceCount": 5,
-    "lessonCount": 24,
-    "questionCount": 24,
-    "description": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace. Doplněk přidává ověřené příklady, vektory, přímky a roviny z nových podkladů; původní procvičování zůstává zachováno.",
+    "sourceCount": 6,
+    "lessonCount": 35,
+    "questionCount": 36,
+    "description": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace. Doplněk přidává ověřené příklady, vektory, přímky a roviny z nových podkladů; původní procvičování zůstává zachováno. Kuželosečky navazují vlastnostmi ohnisek, pohyblivým nákresem, převody rovnic a průsečíky.",
     "materials": [
       {
         "title": "Analytická geometrie — studijní průvodce",
@@ -3464,6 +3464,13 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee.pdf",
         "sourceId": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
         "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee"
+      },
+      {
+        "title": "Kuželosečky — očištěná studijní kopie",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd.pptx",
+        "sourceId": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+        "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd"
       }
     ],
     "content_url": "modules/course-notes/content/mathematics/section-d9398b472d1e88907d2516d558936679.json",

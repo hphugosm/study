@@ -4,7 +4,7 @@
   "topic": "section-d9398b472d1e88907d2516d558936679",
   "title": "Analytická Geometrie",
   "language": "cs",
-  "intro": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace. Doplněk přidává ověřené příklady, vektory, přímky a roviny z nových podkladů; původní procvičování zůstává zachováno.",
+  "intro": "Souřadnice, vzdálenosti a středy v rovině i prostoru s úplnými řešeními příkladů z prezentace. Doplněk přidává ověřené příklady, vektory, přímky a roviny z nových podkladů; původní procvičování zůstává zachováno. Kuželosečky navazují vlastnostmi ohnisek, pohyblivým nákresem, převody rovnic a průsečíky.",
   "sources": [
     {
       "id": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
@@ -45,6 +45,14 @@
       "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a.pptx",
       "extraction_url": "./extracted/deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a.json",
       "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a.zip"
+    },
+    {
+      "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+      "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+      "title": "Kuželosečky — očištěná výuková kopie",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd.pptx",
+      "extraction_url": "./extracted/306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd.zip"
     }
   ],
   "lessons": [
@@ -2525,6 +2533,1465 @@
           ]
         }
       ]
+    },
+    {
+      "id": "conics-ctyri-krivky",
+      "title": "Čtyři kuželosečky: co je na nich stálé",
+      "summary": "Rozlišíš kružnici, elipsu, parabolu a hyperbolu podle vzdáleností, které jejich body splňují.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kuželosečky vznikají rovinným řezem dvojité kuželové plochy. Učíme se zde jejich neotočené, nedegenerované tvary: osy jsou rovnoběžné se souřadnicovými osami.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kružnice: vzdálenost bodu X od středu S je stále r. Elipsa: součet vzdáleností X od dvou ohnisek je stále 2a. Parabola: X je stejně daleko od ohniska jako od řídící přímky. Hyperbola: absolutní hodnota rozdílu vzdáleností od ohnisek je stále 2a.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 4
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 16
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 26
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 36
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "V pomůcce posouvej bod X po křivce. Sleduj úsečky k ohniskům a čísla pod obrázkem: mění se jednotlivé vzdálenosti, ale definiční podmínka zůstává.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 4
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 16
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 26
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 36
+            }
+          ],
+          "tone": "tip"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 2
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 4
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 16
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 26
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 36
+        }
+      ],
+      "interactive": {
+        "kind": "conics",
+        "title": "Kuželosečky: obraz, rovnice a vzdálenosti",
+        "defaults": {
+          "shape": "ellipse",
+          "m": 0,
+          "n": 0,
+          "a": 3,
+          "b": 2,
+          "p": 2,
+          "orientation": "horizontal",
+          "sign": 1,
+          "t": 40
+        },
+        "source_refs": [
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 4
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 7
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 16
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 17
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 18
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 26
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 27
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 36
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 37
+          },
+          {
+            "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+            "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+            "page": 38
+          }
+        ]
+      }
+    },
+    {
+      "id": "conics-kruznice-stred",
+      "title": "Kružnice: střed a poloměr",
+      "summary": "Ve středové rovnici poznáš posunutí i poloměr a sestavíš rovnici z průměru.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(x−m)²+(y−n)²=r², kde S=[m;n] a r>0. Jde o Pythagorovu větu pro vodorovnou a svislou vzdálenost od středu. Závorky mají opačné znaménko než souřadnice středu; pravá strana je r², nikoli r.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 4
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 5
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ze snímku 8: (x−3)²+(y+2)²=25 dává S=[3;−2], r=5. Rovnice (x−1)²+y²=9 dává S=[1;0], r=3. U x²+(y−2)²=49 je S=[0;2], r=7. U (x+1)²+(y+5)²=5 je S=[−1;−5], r=√5.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Zadaný střed S=[−2;3] a r=3 dávají (x+2)²+(y−3)²=9. Bod je na kružnici právě tehdy, když po dosazení souřadnic dostaneš rovnost.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 4
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 5
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 7
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 8
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 9
+        }
+      ],
+      "steps": [
+        {
+          "title": "Průměr AB",
+          "text": "Ve snímku 9 jsou A=[2;3], B=[6;−1] koncové body průměru.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "title": "Střed",
+          "text": "S=[(2+6)/2;(3−1)/2]=[4;1].",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "title": "Poloměr a rovnice",
+          "text": "|AB|²=4²+(−4)²=32, proto r²=|AB|²/4=8. Rovnice: (x−4)²+(y−1)²=8.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/8eddee02e7eeaee573582649099a666007ba1ba6a602c08fcfb99bc248f56b44.webp",
+          "alt": "Kružnice se středem S=[m;n], poloměrem r a rozdíly souřadnic v pravoúhlém trojúhelníku.",
+          "caption": "Původní snímek 7: středová rovnice vychází z Pythagorovy věty.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 7,
+              "locator": "slide-007-preview.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-doplnit-ctverec",
+      "title": "Doplnění na čtverec bez ztracených čísel",
+      "summary": "Převedeš obecnou rovnici kružnice na středovou a zkontroluješ i nemožný výsledek.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Po roznásobení středové rovnice vznikne x²+y²+Dx+Ey+F=0. Zpět se vracíme doplněním na čtverec: x²+Dx=(x+D/2)²−D²/4. Co uvnitř čtverce přidáš, musíš mimo něj odečíst.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 10
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 11
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Souřadnice středu jsou m=−D/2, n=−E/2 a r²=(D²+E²)/4−F. Tento vzorec je jen zkrácené doplnění na čtverec; nejdřív musí být koeficienty u x² a y² oba 1.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 10
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 14
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Kontrola existence: r²>0 znamená kružnici; r²=0 jediný bod; r²<0 žádný reálný bod. Neodmocňuj záporné r² a nenazývej bod kružnicí s kladným poloměrem.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 4
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 10
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 15
+            }
+          ],
+          "tone": "warning"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 10
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 11
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 13
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 14
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 15
+        }
+      ],
+      "steps": [
+        {
+          "title": "Uspořádej",
+          "text": "x²+y²+4x+6y−12=0 ⇒ (x²+4x)+(y²+6y)=12.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 13
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "title": "Doplň obě závorky",
+          "text": "(x+2)²−4+(y+3)²−9=12.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 13
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "title": "Přečti výsledek",
+          "text": "(x+2)²+(y+3)²=25, tedy S=[−2;−3], r=5. Zpětné roznásobení vrátí původní rovnici.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 13
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-elipsa-ohniska",
+      "title": "Elipsa: součet vzdáleností a poloosy",
+      "summary": "Najdeš hlavní osu, ohniska a lineární excentricitu; nevezmeš jmenovatel omylem jako délku.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pro každý bod X elipsy platí |XF₁|+|XF₂|=2a. Hlavní poloosa a je větší než vedlejší b>0. Lineární excentricita e je vzdálenost středu od ohniska: e²=a²−b². Vzdálenost ohnisek je 2e.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 16
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vodorovná hlavní osa: (x−m)²/a²+(y−n)²/b²=1; F₁,₂=[m±e;n]. Svislá hlavní osa: (x−m)²/b²+(y−n)²/a²=1; F₁,₂=[m;n±e]. Větší jmenovatel patří k hlavní ose. Délku poloosy získáš odmocněním jmenovatele.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 18
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "V tomto školním podkladu e znamená délku (lineární excentricitu), nikoli bezrozměrnou číselnou výstřednost e/a. Při a=b ohniska splynou se středem a vznikne kružnice.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 17
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 19
+            }
+          ],
+          "tone": "key"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 16
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 17
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 18
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 19
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 20
+        }
+      ],
+      "steps": [
+        {
+          "title": "Přečti posunutí",
+          "text": "(x−2)²/25+(y+3)²/9=1 ⇒ S=[2;−3].",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "title": "Poloosy",
+          "text": "a=√25=5, b=√9=3; hlavní osa je vodorovná.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "title": "Ohniska",
+          "text": "e=√(25−9)=4; F₁=[−2;−3], F₂=[6;−3]. Celý součet vzdáleností je 2a=10.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 20
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/7e5b3a1e63dace52b5ab806d84819880975bdd119501148ef9329e078a1fa9a0.webp",
+          "alt": "Vodorovná elipsa s hlavními a vedlejšími vrcholy, ohnisky F₁,F₂, poloosami a,b a lineární excentricitou e.",
+          "caption": "Původní schéma ze snímku16: charakteristický trojúhelník dává a²=b²+e².",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 16,
+              "locator": "slide-016-image-002.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-elipsa-prevody",
+      "title": "Elipsa: převody a svislá hlavní osa",
+      "summary": "Převedeš rovnici oběma směry a u svislé elipsy správně umístíš ohniska.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Příklad ze snímku 20: (x+1)²/16+(y−4)²/25=1. Střed je [−1;4], hlavní poloosa a=5 vede svisle, b=4. e=√(25−16)=3; ohniska jsou [−1;1] a [−1;7].",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ze středové do obecné: vynásob společným násobkem jmenovatelů a roznásob. Z obecné do středové: vytkni koeficienty u kvadratických členů, doplň čtverce, převeď konstantu a vyděl pravou stranou tak, aby tam byla 1.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 21
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 22
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Samotné kladné koeficienty u x² a y² nezaručují reálnou elipsu: po doplnění musí vyjít kladná pravá strana. Srovnávání A a B pro orientaci předpokládá kladně normalizovanou rovnici bez členu xy.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 21
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 24
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 25
+            }
+          ],
+          "tone": "warning"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 20
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 21
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 22
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 23
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 24
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 25
+        }
+      ],
+      "steps": [
+        {
+          "title": "Odstraň zlomky",
+          "text": "(x−2)²/25+(y+3)²/9=1 ⇒ 9(x−2)²+25(y+3)²=225.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 22
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "title": "Roznásob",
+          "text": "9x²−36x+36+25y²+150y+225=225.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 22
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "title": "Obecná rovnice",
+          "text": "9x²+25y²−36x+150y+36=0. Zpět: 9(x−2)²+25(y+3)²=225, pak vyděl225.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 22
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-parabola-parametr",
+      "title": "Parabola: vrchol, ohnisko a přímka",
+      "summary": "Rozlišíš čtyři směry otevření a použiješ školní parametr p, jehož polovina je vzdálenost vrcholu od ohniska.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Parabola je množina bodů stejně vzdálených od ohniska F a řídící přímky d. Vrchol V=[m;n] leží uprostřed mezi F a d. Zde p>0 označuje celou vzdálenost ohniska od řídící přímky; |VF|=p/2.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 26
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 27
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nahoru/dolů: (x−m)²=±2p(y−n). Pro plus je F=[m;n+p/2], d: y=n−p/2; pro minus je F=[m;n−p/2], d: y=n+p/2.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 27
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Doprava/doleva: (y−n)²=±2p(x−m). Pro plus je F=[m+p/2;n], d: x=m−p/2; pro minus je F=[m−p/2;n], d: x=m+p/2. Na druhou je vždy příčná souřadnice; lineární člen ukazuje osu otevření.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 27
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Pozor na jinou konvenci: někde se píše (x−m)²=4q(y−n), kde q=|VF|. V této prezentaci platí 2p=4q, tedy q=p/2. Nespojuj vzorce s odlišným významem parametru.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 27
+            }
+          ],
+          "tone": "warning"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 26
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 27
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 28
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 29
+        }
+      ],
+      "steps": [
+        {
+          "title": "Směr a vrchol",
+          "text": "(x−2)²=8(y+1) má na druhou x a kladný koeficient u y ⇒ otevírá se nahoru; V=[2;−1].",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 28
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "title": "Parametr a ohnisko",
+          "text": "2p=8 ⇒ p=4; F=[2;−1+2]=[2;1].",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 28
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "title": "Řídící přímka",
+          "text": "d: y=−1−2=−3. Vrchol je od F i od d vzdálen2.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 28
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 29
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/b4a269584d0c46c3b416ee2ea56bbaad2cc796153127dc1a0b4140f35ff1c289.webp",
+          "alt": "Parabola otevřená nahoru s vrcholem V, ohniskem F a vodorovnou řídící přímkou d pod vrcholem.",
+          "caption": "Původní schéma ze snímku26: vrchol je uprostřed mezi ohniskem a řídící přímkou.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 26,
+              "locator": "slide-026-image-004.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-parabola-prevody",
+      "title": "Parabola: převod na vrcholovou rovnici",
+      "summary": "Doplníš jediný čtverec a nezaměníš znaménko vrcholu se směrem otevření.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Neotočená parabola má v obecné rovnici jen jeden kvadratický člen. U x²+Dx+Ey+F=0 musí být E≠0; jinak rovnice obecně nepopisuje nedegenerovanou parabolu. Obdobně u y²+Dx+Ey+F=0 potřebuješ D≠0.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ze snímku32: (x−2)²=8(y+1) ⇒ x²−4x+4=8y+8 ⇒ x²−4x−8y−4=0. Číslo4 na levé straně se při odečtení8 změní na−4.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 32
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 30
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 32
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 33
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 34
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 35
+        }
+      ],
+      "steps": [
+        {
+          "title": "Odděl kvadratickou souřadnici",
+          "text": "x²−4x−8y−4=0 ⇒ x²−4x=8y+4.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 34
+            }
+          ]
+        },
+        {
+          "title": "Doplň na čtverec",
+          "text": "Přidej4 na obě strany: (x−2)²=8y+8.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 34
+            }
+          ]
+        },
+        {
+          "title": "Vytkni koeficient",
+          "text": "(x−2)²=8(y+1). Teď teprve čti V=[2;−1], p=4 a otevření nahoru.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-hyperbola-ohniska",
+      "title": "Hyperbola: rozdíl vzdáleností a asymptoty",
+      "summary": "Oproti elipse změníš součet na rozdíl, znaménko v rovnici i vztah pro excentricitu.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na hyperbole platí ||XF₁|−|XF₂||=2a. Má dvě větve. Lineární excentricita e splňuje e²=a²+b², takže e>a>0. Hodnota b>0 je vedlejší poloosa pomocného obdélníku; body vzdálené b svisle od středu nejsou vrcholy vodorovné hyperboly.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 36
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 37
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vodorovná: (x−m)²/a²−(y−n)²/b²=1. Vrcholy [m±a;n], ohniska [m±e;n], asymptoty y−n=±(b/a)(x−m). Kladný člen určuje hlavní osu.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Svislá: (y−n)²/a²−(x−m)²/b²=1. Vrcholy [m;n±a], ohniska [m;n±e], asymptoty y−n=±(a/b)(x−m). Jmenovatel kladného členu je vždy a²; a nemusí být větší než b.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Asymptoty procházejí středem a větve se k nim přibližují. Nejsou součástí nedegenerované hyperboly. Na rozdíl od elipsy zde do e² poloosy sčítáš.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 37
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            }
+          ],
+          "tone": "key"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 36
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 37
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 38
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 39
+        }
+      ],
+      "steps": [
+        {
+          "title": "Rovnice ze snímku41",
+          "text": "(x−2)²/9−(y+1)²/16=1 ⇒ S=[2;−1], a=3, b=4; hlavní osa vodorovná.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 41
+            }
+          ]
+        },
+        {
+          "title": "Ohniska a vrcholy",
+          "text": "e=√(9+16)=5. Ohniska [−3;−1], [7;−1]; vrcholy [−1;−1], [5;−1].",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 41
+            }
+          ]
+        },
+        {
+          "title": "Asymptoty",
+          "text": "y+1=±(4/3)(x−2). Obě procházejí středem [2;−1].",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 41
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/ac11d51a5adbc3408d1833004efcd11d8a4ef7ba32289a0b2b5d664ab41628e4.webp",
+          "alt": "Vodorovná hyperbola se dvěma větvemi, středem S, ohnisky E,F, poloosami a,b a dvěma asymptotami.",
+          "caption": "Původní schéma ze snímku36: hlavní vrcholy leží mezi středem a ohnisky.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 36,
+              "locator": "slide-036-image-002.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-hyperbola-prevody",
+      "title": "Hyperbola: znaménko před celým čtvercem",
+      "summary": "Při rozkladu obecné rovnice udržíš minus před celou závorkou.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "V obecné rovnici neotočené hyperboly mají koeficienty u x² a y² opačná znaménka. Zároveň je nutné vyloučit degeneraci: například x²−y²=0 je dvojice přímek, nikoli nedegenerovaná hyperbola.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 40
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 43
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "V rozvoji −9(y+1)² jsou všechny členy násobeny−9: −9y²−18y−9. Nejčastější chyba je změnit znaménko jen u prvního členu.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 41
+            }
+          ],
+          "tone": "warning"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 40
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 41
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 42
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 43
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 44
+        }
+      ],
+      "steps": [
+        {
+          "title": "Obecná rovnice",
+          "text": "16x²−9y²−64x−18y−89=0.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 41
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 43
+            }
+          ]
+        },
+        {
+          "title": "Vytkni a doplň",
+          "text": "16(x²−4x)−9(y²+2y)−89=0 ⇒ 16[(x−2)²−4]−9[(y+1)²−1]−89=0.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 41
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 43
+            }
+          ]
+        },
+        {
+          "title": "Převeď konstanty",
+          "text": "16(x−2)²−9(y+1)²−144=0. Po dělení144 dostaneš (x−2)²/9−(y+1)²/16=1.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 41
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conics-rozpoznat-rovnici",
+      "title": "Jak rozpoznat typ a ověřit, že existuje",
+      "summary": "Nejprve doplníš čtverce a zkontroluješ degeneraci; pouhá znaménka jsou jen vodítko.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pro neotočenou rovnici Ax²+By²+Dx+Ey+F=0: stejné nenulové koeficienty u obou čtverců vedou ke kružnicovému typu; stejné znaménko a různé velikosti k eliptickému; opačná znaménka k hyperbolickému. Jeden kvadratický člen s nenulovým lineárním členem v druhé souřadnici vede k parabolickému typu.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 10
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 21
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 30
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 40
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 45
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 46
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Je to vodítko, ne důkaz existence. Po doplnění čtverců zkontroluj pravou stranu: x²+y²=−1 nemá reálné body, x²+y²=0 je bod a x²−y²=0 dvě přímky. Kladné normalizované jmenovatele a pravá strana1 umožní bezpečně číst poloosy.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 10
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 21
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 30
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 40
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 45
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 46
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Člen xy zde neřešíme. Když se objeví, mohou být osy otočené a uvedené jednoduché čtení středu a orientace nestačí.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 21
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 40
+            }
+          ],
+          "tone": "warning"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 10
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 21
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 30
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 40
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 45
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "id": "conics-primka-pruseciky",
+      "title": "Přímka a kuželosečka: dosadit, vyřešit, zkontrolovat",
+      "summary": "Vyřešíš skutečný příklad sečny a poznáš, kdy rozlišování podle diskriminantu nestačí.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Souřadnice průsečíku musí splnit obě rovnice. Vyjádři jednu souřadnici z přímky, dosaď do kuželosečky, vyřeš rovnici, dopočítej druhou souřadnici a oba body zkontroluj.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 47
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 49
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Pokud po dosazení vznikne skutečně kvadratická rovnice At²+Bt+C=0 s A≠0, platí: D>0 dva průsečíky (sečna), D=0 jeden dvojnásobný průsečík (tečna), D<0 žádný reálný průsečík. Když se kvadratický člen vyruší, řešíš lineární nebo konstantní rovnici, nikoli pravidlo pro diskriminant.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 47
+            }
+          ],
+          "tone": "warning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Důležité upřesnění zjednodušeného snímku47: u hyperboly může netečná přímka rovnoběžná s asymptotou protnout pouze jednu větev v jednom bodě. Samotný počet jednoho průsečíku proto obecně nedokazuje tečnost; zkontroluj, zda zůstala kvadratická rovnice a dvojnásobný kořen.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 38
+            },
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 47
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 47
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 48
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 49
+        }
+      ],
+      "steps": [
+        {
+          "title": "Zadání ze snímku49",
+          "text": "(x−1)²+(y+1)²=25, y=−x+7.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 49
+            }
+          ]
+        },
+        {
+          "title": "Dosazení",
+          "text": "(x−1)²+(−x+8)²=25 ⇒ 2x²−18x+40=0.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 49
+            }
+          ]
+        },
+        {
+          "title": "Kořeny",
+          "text": "2(x²−9x+20)=2(x−4)(x−5)=0, tedy x=4 nebo5.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 49
+            }
+          ]
+        },
+        {
+          "title": "Body a kontrola",
+          "text": "Pro x=4 je y=3, pro x=5 je y=2. Body [4;3] a [5;2] dávají v kružnici9+16=25 a16+9=25. Přímka je sečna.",
+          "source_refs": [
+            {
+              "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+              "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+              "page": 49
+            }
+          ]
+        }
+      ]
     }
   ],
   "flashcards": [
@@ -3010,6 +4477,201 @@
           "page": 34
         }
       ]
+    },
+    {
+      "id": "conics-card-stred-kruznice",
+      "front": "Jak přečtu S a r z (x−3)²+(y+2)²=25?",
+      "back": "S=[3;−2], r=5. Znaménko v závorce je opačné k souřadnici; pravá strana je r².",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "conics-card-ctverec",
+      "front": "Jak doplním x²+6x na čtverec?",
+      "back": "x²+6x=(x+3)²−9. Přidání9 uvnitř čtverce vyrovnám odečtením9.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "conics-card-elipsa-def",
+      "front": "Co zůstává stálé na elipse?",
+      "back": "Součet vzdáleností od ohnisek: |XF₁|+|XF₂|=2a.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "conics-card-elipsa-e",
+      "front": "Jak vypočtu lineární excentricitu elipsy?",
+      "back": "e=√(a²−b²), kde a je hlavní a b vedlejší poloosa. Ohniska jsou od středu vzdálena e.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "conics-card-elipsa-osa",
+      "front": "Jak poznám hlavní osu elipsy ze středové rovnice?",
+      "back": "Větší jmenovatel je a²; souřadnice v jeho čitateli určuje hlavní osu.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 18
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "conics-card-elipsa-kruh",
+      "front": "Co se stane při a=b?",
+      "back": "Vznikne kružnice; e=0 a obě ohniska splynou se středem.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "conics-card-parabola-def",
+      "front": "Jaká je definiční vlastnost paraboly?",
+      "back": "Vzdálenost bodu od ohniska je rovna jeho kolmé vzdálenosti od řídící přímky.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "id": "conics-card-parabola-p",
+      "front": "Co znamená p v této prezentaci?",
+      "back": "Celou vzdálenost ohniska od řídící přímky. Vrchol je od každého vzdálen p/2.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "id": "conics-card-parabola-nahoru",
+      "front": "Co říká (x−m)²=2p(y−n), p>0?",
+      "back": "Vrchol[m;n], otevření nahoru, ohnisko[m;n+p/2], řídící přímka y=n−p/2.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "id": "conics-card-hyperbola-def",
+      "front": "Co zůstává stálé na hyperbole?",
+      "back": "Absolutní hodnota rozdílu vzdáleností od ohnisek: ||XF₁|−|XF₂||=2a.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "id": "conics-card-hyperbola-e",
+      "front": "Jaký je vztah poloos a lineární excentricity hyperboly?",
+      "back": "e²=a²+b², proto e>a. Oproti elipse se čtverce sčítají.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "id": "conics-card-hyperbola-osa",
+      "front": "Co určuje hlavní osu hyperboly?",
+      "back": "Kladný kvadratický člen v rovnici s pravou stranou1; jeho jmenovatel je a².",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "id": "conics-card-hyperbola-asym",
+      "front": "Jaké asymptoty má (x−m)²/a²−(y−n)²/b²=1?",
+      "back": "y−n=±(b/a)(x−m). Procházejí středem[m;n].",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "id": "conics-card-diskriminant",
+      "front": "Kdy mohu určit tečnu pomocí D=0?",
+      "back": "Když dosazení přímky vede ke skutečné kvadratické rovnici s nenulovým kvadratickým koeficientem a dvojnásobným kořenem.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 47
+        }
+      ]
+    },
+    {
+      "id": "conics-card-existence",
+      "front": "Popisuje x²+y²=−1 reálnou kružnici?",
+      "back": "Ne. Součet čtverců je nezáporný, takže rovnice nemá reálné body.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 4
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 10
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 45
+        }
+      ]
     }
   ],
   "questions": [
@@ -3458,6 +5120,247 @@
           "id": "6ae5b3a93f5fe642b5d0e88258b75cd0bf8e4510939cd66cc0b1b36b2ddba087",
           "sha256": "deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a",
           "page": 32
+        }
+      ]
+    },
+    {
+      "id": "conics-q-kruh",
+      "prompt": "Střed a poloměr (x+1)²+(y+5)²=5 jsou…",
+      "options": [
+        "[1;5],5",
+        "[−1;−5],√5",
+        "[−1;−5],5"
+      ],
+      "answer": 1,
+      "explanation": "Závorky x−(−1), y−(−5) dávají střed; odmocníme r²=5.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "conics-q-kruh-prumer",
+      "prompt": "A=[2;3], B=[6;−1] jsou konce průměru. Jaké je r²?",
+      "options": [
+        "8",
+        "32",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "|AB|²=4²+(−4)²=32; poloměr je polovina průměru, takže r²=32/4=8.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "conics-q-ctverec",
+      "prompt": "x²+y²+4x+6y−12=0 má střed…",
+      "options": [
+        "[2;3]",
+        "[−4;−6]",
+        "[−2;−3]"
+      ],
+      "answer": 2,
+      "explanation": "Po doplnění: (x+2)²+(y+3)²=25.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "conics-q-ellipse-e",
+      "prompt": "Elipsa má a=5 a b=3. Její lineární excentricita je…",
+      "options": [
+        "2",
+        "4",
+        "√34"
+      ],
+      "answer": 1,
+      "explanation": "e²=25−9=16, tedy e=4.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 17
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "conics-q-ellipse-axis",
+      "prompt": "(x+1)²/16+(y−4)²/25=1 má hlavní osu…",
+      "options": [
+        "Vodorovnou, a=16",
+        "Svislou, a=25",
+        "Svislou, a=5"
+      ],
+      "answer": 2,
+      "explanation": "Větší jmenovatel25 je pod y a je čtvercem hlavní poloosy.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "conics-q-parabola-f",
+      "prompt": "Ohnisko (x−2)²=8(y+1) je…",
+      "options": [
+        "[2;1]",
+        "[2;3]",
+        "[−2;1]"
+      ],
+      "answer": 0,
+      "explanation": "V=[2;−1],2p=8⇒p=4, takže F je2jednotky nad V.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 29
+        }
+      ]
+    },
+    {
+      "id": "conics-q-parabola-d",
+      "prompt": "Řídící přímka paraboly (x−2)²=8(y+1) je…",
+      "options": [
+        "y=1",
+        "x=−3",
+        "y=−3"
+      ],
+      "answer": 2,
+      "explanation": "Přímka je p/2=2jednotky pod vrcholem y=−1.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 29
+        }
+      ]
+    },
+    {
+      "id": "conics-q-hyperbola-e",
+      "prompt": "Hyperbola s a=3,b=4 má e…",
+      "options": [
+        "1",
+        "5",
+        "√7"
+      ],
+      "answer": 1,
+      "explanation": "Pro hyperbolu e²=a²+b²=9+16=25.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 37
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "id": "conics-q-hyperbola-asym",
+      "prompt": "Asymptoty (x−2)²/9−(y+1)²/16=1 jsou…",
+      "options": [
+        "y+1=±(4/3)(x−2)",
+        "y−1=±(3/4)(x+2)",
+        "y+1=±(3/4)(x−2)"
+      ],
+      "answer": 0,
+      "explanation": "Vodorovná hyperbola má směrnice±b/a=±4/3 a střed[2;−1].",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 38
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "id": "conics-q-classify",
+      "prompt": "Co popisuje x²−y²=0?",
+      "options": [
+        "Nedegenerovanou hyperbolu",
+        "Dvě přímky y=x a y=−x",
+        "Kružnici"
+      ],
+      "answer": 1,
+      "explanation": "Rozklad(x−y)(x+y)=0 ukazuje dvě přímky; opačná znaménka sama nestačí.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 40
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 45
+        }
+      ]
+    },
+    {
+      "id": "conics-q-secant",
+      "prompt": "Průsečíky kružnice (x−1)²+(y+1)²=25 a y=−x+7 jsou…",
+      "options": [
+        "[3;4],[2;5]",
+        "[4;3],[5;2]",
+        "Jen[4;3]"
+      ],
+      "answer": 1,
+      "explanation": "Dosazení dává2(x−4)(x−5)=0; druhé souřadnice jsou3 a2.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 49
+        }
+      ]
+    },
+    {
+      "id": "conics-q-discriminant",
+      "prompt": "Po dosazení přímky se kvadratický člen vyrušil. Co dál?",
+      "options": [
+        "Použít D=0 a prohlásit tečnu",
+        "Vždy nejsou průsečíky",
+        "Vyřešit vzniklou lineární či konstantní rovnici"
+      ],
+      "answer": 2,
+      "explanation": "Pravidlo diskriminantu vyžaduje nenulový kvadratický koeficient; jeden průsečík sám nestačí na tečnost.",
+      "source_refs": [
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 38
+        },
+        {
+          "id": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
+          "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+          "page": 47
         }
       ]
     }
