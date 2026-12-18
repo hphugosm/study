@@ -1,0 +1,596 @@
+{
+  "schema": 1,
+  "subject": "area-studies",
+  "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
+  "title": "Southeast",
+  "language": "en",
+  "intro": "Civil rights in the American South: court challenges, nonviolent protest, legislation and evidence-based answers to the original worksheet.",
+  "sources": [
+    {
+      "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+      "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+      "title": "Civil rights — original classroom worksheet (cleaned copy)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e.docx",
+      "extraction_url": "./extracted/006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e.zip"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "civil-rights-courts-protest",
+      "title": "Courts and protest worked together",
+      "summary": "Connect legal challenges, the Montgomery boycott and the March on Washington to the methods they used.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The NAACP challenged racial segregation through the courts. Brown v. Board of Education (1954) rejected racial segregation in public schools. It changed the legal position, but enforcing change still met resistance.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Montgomery Bus Boycott began in 1955 after Rosa Parks was arrested. Refusing bus travel reduced fare income; walking and carpools sustained the protest. The 1963 March on Washington used mass nonviolent protest and King’s “I Have a Dream” speech to build public support.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Keep the methods distinct: litigation challenges a rule in court; a boycott applies economic pressure; a march makes collective demands visible. These methods can support the same goal without being the same action.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ],
+          "tone": "key"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-laws",
+      "title": "Two acts, different immediate targets",
+      "summary": "Distinguish the Civil Rights Act of 1964 from the Voting Rights Act of 1965 instead of treating them as one law.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Civil Rights Act of 1964 addressed discrimination in several areas, including covered public accommodations and employment. President Lyndon B. Johnson signed it. The worksheet’s option c is the best answer to Question 2.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Precision matters: the act had different titles and protected grounds in different settings. Title II covered race, color, religion and national origin in specified public accommodations; Title VII included sex discrimination in employment. The worksheet’s broad list is not a claim that every title covered every ground.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ],
+          "tone": "warning"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Voting Rights Act of 1965 targeted discriminatory barriers to voting. The reading connects it with federal registration work and increased African-American voter registration. That makes it the relevant law for the chart in Question 4.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-chart",
+      "title": "Read the voter-registration chart",
+      "summary": "Use the chart’s dates and categories as evidence, while separating an increase from proof of a single cause.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The chart compares African-American voter registration in 1960 and 1966. Every listed state shows an increase. Alabama changes from 66,000 to 250,000; Mississippi changes from 22,000 to 175,000. These are counts of registrations in the supplied worksheet, not percentages of the population.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Question 4 asks for the most directly relevant act: the Voting Rights Act of 1965. Link the chart to the reading’s account of removing voting barriers. The timing and subject support that answer; the table alone cannot establish that the act was the only cause of every increase.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ],
+          "tone": "tip"
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ],
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/79d7f3add11115d50203e4d6669a4398ef5ff9e56378fe9d866dec6093410be4.webp",
+          "alt": "Worksheet table of African-American voter registration in five states: 1960 and 1966. Alabama 66,000 to250,000; Mississippi22,000 to175,000; North Carolina210,000 to282,000; South Carolina58,000 to191,000; Tennessee185,000 to225,000.",
+          "caption": "Original Question4 chart. Counts are reproduced as supplied; the worksheet does not identify a statistical data source.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2,
+              "locator": "Question4, original embedded image3.gif"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-disobedience",
+      "title": "Civil disobedience in King’s argument",
+      "summary": "Explain why the use of a rule can be unjust even when a general permit requirement is not the objection.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In Question 5, King objects to a permit rule being used to maintain segregation and stop peaceful assembly. The best answer is civil disobedience: deliberately refusing an unjust restriction as a form of protest.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The distinction is between a rule’s general purpose and its discriminatory application. This quotation is not a description of a bus boycott, although both belong to the movement’s methods of nonviolent resistance.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocabulary: segregation means enforced separation; boycott means an organized refusal to use or buy; litigation means taking a dispute through courts; legislation means laws made by a legislature. Use each term for the right mechanism.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-argument",
+      "title": "Build an evidence-based answer",
+      "summary": "For the open question, state a criterion, support a choice and explain its impact; do not pretend one model is your own opinion.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Question 6 allows an argued judgement. Choose a criterion such as political participation, legal equality or changing public opinion. Name one event from the text, provide evidence and explain why it meets that criterion. The filled model uses the Voting Rights Act and registration evidence; another well-supported choice can also be valid.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For Question 7, link King’s organizing, nonviolent protest and speech to mobilization and public support. Recognize the wider movement rather than making one person responsible for every reform.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For Question 8, compare Plessy’s acceptance of “separate but equal” in railway segregation with Brown’s rejection of that doctrine in public education. Brown’s school-segregation holding was a major reversal; it did not instantly end every form of segregation. The filled document links the original judgements.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ],
+      "solutions": [
+        {
+          "id": "civil-rights-model-docx",
+          "title": "Civil Rights Movement — filled original worksheet with model answers",
+          "format": "docx",
+          "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
+          "size": 3266275,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ],
+          "preparation": true
+        },
+        {
+          "id": "civil-rights-model-pdf",
+          "title": "Civil Rights Movement — filled model answers (PDF)",
+          "format": "pdf",
+          "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
+          "size": 264325,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ],
+          "preparation": true
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "civil-rights-card-naacp",
+      "front": "What method did the NAACP use in the reading?",
+      "back": "Court challenges to racial segregation, alongside work with a wider protest movement.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-card-boycott",
+      "front": "How did the Montgomery Bus Boycott apply pressure?",
+      "back": "Refusing bus travel reduced fare income; walking and carpools sustained the economic pressure.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-card-march",
+      "front": "Why did the 1963 March on Washington matter in the reading?",
+      "back": "It demonstrated mass nonviolent protest and helped build public support for civil rights legislation.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-card-acts",
+      "front": "Which act directly addressed discriminatory voting barriers?",
+      "back": "The Voting Rights Act of 1965, not the Civil Rights Act of 1964.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-card-king",
+      "front": "Why is Question5 an example of civil disobedience?",
+      "back": "King defends refusing an unjust use of a permit rule that maintained segregation and prevented peaceful protest.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-card-brown",
+      "front": "What was Brown’s specific holding relevant to Question8?",
+      "back": "Racial segregation in public schools violated equal protection; “separate but equal” could not justify segregated public education.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-card-evidence",
+      "front": "Does an increase in the chart prove there was only one cause?",
+      "back": "No. Use the reading and the chart together; a before-and-after table alone does not isolate a single cause.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-card-argument",
+      "front": "What makes a strong answer to “which had the most impact”?",
+      "back": "A clear criterion, a named event, relevant evidence and an explanation connecting the evidence to the judgement.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "civil-rights-quiz-1",
+      "prompt": "African Americans secured passage of civil rights legislation by",
+      "options": [
+        "Electing African-Americans to the United States Congress",
+        "Working through the court system and mass protests",
+        "Using violence to get their rights"
+      ],
+      "answer": 1,
+      "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-quiz-2",
+      "prompt": "The Civil Rights Act of 1964",
+      "options": [
+        "Promoted the election of African-Americans to public office",
+        "Was signed into law by President John F. Kennedy",
+        "Prohibited discrimination based on race, religion, national origin, and gender"
+      ],
+      "answer": 2,
+      "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-quiz-3",
+      "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by",
+      "options": [
+        "Placing political pressure on the city leaders to outlaw segregation.",
+        "Putting economic pressure on the city bus company",
+        "Threatening several class action lawsuits against the city"
+      ],
+      "answer": 1,
+      "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-quiz-4",
+      "prompt": "Which act most directly explains the type of voter-registration change shown in the worksheet’s 1960–1966 chart?",
+      "options": [
+        "The Supreme Court decision in Brown vs. Board of Education",
+        "The Civil Rights Act of 1964",
+        "Voting Rights Act of 1965"
+      ],
+      "answer": 2,
+      "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-quiz-5",
+      "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for",
+      "options": [
+        "Practicing civil disobedience",
+        "Organizing a bus boycott",
+        "Using speeches to get his messages out"
+      ],
+      "answer": 0,
+      "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ]
+    }
+  ]
+}

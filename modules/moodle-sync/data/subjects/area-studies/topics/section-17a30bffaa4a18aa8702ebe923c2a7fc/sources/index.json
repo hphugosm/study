@@ -2,5 +2,15 @@
   "schema": 1,
   "subject_id": "area-studies",
   "topic_id": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
-  "sources": []
+  "sources": [
+    {
+      "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+      "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+      "size": 3264266,
+      "title": "Civil rights — original classroom worksheet (cleaned copy)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e.docx",
+      "source_kind": "manual",
+      "review_status": "approved"
+    }
+  ]
 }

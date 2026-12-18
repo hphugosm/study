@@ -2,5 +2,33 @@
   "schema": 1,
   "subject_id": "law",
   "topic_id": "section-18f24af8ad07b35c95116fcfcfc78dee",
-  "sources": []
+  "sources": [
+    {
+      "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+      "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+      "size": 12782,
+      "title": "Offenders' rights — original worksheet (cleaned copy)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af.docx",
+      "source_kind": "manual",
+      "review_status": "approved"
+    },
+    {
+      "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+      "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+      "size": 13582,
+      "title": "Kansas v. Hendricks — case study (cleaned copy)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443.docx",
+      "source_kind": "manual",
+      "review_status": "approved"
+    },
+    {
+      "id": "814ea85df1b56dc538d786c906eb4cdb08e3a422bc5272796ec8fc4a921a0ad4",
+      "sha256": "26a215df0998fc7580f556c7a8c990de9d44396ff8bef5289cf392e98cbb4859",
+      "size": 537618,
+      "title": "Limiting human rights: Hendricks — presentation (cleaned copy)",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/26a215df0998fc7580f556c7a8c990de9d44396ff8bef5289cf392e98cbb4859.pptx",
+      "source_kind": "manual",
+      "review_status": "approved"
+    }
+  ]
 }

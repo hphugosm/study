@@ -2,5 +2,15 @@
   "schema": 1,
   "subject_id": "sociology",
   "topic_id": "section-a74b087744b1b66088553d5afdc765e6",
-  "sources": []
+  "sources": [
+    {
+      "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+      "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+      "size": 6206741,
+      "title": "Culture and identity — teaching copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039.pptx",
+      "source_kind": "manual",
+      "review_status": "approved"
+    }
+  ]
 }

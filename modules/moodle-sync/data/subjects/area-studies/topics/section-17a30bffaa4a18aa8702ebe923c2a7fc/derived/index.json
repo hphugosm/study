@@ -2,5 +2,20 @@
   "schema": 1,
   "subject_id": "area-studies",
   "topic_id": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
-  "artifacts": []
+  "artifacts": [
+    {
+      "id": "course-notes-v1",
+      "kind": "notes",
+      "path": "data/subjects/area-studies/topics/section-17a30bffaa4a18aa8702ebe923c2a7fc/derived/course-notes-v1/notes.json",
+      "review_status": "approved",
+      "sha256": "c460df336c2b0632bbbecce2558dd243d48d080f58c2f4167687f221d7023a60",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e"
+        }
+      ],
+      "title": "Southeast"
+    }
+  ]
 }

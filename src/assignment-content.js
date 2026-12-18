@@ -1780,6 +1780,218 @@ export const reviewedAssignmentPreparations = [
     ]
   },
   {
+    "assignmentId": "a522dbb1e50f18b64cfc3b91a02c1913b0c8034b26d199eb8541a30a0ccd0caf",
+    "version": "660998e6aa4d8b7a10afc4cf23ced0b164506a9f23cb8b72cb3c45c6d9bf8431",
+    "subject": "area-studies",
+    "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
+    "language": "en",
+    "scope": "attachment-study-preparation",
+    "reviewed": true,
+    "reviewed_on": "2026-12-18",
+    "title": "Civil rights: eight model answers in the original worksheet",
+    "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
+    "source_refs": [
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 1
+      },
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 2
+      }
+    ],
+    "items": [
+      {
+        "id": "civil-rights-1",
+        "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
+        "answer": "b. Working through the court system and mass protests.",
+        "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-2",
+        "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
+        "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
+        "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-3",
+        "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
+        "answer": "b. Putting economic pressure on the city bus company.",
+        "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-4",
+        "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
+        "answer": "c. Voting Rights Act of 1965.",
+        "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-5",
+        "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
+        "answer": "a. Practicing civil disobedience.",
+        "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-6",
+        "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
+        "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
+        "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-7",
+        "prompt": "What was the role and impact of Martin Luther King Jr.?",
+        "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
+        "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-8",
+        "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
+        "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
+        "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ],
+    "downloads": [
+      {
+        "id": "civil-rights-model-docx",
+        "title": "Civil Rights Movement — filled original worksheet with model answers",
+        "format": "docx",
+        "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
+        "size": 3266275,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-model-pdf",
+        "title": "Civil Rights Movement — filled model answers (PDF)",
+        "format": "pdf",
+        "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
+        "size": 264325,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
     "assignmentId": "cdc6318c4ff90124350dbfa0de9413b383ef31f18b793f0b07d8302dd67cecd9",
     "version": "64c4c00df3cfcffc48c7211b0ca4c3d2f1c11e91e24c5f806f045c5a15845dee",
     "subject": "american-literature",
@@ -2171,6 +2383,218 @@ export const reviewedAssignmentPreparations = [
         ]
       }
     ]
+  },
+  {
+    "assignmentId": "fdc3718609dda49013035a6de86053f13058072f992a4c4f06b0da0b1f9c7ce5",
+    "version": "c99fc9b6225be0db269887be124d7dbee3a8282e85efce3c5eb35ec5a4904501",
+    "subject": "area-studies",
+    "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
+    "language": "en",
+    "scope": "attachment-study-preparation",
+    "reviewed": true,
+    "reviewed_on": "2026-12-18",
+    "title": "Civil rights: eight model answers in the original worksheet",
+    "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
+    "source_refs": [
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 1
+      },
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 2
+      }
+    ],
+    "items": [
+      {
+        "id": "civil-rights-1",
+        "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
+        "answer": "b. Working through the court system and mass protests.",
+        "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-2",
+        "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
+        "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
+        "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-3",
+        "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
+        "answer": "b. Putting economic pressure on the city bus company.",
+        "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-4",
+        "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
+        "answer": "c. Voting Rights Act of 1965.",
+        "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-5",
+        "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
+        "answer": "a. Practicing civil disobedience.",
+        "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-6",
+        "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
+        "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
+        "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-7",
+        "prompt": "What was the role and impact of Martin Luther King Jr.?",
+        "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
+        "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-8",
+        "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
+        "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
+        "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ],
+    "downloads": [
+      {
+        "id": "civil-rights-model-docx",
+        "title": "Civil Rights Movement — filled original worksheet with model answers",
+        "format": "docx",
+        "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
+        "size": 3266275,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-model-pdf",
+        "title": "Civil Rights Movement — filled model answers (PDF)",
+        "format": "pdf",
+        "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
+        "size": 264325,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ]
   }
 ];
 
@@ -2202,6 +2626,304 @@ export const reviewedResourceAssignments = Object.freeze([
         "id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
         "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
         "page": 2
+      }
+    ]
+  },
+  {
+    "source_id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+    "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+    "subject": "law",
+    "topic": "section-18f24af8ad07b35c95116fcfcfc78dee",
+    "language": "en",
+    "reviewed": true,
+    "reviewed_on": "2026-12-18",
+    "title": "Protecting Offenders’ Rights — Hendricks worksheet",
+    "prompt": "Name: _______________________________\t\t\t\t\t        Date: __________________\nProtecting Offenders' Rights\nCase Study Worksheet\nFacts\n• What are the facts in this case? (Highlight in the reading)\n• Now look carefully at each fact you have identified. List the appropriate “facts” under each category.\n1. Which facts in this case are facts that cannot be questioned?\n2. Which facts in the case are suggested by other facts, but are not actually stated?\n3. What else do you need to know? List the facts that are missing from the case.\n4. Which facts will be most important in deciding the outcome of this case?\nIssues\n1. Who is involved in this case?\n2. What does each person/group involved want to happen?\n3. What is the most important issue in this case?\nDecision\n1. How would you judge this case? Circle at least one.\n• Declare the state law constitutional.\n• Declare the state law unconstitutional.\n• Support the prisoner’s rights as involved in this case only.\n2. Explain your reasons for making this decision.\n3. Given your decision, describe what will happen as a result of the case.",
+    "steps": [
+      "Read the complete historical case study and distinguish stated facts, reported arguments and inferences. The annotated reading highlights the factual account without changing the original text.",
+      "All ten original worksheet questions have explained model answers in their original response positions. The three decision options remain available, with one clearly labelled worked example.",
+      "Keep Name and Date blank unless you choose to complete your own copy. A model judgement is a study example and does not state your personal view."
+    ],
+    "blocker": "The Hendricks worksheet itself has ten completed model answers. No additional E.U. or Ethiopian case facts are supplied for the separate presentation’s slide 10, so those unrelated discussion questions remain open. No personal stance, additional unseen classroom instructions or Moodle submission is represented.",
+    "source_refs": [
+      {
+        "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+        "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+        "locator": "Original worksheet, Facts / Issues / Decision and all ten questions"
+      },
+      {
+        "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+        "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+        "locator": "Historical case reading, Facts / Case Analysis / Significance"
+      },
+      {
+        "id": "814ea85df1b56dc538d786c906eb4cdb08e3a422bc5272796ec8fc4a921a0ad4",
+        "sha256": "26a215df0998fc7580f556c7a8c990de9d44396ff8bef5289cf392e98cbb4859",
+        "locator": "Classroom presentation, slides 1–10"
+      }
+    ],
+    "items": [
+      {
+        "id": "hendricks-1",
+        "prompt": "1. Which facts in this case are facts that cannot be questioned?",
+        "answer": "The reading states that Kansas enacted its Act in 1994; Hendricks had previous convictions, completed his prison term and was then civilly confined. It reports his admission about controlling his behaviour and a psychologist’s testimony.",
+        "explanation": "These are facts explicitly given by the classroom reading. Testimony is a reported statement, not an independent medical conclusion. Kansas’s and Hendricks’s competing claims are not both established facts.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Facts question 1"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-2",
+        "prompt": "2. Which facts in the case are suggested by other facts, but are not actually stated?",
+        "answer": "A possible inference is that release would require a risk-management and support plan. Another is that a disagreement about clinical terminology could affect how experts and lawyers describe the same condition. Neither detail is established by this short reading.",
+        "explanation": "An inference follows from stated conduct or arguments; it is not an extra proven event. Do not invent a future offence or assume that every convicted person will reoffend.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Facts question 2"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-3",
+        "prompt": "3. What else do you need to know? List the facts that are missing from the case.",
+        "answer": "We need the evidence of present risk and behavioural control; what treatment is actually available; the conditions and purpose of confinement; and the procedures for review and release.",
+        "explanation": "The short reading does not provide all these details. Missing from this extract does not mean absent from the actual statute or court record.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Facts question 3"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-4",
+        "prompt": "4. Which facts will be most important in deciding the outcome of this case?",
+        "answer": "The key facts are the relationship between his condition and future dangerousness, the admission about behavioural control, and whether confinement functions as treatment and protection or as punishment.",
+        "explanation": "Past convictions supply context, but past wrongdoing alone does not settle whether a new civil confinement is constitutionally justified.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Facts question 4"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-5",
+        "prompt": "1. Who is involved in this case?",
+        "answer": "Leroy Hendricks; the State of Kansas and its responsible officials; the courts; and members of the public, particularly children potentially at risk.",
+        "explanation": "The direct litigating parties are Kansas and Hendricks. The wider groups identify interests affected by the dispute.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Issues question 1"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-6",
+        "prompt": "2. What does each person/group involved want to happen?",
+        "answer": "Hendricks seeks protection of physical liberty and challenges further confinement. Kansas seeks to uphold the Act and retain a civil route to treatment and public protection. The public has an interest in safety and lawful government.",
+        "explanation": "Describe each position fairly. The reading reports an argument about little or no treatment; do not convert that contested claim into a finding.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Issues question 2"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-7",
+        "prompt": "3. What is the most important issue in this case?",
+        "answer": "Can Kansas constitutionally confine Hendricks under a civil scheme after his criminal sentence, and is that confinement civil protection/treatment or an additional punishment?",
+        "explanation": "The distinction matters to the double-jeopardy and ex-post-facto challenges. The liberty and due-process question also requires justification and safeguards.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Issues question 3"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-8",
+        "prompt": "1. How would you judge this case? Circle at least one.",
+        "answer": "MODEL EXAMPLE: Declare the state law constitutional, as applied under the narrow civil-commitment conditions examined by the Court.",
+        "explanation": "This is a worked classroom position, not the learner’s personal opinion. A reasoned alternative can be discussed; it must engage with the facts and safeguards.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Decision question 1"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-9",
+        "prompt": "2. Explain your reasons for making this decision.",
+        "answer": "MODEL REASONS: Protection can justify narrowly defined civil confinement when a relevant condition is linked to dangerousness, supported by proper proof and review. A label alone is insufficient. Confinement must not be a device for extra criminal punishment.",
+        "explanation": "Historical check: in 1997 the Supreme Court upheld this scheme as civil and nonpunitive against the challenges before it. This is not a blanket approval of all restrictions on offenders. Historical source: https://www.law.cornell.edu/supct/html/95-1649.ZO.html (1997 majority opinion). Its scope is the scheme and constitutional challenges considered in that case.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Decision question 2"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-10",
+        "prompt": "3. Given your decision, describe what will happen as a result of the case.",
+        "answer": "In this model decision, the constitutional challenge does not require Hendricks’s release. Continued civil confinement still depends on the applicable criteria and review, rather than a new punishment for the old conviction.",
+        "explanation": "Historical outcome: the U.S. Supreme Court reversed the Kansas Supreme Court. Do not describe the result as a new criminal conviction or assume permanent confinement without review. Historical source: https://www.law.cornell.edu/supct/html/95-1649.ZO.html (1997 majority opinion). Its scope is the scheme and constitutional challenges considered in that case.",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "original worksheet; Decision question 3"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Facts / Case Analysis / Significance"
+          }
+        ]
+      }
+    ],
+    "solutions": [
+      {
+        "id": "hendricks-worksheet-filled-docx",
+        "title": "Hendricks: completed original worksheet with ten explained model answers",
+        "format": "docx",
+        "sha256": "67562a34f0070ef21c62b90cde9d6c33decda7ffe90738015c7745ae64ab509d",
+        "size": 14484,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/67562a34f0070ef21c62b90cde9d6c33decda7ffe90738015c7745ae64ab509d.docx",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "Original worksheet, Facts / Issues / Decision and all ten questions"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Historical case reading, Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-worksheet-filled-pdf",
+        "title": "Hendricks: completed original worksheet with ten explained model answers",
+        "format": "pdf",
+        "sha256": "4c6d0e601f0d715042586aced00decd8e7cc3d8cb14f63a443f44d20f18b9417",
+        "size": 54672,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4c6d0e601f0d715042586aced00decd8e7cc3d8cb14f63a443f44d20f18b9417.pdf",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "Original worksheet, Facts / Issues / Decision and all ten questions"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Historical case reading, Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-reading-annotated-docx",
+        "title": "Hendricks: original reading with reported facts highlighted",
+        "format": "docx",
+        "sha256": "0febfe31732102f9389f11e8207d453ed7b5d65965b094e106a7eaa428d85e9e",
+        "size": 13549,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/0febfe31732102f9389f11e8207d453ed7b5d65965b094e106a7eaa428d85e9e.docx",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "Original worksheet, Facts / Issues / Decision and all ten questions"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Historical case reading, Facts / Case Analysis / Significance"
+          }
+        ]
+      },
+      {
+        "id": "hendricks-reading-annotated-pdf",
+        "title": "Hendricks: original reading with reported facts highlighted",
+        "format": "pdf",
+        "sha256": "1fe9b9cd8b012fa16e5cbdced099b14d067e002208fbd854da2d91623ba6e021",
+        "size": 71842,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/1fe9b9cd8b012fa16e5cbdced099b14d067e002208fbd854da2d91623ba6e021.pdf",
+        "source_refs": [
+          {
+            "id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+            "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+            "locator": "Original worksheet, Facts / Issues / Decision and all ten questions"
+          },
+          {
+            "id": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+            "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+            "locator": "Historical case reading, Facts / Case Analysis / Significance"
+          }
+        ]
       }
     ]
   }

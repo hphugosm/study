@@ -1,0 +1,430 @@
+{
+  "schema": 1,
+  "records": [],
+  "preparations": [
+    {
+      "assignmentId": "a522dbb1e50f18b64cfc3b91a02c1913b0c8034b26d199eb8541a30a0ccd0caf",
+      "version": "660998e6aa4d8b7a10afc4cf23ced0b164506a9f23cb8b72cb3c45c6d9bf8431",
+      "subject": "area-studies",
+      "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
+      "language": "en",
+      "scope": "attachment-study-preparation",
+      "reviewed": true,
+      "reviewed_on": "2026-12-18",
+      "title": "Civil rights: eight model answers in the original worksheet",
+      "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ],
+      "items": [
+        {
+          "id": "civil-rights-1",
+          "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
+          "answer": "b. Working through the court system and mass protests.",
+          "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-2",
+          "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
+          "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
+          "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-3",
+          "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
+          "answer": "b. Putting economic pressure on the city bus company.",
+          "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-4",
+          "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
+          "answer": "c. Voting Rights Act of 1965.",
+          "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-5",
+          "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
+          "answer": "a. Practicing civil disobedience.",
+          "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-6",
+          "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
+          "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
+          "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-7",
+          "prompt": "What was the role and impact of Martin Luther King Jr.?",
+          "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
+          "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-8",
+          "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
+          "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
+          "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "downloads": [
+        {
+          "id": "civil-rights-model-docx",
+          "title": "Civil Rights Movement — filled original worksheet with model answers",
+          "format": "docx",
+          "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
+          "size": 3266275,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-model-pdf",
+          "title": "Civil Rights Movement — filled model answers (PDF)",
+          "format": "pdf",
+          "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
+          "size": 264325,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assignmentId": "fdc3718609dda49013035a6de86053f13058072f992a4c4f06b0da0b1f9c7ce5",
+      "version": "c99fc9b6225be0db269887be124d7dbee3a8282e85efce3c5eb35ec5a4904501",
+      "subject": "area-studies",
+      "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
+      "language": "en",
+      "scope": "attachment-study-preparation",
+      "reviewed": true,
+      "reviewed_on": "2026-12-18",
+      "title": "Civil rights: eight model answers in the original worksheet",
+      "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
+      "source_refs": [
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 1
+        },
+        {
+          "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+          "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+          "page": 2
+        }
+      ],
+      "items": [
+        {
+          "id": "civil-rights-1",
+          "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
+          "answer": "b. Working through the court system and mass protests.",
+          "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-2",
+          "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
+          "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
+          "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-3",
+          "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
+          "answer": "b. Putting economic pressure on the city bus company.",
+          "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-4",
+          "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
+          "answer": "c. Voting Rights Act of 1965.",
+          "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-5",
+          "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
+          "answer": "a. Practicing civil disobedience.",
+          "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-6",
+          "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
+          "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
+          "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-7",
+          "prompt": "What was the role and impact of Martin Luther King Jr.?",
+          "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
+          "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-8",
+          "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
+          "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
+          "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "downloads": [
+        {
+          "id": "civil-rights-model-docx",
+          "title": "Civil Rights Movement — filled original worksheet with model answers",
+          "format": "docx",
+          "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
+          "size": 3266275,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "id": "civil-rights-model-pdf",
+          "title": "Civil Rights Movement — filled model answers (PDF)",
+          "format": "pdf",
+          "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
+          "size": 264325,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
+          "source_refs": [
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 1
+            },
+            {
+              "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+              "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+              "page": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

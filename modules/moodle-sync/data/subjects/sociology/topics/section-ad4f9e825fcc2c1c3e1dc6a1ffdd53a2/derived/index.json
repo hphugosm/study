@@ -5,21 +5,25 @@
   "artifacts": [
     {
       "id": "course-notes-v1",
-      "title": "Unit 1: Sociology Definition, Social Institutions Overview, Key Terms, Common Sense, Sociological Imagination, Theories (Structuralism, Functionalism, Social Action)",
       "kind": "notes",
       "path": "data/subjects/sociology/topics/section-ad4f9e825fcc2c1c3e1dc6a1ffdd53a2/derived/course-notes-v1/notes.json",
-      "sha256": "7d13ac4dc4734ebaea1f9f83ee05e4a022a4ceb4f88f34578a5b7cdb5f0283ba",
+      "review_status": "approved",
+      "sha256": "282ebbae51533ca14f7847fa4ac1cc5b4ca5d9de2f9426d0674ab51c1d81c294",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635"
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56"
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b"
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de"
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f"
         }
       ],
-      "review_status": "approved"
+      "title": "Unit 1: Sociology Definition, Social Institutions Overview, Key Terms, Common Sense, Sociological Imagination, Theories (Structuralism, Functionalism, Social Action)"
     }
   ]
 }

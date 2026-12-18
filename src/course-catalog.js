@@ -128,7 +128,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/19873d058f06c4a4ae2118dd327ddb3b778723152dc229618855f6aef342a9c5.docx",
         "sourceId": "a10c8fddd17a0d0789b52388a6c6fc91c7fc3edcb44689841cf192bc09dfcd40",
-        "sha256": "19873d058f06c4a4ae2118dd327ddb3b778723152dc229618855f6aef342a9c5"
+        "sha256": "19873d058f06c4a4ae2118dd327ddb3b778723152dc229618855f6aef342a9c5",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/area-studies/section-ba6d5aa31222c55d75cf22f48655cf80.json",
@@ -155,14 +156,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105.odt",
         "sourceId": "59198fe8b258a8ad4b2bb27a78ce52b581b6de10bf809bda5f9a2484e4366226",
-        "sha256": "0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105"
+        "sha256": "0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105",
+        "sourceKind": "manual"
       },
       {
         "title": "Salem Witch Trials.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5.docx",
         "sourceId": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
-        "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5"
+        "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/area-studies/section-57ebae4359c71a17acb53e96ea8717bd.json",
@@ -179,11 +182,22 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Southeast",
     "label": "JU3",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma je v kurzu; zveřejněné podklady ani výpisky zatím nejsou k dispozici.",
-    "materials": []
+    "sourceCount": 1,
+    "lessonCount": 5,
+    "questionCount": 5,
+    "description": "Civil rights in the American South: court challenges, nonviolent protest, legislation and evidence-based answers to the original worksheet.",
+    "materials": [
+      {
+        "title": "Civil rights — original classroom worksheet (cleaned copy)",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e.docx",
+        "sourceId": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "sourceKind": "manual"
+      }
+    ],
+    "content_url": "modules/course-notes/content/area-studies/section-17a30bffaa4a18aa8702ebe923c2a7fc.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-area-studies-0e59b1861de7ed28aead01c3c821eb0c",
@@ -308,14 +322,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9afe10ecac96943c93ea07b736bba0987fd2e24f31b7ef7589e5e26d074da3f9.pptx",
         "sourceId": "136a1514ad71f3c86ad4b95e37bfdf0b891f21244d1ecbf2b2ea76a6e5761f0d",
-        "sha256": "9afe10ecac96943c93ea07b736bba0987fd2e24f31b7ef7589e5e26d074da3f9"
+        "sha256": "9afe10ecac96943c93ea07b736bba0987fd2e24f31b7ef7589e5e26d074da3f9",
+        "sourceKind": "moodle"
       },
       {
         "title": "Klasifikace BI + ZE - FIALA - 2021.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/07098b23458adab1131bcee2cde6dc729ee2e81e2330ea5b8cf66290b7a911f0.docx",
         "sourceId": "7e79891701c3992050748b1baf3b536f2ddac1faa0411ec9efebc84d4d4103ed",
-        "sha256": "07098b23458adab1131bcee2cde6dc729ee2e81e2330ea5b8cf66290b7a911f0"
+        "sha256": "07098b23458adab1131bcee2cde6dc729ee2e81e2330ea5b8cf66290b7a911f0",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/biology/section-cf67c95f50c63a4b0169d2912af3f122.json",
@@ -359,7 +375,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/10088f18bf7835dfcf8a152b5d46004a8f17ae67ca29719ff855169d95dc1f03.ppt",
         "sourceId": "40362b2f916185d85eacf27727b7a40788f9a8ba637b3661256ced73388a0e6b",
-        "sha256": "10088f18bf7835dfcf8a152b5d46004a8f17ae67ca29719ff855169d95dc1f03"
+        "sha256": "10088f18bf7835dfcf8a152b5d46004a8f17ae67ca29719ff855169d95dc1f03",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/biology/section-03eb3f66a6da14c362750a3968ba2881.json",
@@ -389,7 +406,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e8c64158329cc67bbb9c5bdc6e3e872f7dc49ec26a0ddb47437f4d8ae88ff1fe.pptx",
         "sourceId": "f8690ce77418fba30b74ac833248ca46fdef20cc91dcb64314949644a7d51a42",
-        "sha256": "e8c64158329cc67bbb9c5bdc6e3e872f7dc49ec26a0ddb47437f4d8ae88ff1fe"
+        "sha256": "e8c64158329cc67bbb9c5bdc6e3e872f7dc49ec26a0ddb47437f4d8ae88ff1fe",
+        "sourceKind": "manual"
       }
     ],
     "content_url": "modules/course-notes/content/biology/section-3443344f159467a1296cc192d19677c9.json",
@@ -535,49 +553,56 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/6ad1f35bbc63d41bd1d0893b621dcf8fe48286011aede358384661760a81b654.docx",
         "sourceId": "0fb8a5250a51065d54058ff4c0653405b81dd60512a724d6c57bfad6b6cc8646",
-        "sha256": "6ad1f35bbc63d41bd1d0893b621dcf8fe48286011aede358384661760a81b654"
+        "sha256": "6ad1f35bbc63d41bd1d0893b621dcf8fe48286011aede358384661760a81b654",
+        "sourceKind": "moodle"
       },
       {
         "title": "1b. Biochemickémetody.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5824eb62016bed182602f4f777f3b85e5a7f29b47e0b176e7587c39f4cfb7460.pptx",
         "sourceId": "2e47b2752bc24ca3b9ab53fbaed095a1e564d1163b16539ba7397403672f85d6",
-        "sha256": "5824eb62016bed182602f4f777f3b85e5a7f29b47e0b176e7587c39f4cfb7460"
+        "sha256": "5824eb62016bed182602f4f777f3b85e5a7f29b47e0b176e7587c39f4cfb7460",
+        "sourceKind": "moodle"
       },
       {
         "title": "1. Úvod do Biochemie I.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/48eed84fcf63b5b75c52e242ba95bd2e0078e50f4800245339bbbdcb96682dd8.pdf",
         "sourceId": "3f80ba4172108fb9653164da39a9187311bbfdfc6acda47baf68571930151b5e",
-        "sha256": "48eed84fcf63b5b75c52e242ba95bd2e0078e50f4800245339bbbdcb96682dd8"
+        "sha256": "48eed84fcf63b5b75c52e242ba95bd2e0078e50f4800245339bbbdcb96682dd8",
+        "sourceKind": "moodle"
       },
       {
         "title": "1. Úvod do Biochemie I.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/48eed84fcf63b5b75c52e242ba95bd2e0078e50f4800245339bbbdcb96682dd8.pdf",
         "sourceId": "5608fbaae9b819d81420875c40c291b746226aad95eef59572c2610fc07d67de",
-        "sha256": "48eed84fcf63b5b75c52e242ba95bd2e0078e50f4800245339bbbdcb96682dd8"
+        "sha256": "48eed84fcf63b5b75c52e242ba95bd2e0078e50f4800245339bbbdcb96682dd8",
+        "sourceKind": "moodle"
       },
       {
         "title": "Pracovní list - příprava na test z biochemie.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/97bcef84adebd629466908cdfe4a454feb9801f688f9927c5688040b6ff3be7a.docx",
         "sourceId": "7f74067d0d3c7ba69c81ecd24e998148f9336268a40c62b1d5e6c03203b272d9",
-        "sha256": "97bcef84adebd629466908cdfe4a454feb9801f688f9927c5688040b6ff3be7a"
+        "sha256": "97bcef84adebd629466908cdfe4a454feb9801f688f9927c5688040b6ff3be7a",
+        "sourceKind": "moodle"
       },
       {
         "title": "úkol - Opakování učiva2 ročník.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/34f92a4fd1a2d568c8a202538037968fd02877445333fc8c301a99b1bb0b6a60.docx",
         "sourceId": "931fdef6bab09f200ccc599d5cfae874a0dfa398b94d520c1ac3e03696aaad11",
-        "sha256": "34f92a4fd1a2d568c8a202538037968fd02877445333fc8c301a99b1bb0b6a60"
+        "sha256": "34f92a4fd1a2d568c8a202538037968fd02877445333fc8c301a99b1bb0b6a60",
+        "sourceKind": "moodle"
       },
       {
         "title": "Buňka.doc",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4b99061ff6f8eb845406bebb5e4bf3009dba27ee43c06909d031e77a803654c2.doc",
         "sourceId": "f60f75d51420dce85b6e4aeb45a4586b58a298e2b49c7520f854e58517fc086c",
-        "sha256": "4b99061ff6f8eb845406bebb5e4bf3009dba27ee43c06909d031e77a803654c2"
+        "sha256": "4b99061ff6f8eb845406bebb5e4bf3009dba27ee43c06909d031e77a803654c2",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-9b1ec9fa717aee32deac98d718270c5a.json",
@@ -604,35 +629,40 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/77e0ce74fb2daff9e49b7e8fe6e2fb125514936ce979fee9b32e560e6317536f.docx",
         "sourceId": "0209b994ca57d64b5ba635aab2784aa77e9ff32182f43085d8655ea7fcda738f",
-        "sha256": "77e0ce74fb2daff9e49b7e8fe6e2fb125514936ce979fee9b32e560e6317536f"
+        "sha256": "77e0ce74fb2daff9e49b7e8fe6e2fb125514936ce979fee9b32e560e6317536f",
+        "sourceKind": "moodle"
       },
       {
         "title": "Aminokyseliny - přehled.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/afde401fc3523060f33d3e405ee94f69ad4a6735514169216f3e25aef29cfc04.pdf",
         "sourceId": "043175c0a897ea5bdf81cee0c210402fe2743f864565772315ef4057006d0761",
-        "sha256": "afde401fc3523060f33d3e405ee94f69ad4a6735514169216f3e25aef29cfc04"
+        "sha256": "afde401fc3523060f33d3e405ee94f69ad4a6735514169216f3e25aef29cfc04",
+        "sourceKind": "moodle"
       },
       {
         "title": "Důkaz aminokyselin a bílkovin.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5d167f415e5e2da6690674243dac40359aad05815729688890a8441370dc8d4d.pdf",
         "sourceId": "91c4bc78dcd80b3cd48cfcb08b4c94d48d7060217dca29ec18fb9ac8bada0843",
-        "sha256": "5d167f415e5e2da6690674243dac40359aad05815729688890a8441370dc8d4d"
+        "sha256": "5d167f415e5e2da6690674243dac40359aad05815729688890a8441370dc8d4d",
+        "sourceKind": "moodle"
       },
       {
         "title": "úkol peptidová vazba, řešení x.jpg",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9ecc12b5eb5ae76fa4f3993bd7777c975cb561da68bbedff36434c386f2c9a83.jpg",
         "sourceId": "ae8ed6e348e68c331ae6bb7377c5adeef235c196d553a335407f417cb98df546",
-        "sha256": "9ecc12b5eb5ae76fa4f3993bd7777c975cb561da68bbedff36434c386f2c9a83"
+        "sha256": "9ecc12b5eb5ae76fa4f3993bd7777c975cb561da68bbedff36434c386f2c9a83",
+        "sourceKind": "moodle"
       },
       {
         "title": "Aminokyseliny.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2cc2c6e39cccf9b5b828a4314fe5841fb3882890949ebee54440c80dfe0aa467.pptx",
         "sourceId": "f83a97b0a6a7b497852373f9cbdea73a56cd9829712d676fb748ef8009f70696",
-        "sha256": "2cc2c6e39cccf9b5b828a4314fe5841fb3882890949ebee54440c80dfe0aa467"
+        "sha256": "2cc2c6e39cccf9b5b828a4314fe5841fb3882890949ebee54440c80dfe0aa467",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-edb6d4d4a4196dfa9657c0a8a0e93029.json",
@@ -659,42 +689,48 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/6d227322a848f577095710039e4f8d315d3541330fd63e592ffd43ac1d6a831c.docx",
         "sourceId": "c05414ff4aad7aa1c182c8fbbd3f8a9de13ee1b699f34b5fbc1b5e8c66401d38",
-        "sha256": "6d227322a848f577095710039e4f8d315d3541330fd63e592ffd43ac1d6a831c"
+        "sha256": "6d227322a848f577095710039e4f8d315d3541330fd63e592ffd43ac1d6a831c",
+        "sourceKind": "manual"
       },
       {
         "title": "močovin cyklus.png",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/1da0085b933741dfab06eaa1dce882b2447ef1cc72e4e29c897e95f9fdff7488.png",
         "sourceId": "017ca2a286d406ccd035aaebb6d47b670934cc0eb9622ece06543a137eb720c5",
-        "sha256": "1da0085b933741dfab06eaa1dce882b2447ef1cc72e4e29c897e95f9fdff7488"
+        "sha256": "1da0085b933741dfab06eaa1dce882b2447ef1cc72e4e29c897e95f9fdff7488",
+        "sourceKind": "moodle"
       },
       {
         "title": "Bílkoviny - úvod struktura.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/356c55b3d5dcf04b452f0491636f515ab5c9ea65c97b54441b1e0332fc4d1992.pdf",
         "sourceId": "08af84fbde7760324a54ab200b49a857463e57261fb83963a0a75793bf37088e",
-        "sha256": "356c55b3d5dcf04b452f0491636f515ab5c9ea65c97b54441b1e0332fc4d1992"
+        "sha256": "356c55b3d5dcf04b452f0491636f515ab5c9ea65c97b54441b1e0332fc4d1992",
+        "sourceKind": "moodle"
       },
       {
         "title": "Vzorce bílkovin na ukázku.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/b79008e4c528fb633d1bb51939ac82cd3b86e3e33fc8f8f2598751ee3ccdf698.docx",
         "sourceId": "1b61414ab9139f4a0484726951dbaae3f4c8e92a4528b01a9d05aed7a70ecedc",
-        "sha256": "b79008e4c528fb633d1bb51939ac82cd3b86e3e33fc8f8f2598751ee3ccdf698"
+        "sha256": "b79008e4c528fb633d1bb51939ac82cd3b86e3e33fc8f8f2598751ee3ccdf698",
+        "sourceKind": "moodle"
       },
       {
         "title": "ATP,ADP,AMP.png",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/914f11fe4f9d6ee3f4c915c27f3726026c8ac87b9486a9f7aa0109cd51503f4d.png",
         "sourceId": "4f1345bbb36c1d5f979cebc55530e1a822c5d04bae62cde97d73cb7a3102ec6e",
-        "sha256": "914f11fe4f9d6ee3f4c915c27f3726026c8ac87b9486a9f7aa0109cd51503f4d"
+        "sha256": "914f11fe4f9d6ee3f4c915c27f3726026c8ac87b9486a9f7aa0109cd51503f4d",
+        "sourceKind": "moodle"
       },
       {
         "title": "Bílkoviny - metabolsimus.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e70bf0ff2a041ee2f3ce08db1799c3eccd9503e6469f5fe51f7e2d8e61a4f348.pdf",
         "sourceId": "51c4f61a61a4b9efe351fd908502d9cbabfca3d2a64b19f076fd773b327ba9e6",
-        "sha256": "e70bf0ff2a041ee2f3ce08db1799c3eccd9503e6469f5fe51f7e2d8e61a4f348"
+        "sha256": "e70bf0ff2a041ee2f3ce08db1799c3eccd9503e6469f5fe51f7e2d8e61a4f348",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-7c81652c3859af6be5d57780191a659f.json",
@@ -721,35 +757,40 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4.docx",
         "sourceId": "2c9a8c93a534ec350e4aab7990b2ce719583d55eb4435f9dc03aed848f0f84c7",
-        "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4"
+        "sha256": "d1fb9378a950791c244e42b50a57ab1f36a4610e4c127f08d61ba1d18ba9ccd4",
+        "sourceKind": "manual"
       },
       {
         "title": "2 doplňek, obrázky lipidy.doc",
         "description": "Dříve zveřejněný schválený podklad",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c.doc",
         "sourceId": "c8a2a2e0e3c053680a244da79b7f94ff59cc23e1d79702013b43f7562374a5b7",
-        "sha256": "7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c"
-      },
-      {
-        "title": "ATP, NADPH 2023.docx",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063.docx",
-        "sourceId": "1d187122cf9421feba401eac0150d1ce5c7927447f4c484b556161c033f112f1",
-        "sha256": "47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063"
-      },
-      {
-        "title": "4 LIPIDY 2024.pdf",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912.pdf",
-        "sourceId": "20cedbe4740735d8350ecfd90b7474d9f703ed3d551f10ce2d4f75e787850618",
-        "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912"
+        "sha256": "7b8720841ada61e459fbbd6b92a1d9de0dd7de3dcfdc8defae626137af867d6c",
+        "sourceKind": "moodle-archive"
       },
       {
         "title": "Lipidy — původní zadání vzorců (očištěná kopie)",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578.docx",
         "sourceId": "798b99b10348adc9069d7e134647a90972b4e95c658a353f4f49e9d786b20c03",
-        "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578"
+        "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
+        "sourceKind": "manual"
+      },
+      {
+        "title": "ATP, NADPH 2023.docx",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063.docx",
+        "sourceId": "1d187122cf9421feba401eac0150d1ce5c7927447f4c484b556161c033f112f1",
+        "sha256": "47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063",
+        "sourceKind": "moodle"
+      },
+      {
+        "title": "4 LIPIDY 2024.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912.pdf",
+        "sourceId": "20cedbe4740735d8350ecfd90b7474d9f703ed3d551f10ce2d4f75e787850618",
+        "sha256": "04d34b04847e8948bcf932f959eb3b14f5300e07a02d591cc45c3b5f166c4912",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-e50b1d9503439050a4b416599d3b6a19.json",
@@ -776,63 +817,72 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5120b17dbd1b9577ab995360b10d4c25e5105dd4ecd877a65a38b2ba06b18668.docx",
         "sourceId": "0798c012aaff3ae4d76596105bc4d013ea018c3625162f9fbf7b0eeff31951fb",
-        "sha256": "5120b17dbd1b9577ab995360b10d4c25e5105dd4ecd877a65a38b2ba06b18668"
+        "sha256": "5120b17dbd1b9577ab995360b10d4c25e5105dd4ecd877a65a38b2ba06b18668",
+        "sourceKind": "moodle"
       },
       {
         "title": "dú sacharidy 001.jpg",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/67036632a342c8de78ea43f70463254f7155efd81367d2256e79e3f567fd9053.jpg",
         "sourceId": "0a74e369f29a843b8c653fc6250404ad242d2681dbe38955480fd0d3831ba388",
-        "sha256": "67036632a342c8de78ea43f70463254f7155efd81367d2256e79e3f567fd9053"
+        "sha256": "67036632a342c8de78ea43f70463254f7155efd81367d2256e79e3f567fd9053",
+        "sourceKind": "moodle"
       },
       {
         "title": "ATP, NADPH 2023.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063.docx",
         "sourceId": "695171f1a0e0f1d2b7735e9745db6f061c7ba5d8b64685b436b97446a8fe1746",
-        "sha256": "47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063"
+        "sha256": "47afcdd6444419143e82e719fff38da633f052097b604035e35a17f9902a3063",
+        "sourceKind": "moodle"
       },
       {
         "title": "5 Sacharidy 2025 1. část.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/70880ce367ae8f1ba7d139738f4eeef85d2da5328ff5e40f7ce68a9051c00586.pdf",
         "sourceId": "7a1f4839af37eb23c3c3b818fa9380ec05e00a1f571774adccbc4213780f31b4",
-        "sha256": "70880ce367ae8f1ba7d139738f4eeef85d2da5328ff5e40f7ce68a9051c00586"
+        "sha256": "70880ce367ae8f1ba7d139738f4eeef85d2da5328ff5e40f7ce68a9051c00586",
+        "sourceKind": "moodle"
       },
       {
         "title": "Opakovací otázky - sacharidy.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/172bbf1d8fe44f732075e565fca394f288bce22f1e2cbd1954f65176f55191fb.docx",
         "sourceId": "7a635fb8bd181918e710eaf31ca7fb639692a80a2c94dc8c3064a1567f3f7811",
-        "sha256": "172bbf1d8fe44f732075e565fca394f288bce22f1e2cbd1954f65176f55191fb"
+        "sha256": "172bbf1d8fe44f732075e565fca394f288bce22f1e2cbd1954f65176f55191fb",
+        "sourceKind": "moodle"
       },
       {
         "title": "Sacharidy řešení 2023.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9926ad7e0f6b98985212d9badee74537526c8664e4daa420c4949aca0181d173.docx",
         "sourceId": "9a0eb63cf8ff6e3170d84b374ee302e8bea46b282cfdf458c9525b10f496c816",
-        "sha256": "9926ad7e0f6b98985212d9badee74537526c8664e4daa420c4949aca0181d173"
+        "sha256": "9926ad7e0f6b98985212d9badee74537526c8664e4daa420c4949aca0181d173",
+        "sourceKind": "moodle"
       },
       {
         "title": "9 fotosyntéza 2025.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5578b32b89cf308acc698f990a4461fb99c1b8d0e01f7590aed70dff657581a3.pdf",
         "sourceId": "a7413397328c9574c0ceb97cedfef991916669e93ab933a5420e317d8b81efba",
-        "sha256": "5578b32b89cf308acc698f990a4461fb99c1b8d0e01f7590aed70dff657581a3"
+        "sha256": "5578b32b89cf308acc698f990a4461fb99c1b8d0e01f7590aed70dff657581a3",
+        "sourceKind": "moodle"
       },
       {
         "title": "5 Sacharidy 2025 2. část.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9329a839d3962416d770275d1b912863c6eb722f90aede3896d63a0edfab5191.pdf",
         "sourceId": "ade38f518d83b122481962096da1adf939aa608f81bfb0998101bd8d5f247a28",
-        "sha256": "9329a839d3962416d770275d1b912863c6eb722f90aede3896d63a0edfab5191"
+        "sha256": "9329a839d3962416d770275d1b912863c6eb722f90aede3896d63a0edfab5191",
+        "sourceKind": "moodle"
       },
       {
         "title": "Fotosyntéza řešení.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/b9e89afc702988df32df48531fa4b354b12ddbd95f31f91cfa79de1bfc69fd0e.docx",
         "sourceId": "e8e1eb5e0d36f248c0578d54d03dce3f57ac78b2836ca79ebc39259c01a17aaf",
-        "sha256": "b9e89afc702988df32df48531fa4b354b12ddbd95f31f91cfa79de1bfc69fd0e"
+        "sha256": "b9e89afc702988df32df48531fa4b354b12ddbd95f31f91cfa79de1bfc69fd0e",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-758ba4e39fb6410629e9a1843722330f.json",
@@ -859,49 +909,56 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c18941ae059cd28e85bc183aef9e7c38f6930fd580ba9163387bd1807741ee83.pdf",
         "sourceId": "0ba39b0fb0f3fe109f0bfaee1286833233e14acd0d7a73a7b10db5ccafbcbf1e",
-        "sha256": "c18941ae059cd28e85bc183aef9e7c38f6930fd580ba9163387bd1807741ee83"
+        "sha256": "c18941ae059cd28e85bc183aef9e7c38f6930fd580ba9163387bd1807741ee83",
+        "sourceKind": "moodle"
       },
       {
         "title": "samostatná práce - nukleové kyseliny.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5ed31b6aa5636a70aa8f06e178d2e91143b59e9a8ccf4f26718dcb442c74bc39.docx",
         "sourceId": "4f833ef00e36819b48f5c138a8ba5bddd24079d75723db7114e64a5f4ad12df6",
-        "sha256": "5ed31b6aa5636a70aa8f06e178d2e91143b59e9a8ccf4f26718dcb442c74bc39"
+        "sha256": "5ed31b6aa5636a70aa8f06e178d2e91143b59e9a8ccf4f26718dcb442c74bc39",
+        "sourceKind": "moodle"
       },
       {
         "title": "Nukleové kyseliny 2026.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d06c69f081c86e5ae9730242827ed6f68707df25d68407b6307566aa255776e2.pdf",
         "sourceId": "6dd33d1ddeba4bbf7c40af4425a9a508b4e9950a9e9788db78c83b28b734fbd7",
-        "sha256": "d06c69f081c86e5ae9730242827ed6f68707df25d68407b6307566aa255776e2"
+        "sha256": "d06c69f081c86e5ae9730242827ed6f68707df25d68407b6307566aa255776e2",
+        "sourceKind": "moodle"
       },
       {
         "title": "historie DNA.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/fbe305c125617cfa5e1e0b31bd6b9186268ff4b767e54315e65e9601b1167495.pdf",
         "sourceId": "990ada058e2a09594e0bfc004291ce44fe12715a7bc7e1f0450c965f41bd8d53",
-        "sha256": "fbe305c125617cfa5e1e0b31bd6b9186268ff4b767e54315e65e9601b1167495"
+        "sha256": "fbe305c125617cfa5e1e0b31bd6b9186268ff4b767e54315e65e9601b1167495",
+        "sourceKind": "moodle"
       },
       {
         "title": "Nukleové kyseliny 2021 1. část -.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/cefc9cf9af1001f4247059da4348e766cfda50fc91903e72354fa4f934ae2331.pdf",
         "sourceId": "b9474ec61d1b5869649c231c68b34974c0cb3050bec48172d7cdbe2e270fb95e",
-        "sha256": "cefc9cf9af1001f4247059da4348e766cfda50fc91903e72354fa4f934ae2331"
+        "sha256": "cefc9cf9af1001f4247059da4348e766cfda50fc91903e72354fa4f934ae2331",
+        "sourceKind": "moodle"
       },
       {
         "title": "samostatná práce - nukleové kyseliny řešení.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4913e4a63c677ff1536f55fdba23888632de9daa3c5c783114b8557eef81965f.docx",
         "sourceId": "de84c0518f25a5b1fbf3bb8eb2f85b23cb744f1e40a5b48839b7ef24ae0b5229",
-        "sha256": "4913e4a63c677ff1536f55fdba23888632de9daa3c5c783114b8557eef81965f"
+        "sha256": "4913e4a63c677ff1536f55fdba23888632de9daa3c5c783114b8557eef81965f",
+        "sourceKind": "moodle"
       },
       {
         "title": "Nukleové kyseliny 2021 2. část.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e7d2288164f912e753b7f788dd78fcef2bbbee3df89b5bee2bf8e52e914543c2.pdf",
         "sourceId": "f5309f2f63ffe18544c83cec1b738da0a24778040057f64bcca754d7fad5c3d0",
-        "sha256": "e7d2288164f912e753b7f788dd78fcef2bbbee3df89b5bee2bf8e52e914543c2"
+        "sha256": "e7d2288164f912e753b7f788dd78fcef2bbbee3df89b5bee2bf8e52e914543c2",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-53beaf122de6cd7b93478498956ef47e.json",
@@ -928,28 +985,32 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/509327343f874946a22a3538f5b56fe01dc474d7b7942f6f578f0eb78b18aefc.pdf",
         "sourceId": "45e16c45e83884c44bb35fccfe1ac3d9f90e254fa3dfdc13480fe63603e235cb",
-        "sha256": "509327343f874946a22a3538f5b56fe01dc474d7b7942f6f578f0eb78b18aefc"
+        "sha256": "509327343f874946a22a3538f5b56fe01dc474d7b7942f6f578f0eb78b18aefc",
+        "sourceKind": "moodle"
       },
       {
         "title": "Metabolismus souhrn - vysvětlení.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/a42c9b7b66d9321cb5e7e57cd632b3d52534c159624d5729efccc35b0df565fc.pdf",
         "sourceId": "8f01b97edc9b4bd4427d2e1cac3e570e4df868440d13bd29f64716c98656ea56",
-        "sha256": "a42c9b7b66d9321cb5e7e57cd632b3d52534c159624d5729efccc35b0df565fc"
+        "sha256": "a42c9b7b66d9321cb5e7e57cd632b3d52534c159624d5729efccc35b0df565fc",
+        "sourceKind": "moodle"
       },
       {
         "title": "Léčiva, pesticidy, detergenty.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/899b536d13a0ff7ea21077ebdde7a64d2576aac725d818626921442baff56f69.pdf",
         "sourceId": "c549bcb6d18838a4d36020b92e4835ae868ea78d44464227ce675083ddcf4b68",
-        "sha256": "899b536d13a0ff7ea21077ebdde7a64d2576aac725d818626921442baff56f69"
+        "sha256": "899b536d13a0ff7ea21077ebdde7a64d2576aac725d818626921442baff56f69",
+        "sourceKind": "moodle"
       },
       {
         "title": "úkol k léčivům a pesticidům.png",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d9755eeaf69b1d33a5143c920c71322e8ae4c89071640ea3c553114d5c6274e2.png",
         "sourceId": "d955d15935b5e739965a73a1d6ae5e2c1167bae7e4ce7e8410cfee705d0104e3",
-        "sha256": "d9755eeaf69b1d33a5143c920c71322e8ae4c89071640ea3c553114d5c6274e2"
+        "sha256": "d9755eeaf69b1d33a5143c920c71322e8ae4c89071640ea3c553114d5c6274e2",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-a53139e582ef0860a7a96ea24925a133.json",
@@ -976,14 +1037,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/96ad81d2b9a1093bf7d47ad6b2cb36faf5543853086d633e657d8bb0aca09dd2.pptx",
         "sourceId": "13d7974cc18751a7a5d9582c81345c5bfe82e41dbf861070c397a926e05d71c3",
-        "sha256": "96ad81d2b9a1093bf7d47ad6b2cb36faf5543853086d633e657d8bb0aca09dd2"
+        "sha256": "96ad81d2b9a1093bf7d47ad6b2cb36faf5543853086d633e657d8bb0aca09dd2",
+        "sourceKind": "moodle"
       },
       {
         "title": "Enzymy - řešení 2020.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9ca7bf2a4550c6bda473abf592740d1f69783848c6eb8ad96d44bd1158951d65.pdf",
         "sourceId": "3dfc9d5be4460cf4864d21b540b5bd896cc4dbe328a6dbd131abdf621ee7b970",
-        "sha256": "9ca7bf2a4550c6bda473abf592740d1f69783848c6eb8ad96d44bd1158951d65"
+        "sha256": "9ca7bf2a4550c6bda473abf592740d1f69783848c6eb8ad96d44bd1158951d65",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-13cf3b395902e13f5c79e4ca06606662.json",
@@ -1010,14 +1073,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/6c5eb6c6db970985daf79544323528771103fa80fe08b22580fa0946d593e473.pdf",
         "sourceId": "30791cdfae1f0e6f526a8687ecdb2ed8e6253944f2f9df43a2d1ba7204809b12",
-        "sha256": "6c5eb6c6db970985daf79544323528771103fa80fe08b22580fa0946d593e473"
+        "sha256": "6c5eb6c6db970985daf79544323528771103fa80fe08b22580fa0946d593e473",
+        "sourceKind": "moodle"
       },
       {
         "title": "Vitamíny.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/73662925c554071c44cf7990532c59fba8728c8e191876450e5c7270c89bcb64.pdf",
         "sourceId": "a057e5957c5d0e69ddbbb805c44891e033c3827b759b85bcbccbc78a76d7c54a",
-        "sha256": "73662925c554071c44cf7990532c59fba8728c8e191876450e5c7270c89bcb64"
+        "sha256": "73662925c554071c44cf7990532c59fba8728c8e191876450e5c7270c89bcb64",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-12c02a3bc7eb2d7ecb243d47cc484086.json",
@@ -1044,7 +1109,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/556009e3ff4fef4d94b3c6e4ec51a598775a9bc6edd3bee502d540e0dd7e92ae.doc",
         "sourceId": "a6b048b3db9ee7ab27bde22c64a88aea55eb2066f0affe4f9650421aefa4378e",
-        "sha256": "556009e3ff4fef4d94b3c6e4ec51a598775a9bc6edd3bee502d540e0dd7e92ae"
+        "sha256": "556009e3ff4fef4d94b3c6e4ec51a598775a9bc6edd3bee502d540e0dd7e92ae",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-5da518105a26daa01c8076dfbc674505.json",
@@ -1071,28 +1137,32 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e902ff942ef480b1f2e3b8738c448633c633a87294c6e7d0426035a5a585976b.pdf",
         "sourceId": "3c6ede12fb0a7b919acfa2f2017022485fff25b1a511f82af89f7ca6177db674",
-        "sha256": "e902ff942ef480b1f2e3b8738c448633c633a87294c6e7d0426035a5a585976b"
+        "sha256": "e902ff942ef480b1f2e3b8738c448633c633a87294c6e7d0426035a5a585976b",
+        "sourceKind": "moodle"
       },
       {
         "title": "analytická 1 část.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/29c0c56d9779ac43af2b0ccd24c6e0c97dc60db56053859d39a16a8134eb528b.pdf",
         "sourceId": "b176a1f1b3bfff8ac3a808b23804e4cc96f9f4e031b07f9e05a2da194aba496c",
-        "sha256": "29c0c56d9779ac43af2b0ccd24c6e0c97dc60db56053859d39a16a8134eb528b"
+        "sha256": "29c0c56d9779ac43af2b0ccd24c6e0c97dc60db56053859d39a16a8134eb528b",
+        "sourceKind": "moodle"
       },
       {
         "title": "Analytická chemie 2 část.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e2e8d767d3c93bc0e51fab432602c8985c77fab53b96568f4990e64b82f2cbae.pdf",
         "sourceId": "dc4b3b0397e4a85787269460025c0502dc4488ae9f3e1ba887230b261c4e560e",
-        "sha256": "e2e8d767d3c93bc0e51fab432602c8985c77fab53b96568f4990e64b82f2cbae"
+        "sha256": "e2e8d767d3c93bc0e51fab432602c8985c77fab53b96568f4990e64b82f2cbae",
+        "sourceKind": "moodle"
       },
       {
         "title": "názvosloví úkol.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4f84f8b6b6d77afc14f465ac8fda6334cd6006c7dd35649684d4617314445693.pdf",
         "sourceId": "e33408b0f738b29196ae5bfb406be1f82fc4d18dd07d1f7bb7d215ce0e1daa9e",
-        "sha256": "4f84f8b6b6d77afc14f465ac8fda6334cd6006c7dd35649684d4617314445693"
+        "sha256": "4f84f8b6b6d77afc14f465ac8fda6334cd6006c7dd35649684d4617314445693",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/chemistry/section-a88b7b9f9e496bbb4bb9de1b722672d6.json",
@@ -1663,7 +1733,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f1fca1ca4758cb31d829c170d2ce6396329ac80581147bbfe7cd6e61201413ba.docx",
         "sourceId": "4eef296462214a220f669345cb41560afabc96758872351b614b99d518f6656a",
-        "sha256": "f1fca1ca4758cb31d829c170d2ce6396329ac80581147bbfe7cd6e61201413ba"
+        "sha256": "f1fca1ca4758cb31d829c170d2ce6396329ac80581147bbfe7cd6e61201413ba",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/american-literature/section-f7afcac600ea0120552d50be7dfdaf5c.json",
@@ -1690,7 +1761,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2854102bdc3451ff345c3e293e863c85e7ba03fb9b82acfd755cd7bf1b7a692b.pdf",
         "sourceId": "ea355fcbfb9fc3d8917bf427995dd22891c23b5a6790ed18eba37c7be92a95ba",
-        "sha256": "2854102bdc3451ff345c3e293e863c85e7ba03fb9b82acfd755cd7bf1b7a692b"
+        "sha256": "2854102bdc3451ff345c3e293e863c85e7ba03fb9b82acfd755cd7bf1b7a692b",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/american-literature/section-ad29e0abff7a15322cd5e62195790d06.json",
@@ -1717,35 +1789,40 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9fff36a7d37a025e2e5dc8dddd3b194ba7e4ecafb117ba17ff41b8e20476b6bc.pdf",
         "sourceId": "108035eb637f67f21be4e6e05de8ac9ed901ca3eb19e4d31870af73b2d100b04",
-        "sha256": "9fff36a7d37a025e2e5dc8dddd3b194ba7e4ecafb117ba17ff41b8e20476b6bc"
+        "sha256": "9fff36a7d37a025e2e5dc8dddd3b194ba7e4ecafb117ba17ff41b8e20476b6bc",
+        "sourceKind": "moodle"
       },
       {
         "title": "Thank You, M_am Characterisation Worksheet.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2776be4e696f634ce94d5be61da1fd55f434239cf75c3b035b4f740753e125ce.docx",
         "sourceId": "53cbfe7f2e9d7c59740661c4edf96ab22c874c70077e7f9bead8a634029f3afa",
-        "sha256": "2776be4e696f634ce94d5be61da1fd55f434239cf75c3b035b4f740753e125ce"
+        "sha256": "2776be4e696f634ce94d5be61da1fd55f434239cf75c3b035b4f740753e125ce",
+        "sourceKind": "moodle"
       },
       {
         "title": "Let America Be America Again (story only).pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/a928e619e0913b18e21e3733bef3b52487bcec99af7393969e69c15c3126cf95.pdf",
         "sourceId": "8f41bd15a43a5f0aa5e8df8f97ff15a501521f4b52255483dfa3b1b27fd5a5c8",
-        "sha256": "a928e619e0913b18e21e3733bef3b52487bcec99af7393969e69c15c3126cf95"
+        "sha256": "a928e619e0913b18e21e3733bef3b52487bcec99af7393969e69c15c3126cf95",
+        "sourceKind": "moodle"
       },
       {
         "title": "Thank You Mam.doc",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/084b7dd12cd661dd3981a1087a78984458da8869191358afe861b997a6e020e0.doc",
         "sourceId": "bef49436affec32be1f8ec0384c3d8421757d36cdfe51e3c77aa66f8503f6db2",
-        "sha256": "084b7dd12cd661dd3981a1087a78984458da8869191358afe861b997a6e020e0"
+        "sha256": "084b7dd12cd661dd3981a1087a78984458da8869191358afe861b997a6e020e0",
+        "sourceKind": "moodle"
       },
       {
         "title": "LABAG Student Worksheet.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c4052c7219d8cf543e32b83ef4df7f258ec8fee31069e1e753dbbda93df9a747.pdf",
         "sourceId": "fda7da217706b38f1c9ccbd64d591567df52b11c353fb38e2398bf25e6312ab3",
-        "sha256": "c4052c7219d8cf543e32b83ef4df7f258ec8fee31069e1e753dbbda93df9a747"
+        "sha256": "c4052c7219d8cf543e32b83ef4df7f258ec8fee31069e1e753dbbda93df9a747",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/american-literature/section-a9d166e490df453c42d14ac8c07c087c.json",
@@ -1789,14 +1866,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97.pdf",
         "sourceId": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
-        "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97"
+        "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
+        "sourceKind": "manual"
       },
       {
         "title": "America - Student Worksheet",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4.pdf",
         "sourceId": "c2c2bf956c80ad02fa7961650b3630e5a6c296664c03fd61e480e0c12a6584b8",
-        "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4"
+        "sha256": "e2aaece09fd4bb2b423f8079376b1169b5a0fcc2607f51c5b29d750c2b44b3f4",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/american-literature/section-2b88f23209d4728e0ab25616018090e0.json",
@@ -1891,21 +1970,24 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f77ec101c1ba1d9a96a8d953317060114372f5652a476ad621f2d4a7d72db44a.pdf",
         "sourceId": "b26a206aa50025b6a5b63a550f30dee4b8e8525f52e43997a36e6c7c0155223f",
-        "sha256": "f77ec101c1ba1d9a96a8d953317060114372f5652a476ad621f2d4a7d72db44a"
+        "sha256": "f77ec101c1ba1d9a96a8d953317060114372f5652a476ad621f2d4a7d72db44a",
+        "sourceKind": "moodle"
       },
       {
         "title": "PL - Úvod do optiky - příklady.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/35fa40c9eae888a0c89e26348a6af01046f84451b8a7a30f4deba6788eafbe4d.pdf",
         "sourceId": "ca1a7c6857f03ca59469238907ed69884c3558d520dfe11a6213a689a3cf0599",
-        "sha256": "35fa40c9eae888a0c89e26348a6af01046f84451b8a7a30f4deba6788eafbe4d"
+        "sha256": "35fa40c9eae888a0c89e26348a6af01046f84451b8a7a30f4deba6788eafbe4d",
+        "sourceKind": "moodle"
       },
       {
         "title": "FY_JU3_PL_Úvod do optiky.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d6b0ca24efb1fdc1d8623b9da32092cf8fb0c24a6aa5a5444d069a5286ef08df.pdf",
         "sourceId": "e6fd7857a973980519ae4cec71933d4adc74c30a745c15a469108746843df6da",
-        "sha256": "d6b0ca24efb1fdc1d8623b9da32092cf8fb0c24a6aa5a5444d069a5286ef08df"
+        "sha256": "d6b0ca24efb1fdc1d8623b9da32092cf8fb0c24a6aa5a5444d069a5286ef08df",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/physics/section-4c2cedb47b484c58c074486008e5e78d.json",
@@ -1932,14 +2014,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e53f42f01a11ebf6598bd74351f2fb7201213bae17117d7dde3f576b44215ead.pdf",
         "sourceId": "6a655bf7616966ab9bacf6439da0cc21c9691a09f808db86fcba288ea9de41ba",
-        "sha256": "e53f42f01a11ebf6598bd74351f2fb7201213bae17117d7dde3f576b44215ead"
+        "sha256": "e53f42f01a11ebf6598bd74351f2fb7201213bae17117d7dde3f576b44215ead",
+        "sourceKind": "moodle"
       },
       {
         "title": "PL - Disperze a úvod do vlnové optiky.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/87143de81a86777efe9f065b98316ce3b8fee65c4e83bc4ef74e38f54fb30b14.pdf",
         "sourceId": "f41f138ae053d4e66f2f9f45177f0a63ef2de7a01c1f2565d722309945025c7e",
-        "sha256": "87143de81a86777efe9f065b98316ce3b8fee65c4e83bc4ef74e38f54fb30b14"
+        "sha256": "87143de81a86777efe9f065b98316ce3b8fee65c4e83bc4ef74e38f54fb30b14",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/physics/section-c5f4686718036f545f4319f131ec2b2a.json",
@@ -2165,14 +2249,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e8cef6a9681985f47c71f53eae63dda042d758d5e9196bbc0d6607daca2d8e9d.docx",
         "sourceId": "0da663f89b7d555530e56ae3a693819c222a29b3c41988426b902b164c66797c",
-        "sha256": "e8cef6a9681985f47c71f53eae63dda042d758d5e9196bbc0d6607daca2d8e9d"
+        "sha256": "e8cef6a9681985f47c71f53eae63dda042d758d5e9196bbc0d6607daca2d8e9d",
+        "sourceKind": "moodle"
       },
       {
         "title": "Map_final.png",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/8f7b5affc16561023dc65c945bea14b501ea9cbd036c7999e3ea64b673be2f75.png",
         "sourceId": "42532b5457d880f56c96adfb505978b21b1724ff0aa722f431ffe87d3f52c6b3",
-        "sha256": "8f7b5affc16561023dc65c945bea14b501ea9cbd036c7999e3ea64b673be2f75"
+        "sha256": "8f7b5affc16561023dc65c945bea14b501ea9cbd036c7999e3ea64b673be2f75",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/informatics/section-d766e37eb9c6b8208895068ef1289997.json",
@@ -2216,49 +2302,56 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bb79139007924ded95ed1e8425dc897bae0b4022dcb2cebab88ba6f6691e742d.xlsx",
         "sourceId": "3b9b13387e5a0285846b0d34f66bd6c081f38ac8d1a8957423277e27d7451fca",
-        "sha256": "bb79139007924ded95ed1e8425dc897bae0b4022dcb2cebab88ba6f6691e742d"
+        "sha256": "bb79139007924ded95ed1e8425dc897bae0b4022dcb2cebab88ba6f6691e742d",
+        "sourceKind": "manual"
       },
       {
         "title": "Barevný rastr — horské jezero (studijní kopie)",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4abf2b12a2e51ec495d3dce96bb50a831cdfba0e0f34d0f4db5a080c888b507d.xlsx",
         "sourceId": "6df3b47e7dc794966856992a82f83c36d116ffcda3017175fde22caf9ce55447",
-        "sha256": "4abf2b12a2e51ec495d3dce96bb50a831cdfba0e0f34d0f4db5a080c888b507d"
+        "sha256": "4abf2b12a2e51ec495d3dce96bb50a831cdfba0e0f34d0f4db5a080c888b507d",
+        "sourceKind": "manual"
       },
       {
         "title": "8_Encoding_sound_video.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/8f0654790c2a25abb489dc5920787b2637d23631fd790a303d5bf503059f442a.pptx",
         "sourceId": "575d365fadc9e05109ba6523f88363e236c2482d3a853d4f21a1da34e6ac2030",
-        "sha256": "8f0654790c2a25abb489dc5920787b2637d23631fd790a303d5bf503059f442a"
+        "sha256": "8f0654790c2a25abb489dc5920787b2637d23631fd790a303d5bf503059f442a",
+        "sourceKind": "moodle"
       },
       {
         "title": "7_encoding_image.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/6e61e1be77493163b46a83c6f7f678ef3e634f5859fe94a45bc7fbce88f88881.pptx",
         "sourceId": "6ab23d16363114a0a7fd1cfb255f8c1bfa4f55108ee56fb00ce85ad40ac28c58",
-        "sha256": "6e61e1be77493163b46a83c6f7f678ef3e634f5859fe94a45bc7fbce88f88881"
+        "sha256": "6e61e1be77493163b46a83c6f7f678ef3e634f5859fe94a45bc7fbce88f88881",
+        "sourceKind": "moodle"
       },
       {
         "title": "5_6_Efficient_and_reliable_encoding_5_Huff_6.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/eb72c53bad5077494157c314f9d65595d6afd48e65df16b29ca1508da9fcad06.pptx",
         "sourceId": "74ed2d82e5e13350476b05eec445a7f383773ee1b012a0f49bd4b1f312241c7e",
-        "sha256": "eb72c53bad5077494157c314f9d65595d6afd48e65df16b29ca1508da9fcad06"
+        "sha256": "eb72c53bad5077494157c314f9d65595d6afd48e65df16b29ca1508da9fcad06",
+        "sourceKind": "moodle"
       },
       {
         "title": "Encoding_3_class.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/08b10f005be54e911dd360483f142a2ed4e5ab32ec822af9f30a1096bfb85e9d.pptx",
         "sourceId": "9d7a47ee620dc9a4ef38339d0c881ae98df4d9f89b4921d27b0f4ef72f097fe1",
-        "sha256": "08b10f005be54e911dd360483f142a2ed4e5ab32ec822af9f30a1096bfb85e9d"
+        "sha256": "08b10f005be54e911dd360483f142a2ed4e5ab32ec822af9f30a1096bfb85e9d",
+        "sourceKind": "moodle"
       },
       {
         "title": "Simple_ciphers_and_Efficient_coding.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/053ab72d210825540e1098a6942570813da1df667642deb95c7c39eb989e2d5c.pptx",
         "sourceId": "f1bd5d0acef7e1d5e7d0bc75fdbec8a0e6f24cf34c9f4a9ddac6a53214a81715",
-        "sha256": "053ab72d210825540e1098a6942570813da1df667642deb95c7c39eb989e2d5c"
+        "sha256": "053ab72d210825540e1098a6942570813da1df667642deb95c7c39eb989e2d5c",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/informatics/section-588cd5ee5179c25883c65e0170e6009f.json",
@@ -2285,21 +2378,24 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6.pptx",
         "sourceId": "4e1d27928377faecd025a06fff0a7ce24cefd81a12b3fe99ce47030d256cfe98",
-        "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6"
+        "sha256": "4762fb28d2350efc9c5d668d176e23b4a40873d08fecaffe85d3ede9454166f6",
+        "sourceKind": "manual"
       },
       {
         "title": "Pakety a IP adresy — ověřený studijní průvodce",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f.pdf",
         "sourceId": "04280908953055e7ed7247ccd9db6dd6f9c95e542de421bdaf4b69f252ab8856",
-        "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f"
+        "sha256": "c948f0d67da119d89a66c73e7b4a5f48e095b7717b7e963172ed419f8021aa3f",
+        "sourceKind": "manual"
       },
       {
         "title": "How the Internet Works — očištěná studijní kopie",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84.pptx",
         "sourceId": "50d12e01628d1632523e292d06bfbd487dafa10929cac07208f76ad8bbc85054",
-        "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84"
+        "sha256": "54f3c18624c542d11b308c82e430319ffa2b7f93bcf6d1e0d3918adcb9773e84",
+        "sourceKind": "manual"
       }
     ],
     "content_url": "modules/course-notes/content/informatics/section-394b78fad40eff6696e9d17f728f4e2d.json",
@@ -2462,7 +2558,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/81bd07b41d3999ad92bd62a196b6c7d88ce46414dfce33af1f9d4b79fbc410f2.pdf",
         "sourceId": "fc6e9c666014ff4d6ffeaea0d8a9bc035e33ee3020c760c0ca5acfbab9c37411",
-        "sha256": "81bd07b41d3999ad92bd62a196b6c7d88ce46414dfce33af1f9d4b79fbc410f2"
+        "sha256": "81bd07b41d3999ad92bd62a196b6c7d88ce46414dfce33af1f9d4b79fbc410f2",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-de185398d3dc14b48d6cb1aaaf198a97.json",
@@ -2489,21 +2586,24 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/fb136308999c342381e1061e540c95d7900b2309a9f6bd0258f9701d0a83769c.docx",
         "sourceId": "762939d93ead55ce1ed82f8f3e768985d11a55b1bda473ef39113b6aab5d6baf",
-        "sha256": "fb136308999c342381e1061e540c95d7900b2309a9f6bd0258f9701d0a83769c"
+        "sha256": "fb136308999c342381e1061e540c95d7900b2309a9f6bd0258f9701d0a83769c",
+        "sourceKind": "moodle"
       },
       {
         "title": "1 accident 2 trials.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e73e458811f3d1737f8fb4807d061e63ce5e55f129e5c4cf7edf731d260e4443.docx",
         "sourceId": "7a20c0060ae1f92fee5d3af1afe66724c6fb096f4a536d8304d92819409c1e21",
-        "sha256": "e73e458811f3d1737f8fb4807d061e63ce5e55f129e5c4cf7edf731d260e4443"
+        "sha256": "e73e458811f3d1737f8fb4807d061e63ce5e55f129e5c4cf7edf731d260e4443",
+        "sourceKind": "moodle"
       },
       {
         "title": "Intro to Junior Law.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/448f99d23b987b99b96a15039efe5e314e619a01b24a36399e4cf5a4ec1bb688.pdf",
         "sourceId": "b3f5028f96380d4481879535d237602ab3895e0bdda7e18e76556addc9230a60",
-        "sha256": "448f99d23b987b99b96a15039efe5e314e619a01b24a36399e4cf5a4ec1bb688"
+        "sha256": "448f99d23b987b99b96a15039efe5e314e619a01b24a36399e4cf5a4ec1bb688",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-398348d6dcc7c530a0dc3e2b74be673e.json",
@@ -2530,35 +2630,40 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/01f689cc4a253909e0706ca73ca97ac47ddf699572f9516106ba08d9fb71ae26.pdf",
         "sourceId": "17f4ff05c5cd1dfe6dfbb59f8581c8be836f747ec7882ed197aca35f74a34402",
-        "sha256": "01f689cc4a253909e0706ca73ca97ac47ddf699572f9516106ba08d9fb71ae26"
+        "sha256": "01f689cc4a253909e0706ca73ca97ac47ddf699572f9516106ba08d9fb71ae26",
+        "sourceKind": "moodle"
       },
       {
         "title": "2. What Is the Rule of Law - Definition Principle.odt",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/cdc6dac19e9cfb9178a0868d2e7b0fca7d3eec1878626cf8a7fec8c67886f2e8.odt",
         "sourceId": "7cc458b8d0abbda7de995bd8ac03f59e8161320ab88f5f35a54e11c860b91798",
-        "sha256": "cdc6dac19e9cfb9178a0868d2e7b0fca7d3eec1878626cf8a7fec8c67886f2e8"
+        "sha256": "cdc6dac19e9cfb9178a0868d2e7b0fca7d3eec1878626cf8a7fec8c67886f2e8",
+        "sourceKind": "moodle"
       },
       {
         "title": "Public Law v. Private Law Organizer.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/3c67cab79f25f4ac4766d9413240e88e77195a9bfcb6e30d97d31dc5adc611fb.docx",
         "sourceId": "832357bdb0425dcdf43d14b70cf05950b3dc763f7b5d2cec1b17659990787300",
-        "sha256": "3c67cab79f25f4ac4766d9413240e88e77195a9bfcb6e30d97d31dc5adc611fb"
+        "sha256": "3c67cab79f25f4ac4766d9413240e88e77195a9bfcb6e30d97d31dc5adc611fb",
+        "sourceKind": "moodle"
       },
       {
         "title": "2. The Rule of Law.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/94effb19a74eadbc9044182d2f4f60c24710b859ee98edb7a22aff664afac8a4.pptx",
         "sourceId": "bb9547a36aab772cb52b7ee50ea56f62ef53c0df1d31bf853f6b7be439c4eeac",
-        "sha256": "94effb19a74eadbc9044182d2f4f60c24710b859ee98edb7a22aff664afac8a4"
+        "sha256": "94effb19a74eadbc9044182d2f4f60c24710b859ee98edb7a22aff664afac8a4",
+        "sourceKind": "moodle"
       },
       {
         "title": "2. HW - Rule of Law.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5c7d40a0f807c0c8f244125b6cb0857ff044b78249d6beaeb3a5613afd288055.pdf",
         "sourceId": "e3a361f55771a9eb85c9673dc8213c7b8c85e6600bdd28e1f1ef3e576aaa3208",
-        "sha256": "5c7d40a0f807c0c8f244125b6cb0857ff044b78249d6beaeb3a5613afd288055"
+        "sha256": "5c7d40a0f807c0c8f244125b6cb0857ff044b78249d6beaeb3a5613afd288055",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-ee8af0f49e077771e08b3f7335f8a3de.json",
@@ -2585,14 +2690,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/48c98de26d06ad13cd76c3d8d1df74f93e2208b0d5dd1597bb5575580a0b1370.pptx",
         "sourceId": "83e63af86527c461e899099a2f48de3efedc3e480521ef210010a1c1922e6792",
-        "sha256": "48c98de26d06ad13cd76c3d8d1df74f93e2208b0d5dd1597bb5575580a0b1370"
+        "sha256": "48c98de26d06ad13cd76c3d8d1df74f93e2208b0d5dd1597bb5575580a0b1370",
+        "sourceKind": "moodle"
       },
       {
         "title": "1. HW History of English Common Law.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/28c8fc5e36cc9c545dcbfa61b12abf89f48f29f66271f3593a544b8545fd3cca.docx",
         "sourceId": "e0f9c3f64511c0ea8f72be846fd06b97c86c60fe861638e8239cef546ddc235c",
-        "sha256": "28c8fc5e36cc9c545dcbfa61b12abf89f48f29f66271f3593a544b8545fd3cca"
+        "sha256": "28c8fc5e36cc9c545dcbfa61b12abf89f48f29f66271f3593a544b8545fd3cca",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-ce4fc8f63e50fd0fb5fde4b195d608de.json",
@@ -2636,7 +2743,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/35ea7ce930c9d65b360807b966ffa78c4a0c2d647ac5909ebe24015a0f61b88f.pptx",
         "sourceId": "996f2e3185d44f9a8474efb66c214055c8063b91b4b44233432877755a545bfb",
-        "sha256": "35ea7ce930c9d65b360807b966ffa78c4a0c2d647ac5909ebe24015a0f61b88f"
+        "sha256": "35ea7ce930c9d65b360807b966ffa78c4a0c2d647ac5909ebe24015a0f61b88f",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-6a6e968db9b259d09056e7981ec84ead.json",
@@ -2666,7 +2774,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/b978f877ae368dbee23a70fc8326eb89beb23609fa557751631d394988c22c2b.pdf",
         "sourceId": "c35d0c2e74b2600f2dfc5cfcb156e77455e7dcc967f573cee7dd9c611a5aeba2",
-        "sha256": "b978f877ae368dbee23a70fc8326eb89beb23609fa557751631d394988c22c2b"
+        "sha256": "b978f877ae368dbee23a70fc8326eb89beb23609fa557751631d394988c22c2b",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-f55fcdfd8a43f9a5a5ee7cdfb285309f.json",
@@ -2696,21 +2805,24 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2f6241b263607a327a100be465435cd6dca2786901ffc87d2e20cb814461f6f4.pdf",
         "sourceId": "066033f6cb64bd8f48d8713732f2714a6cb44dedb818643054af79791ae1c476",
-        "sha256": "2f6241b263607a327a100be465435cd6dca2786901ffc87d2e20cb814461f6f4"
+        "sha256": "2f6241b263607a327a100be465435cd6dca2786901ffc87d2e20cb814461f6f4",
+        "sourceKind": "moodle"
       },
       {
         "title": "Plessy v. Ferguson - Reading and Response.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/854f8f624947bf0a09091cafb5cdf1126cb20f840a68051d7746d7600966c609.pdf",
         "sourceId": "664046fcbd801f304e27f84ab8ed891a16054af8e767ccb527de0ff73e882a1e",
-        "sha256": "854f8f624947bf0a09091cafb5cdf1126cb20f840a68051d7746d7600966c609"
+        "sha256": "854f8f624947bf0a09091cafb5cdf1126cb20f840a68051d7746d7600966c609",
+        "sourceKind": "moodle"
       },
       {
         "title": "HW - Vocabulary and Concepts.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bb2abf6257b0b955958b5cd99596ae1ff9bd524e90459c129dc96a2a01d75fb5.pdf",
         "sourceId": "e4ae83cbce6ec3b55d9fe5d0a998b504f535ca5a93b2b2d955f767ce42fdfa25",
-        "sha256": "bb2abf6257b0b955958b5cd99596ae1ff9bd524e90459c129dc96a2a01d75fb5"
+        "sha256": "bb2abf6257b0b955958b5cd99596ae1ff9bd524e90459c129dc96a2a01d75fb5",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-351de56f1f651c9b8f01c1e0af451c4a.json",
@@ -2740,7 +2852,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7c48d2917a0a3001628dfae5cb829c01154ea5d408cfff121ca5c792b957d8be.docx",
         "sourceId": "c34ab5e2bf89bc64a4405bf13c744ab8687dd0dd5cee9bb1379462daef876862",
-        "sha256": "7c48d2917a0a3001628dfae5cb829c01154ea5d408cfff121ca5c792b957d8be"
+        "sha256": "7c48d2917a0a3001628dfae5cb829c01154ea5d408cfff121ca5c792b957d8be",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-327aa5611a5de5a27a021f20e214251c.json",
@@ -2787,21 +2900,24 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d.pdf",
         "sourceId": "d6b09a579a6cb087c3e7cb520c3d36bc6153a92f6bcf722da4cd20e4e89c89db",
-        "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d"
+        "sha256": "721424d8a76eacb8d16cca6b957233326de3294486c80f0090110f599237932d",
+        "sourceKind": "manual"
       },
       {
         "title": "International Law and Courts — Czech supplementary guide",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389.pdf",
         "sourceId": "fe32447048783d66847bcbe6f974d12c80ac56b5f2943e58a74350256f0a50c9",
-        "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389"
+        "sha256": "83c89ee36f9271ed066e012acc3b94a0debc8ec0111123674b66f69e4907d389",
+        "sourceKind": "manual"
       },
       {
         "title": "ICC and ICJ — worksheet (study copy)",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1.docx",
         "sourceId": "8b88da5d1768ca97ee9c7aacb3df29a8b7c75fc289a0e16ddd3e15c7f3efcd51",
-        "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1"
+        "sha256": "0c333c44be64d1ff2b27bbe6b667b2b9ef2f5717ca5b917d50d41575ce6f02d1",
+        "sourceKind": "manual"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-3d8f7cfa5ee0ecaf0ce59a91c894a586.json",
@@ -2828,28 +2944,32 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d.docx",
         "sourceId": "107be87e0365a602a75ffcb0ed3ed12191003cb30b237519fce35c3610aa591a",
-        "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d"
+        "sha256": "d4e6ca26ff045a95f65ebd2de8e584239625151b91f52ee11e6b4f736c88b29d",
+        "sourceKind": "manual"
       },
       {
         "title": "Human rights owners recording sheet — sanitized blank.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278.docx",
         "sourceId": "8e3a5ce901ddabf6e6be051846e8aa18c57664a7f2cc4044b5b83646f35d6eab",
-        "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278"
+        "sha256": "4724889435305dbb647826ad2668fb0a4a432e032096bfb0e7e5652a1879e278",
+        "sourceKind": "manual"
       },
       {
         "title": "Human Rights marketplace — instructional text-only classroom guide.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d.pdf",
         "sourceId": "7253f2579df1d33e070e5c22a71f79d6b6c34397b7deca2077b36c80fa7d6a9b",
-        "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d"
+        "sha256": "da307490b521b1e667a630ee1fcfa633248b6554c253ba4fefde39b93619626d",
+        "sourceKind": "manual"
       },
       {
         "title": "7. Human Rights Cards.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36.pdf",
         "sourceId": "05bb34bd9e4065c1cc7d17be502b0830706fd985656d4d54f9bb5e627a62f792",
-        "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36"
+        "sha256": "d7341a401c00461abea57a5e71a71984a8de6c7905263befca471144fad6cb36",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-7db624e2cf9490c4619c7519f3dfea0b.json",
@@ -2876,21 +2996,24 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c.pptx",
         "sourceId": "c20b98415ca89b05de3063ccfcb0521db59e36ac3fbae54657ad4751adf37781",
-        "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c"
+        "sha256": "2bd1191ecd30847f966384cacf6e0a02623317bde5ab23455be6a608ce8bc41c",
+        "sourceKind": "manual"
       },
       {
         "title": "Discrimination Homework — sanitised study copy",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9.docx",
         "sourceId": "8f4c8ae3d190745213be9da4064262bf1b69baf099f600d5dca6bd73b413b387",
-        "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9"
+        "sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9",
+        "sourceKind": "manual"
       },
       {
         "title": "What are the Limits? and Campbell — sanitised study copy",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9.docx",
         "sourceId": "9528226e91abfd9b587f812c80a00824d7617db339366a9035ed4f862cdd1ead",
-        "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9"
+        "sha256": "4f6c51aa00c753325c415ee668e7a418f653aef2822b4d3569fe86ab713a7aa9",
+        "sourceKind": "manual"
       }
     ],
     "content_url": "modules/course-notes/content/law/section-50ee1ecd3e670f9308a30ee38dcd3126.json",
@@ -2903,15 +3026,42 @@ export const courseUnits = [
     "origin": "moodle",
     "course_variant": "JU3",
     "section_order": 13,
-    "available": false,
+    "available": true,
     "listed_current": true,
     "title": "Unit 3.4 - Protecting Offenders' Rights",
     "label": "JU3",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma nyní není zpřístupněné.",
-    "materials": []
+    "sourceCount": 3,
+    "lessonCount": 4,
+    "questionCount": 4,
+    "description": "Separate facts from inferences, examine the historical Hendricks holding and compare rights arguments with explained model answers. Unprovided classroom cases remain clearly identified.",
+    "materials": [
+      {
+        "title": "Offenders' rights — original worksheet (cleaned copy)",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af.docx",
+        "sourceId": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
+        "sha256": "7588ef122c78754e14ceaf714cf8d570cb9632476160ccbc35ad2601e0d402af",
+        "sourceKind": "manual"
+      },
+      {
+        "title": "Kansas v. Hendricks — case study (cleaned copy)",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443.docx",
+        "sourceId": "ffdcf6c27733a76d40360923bb10b47424ffa1b09d1db64324e05f4592b68a66",
+        "sha256": "ab1fd79fc1e6fa0c609a9c94ef52078033ae8733fb838d6876d63f2e2d2c7443",
+        "sourceKind": "manual"
+      },
+      {
+        "title": "Limiting human rights: Hendricks — presentation (cleaned copy)",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/26a215df0998fc7580f556c7a8c990de9d44396ff8bef5289cf392e98cbb4859.pptx",
+        "sourceId": "814ea85df1b56dc538d786c906eb4cdb08e3a422bc5272796ec8fc4a921a0ad4",
+        "sha256": "26a215df0998fc7580f556c7a8c990de9d44396ff8bef5289cf392e98cbb4859",
+        "sourceKind": "manual"
+      }
+    ],
+    "content_url": "modules/course-notes/content/law/section-18f24af8ad07b35c95116fcfcfc78dee.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-law-3266e7e532e1b47d73add75e552a8d09",
@@ -3308,7 +3458,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/e1a6f96304e65eb5684bd6030dee9759ea4d97bfdb37e2452fa440d88d3f5948.xlsx",
         "sourceId": "dcb9896b5fc6117959f8e7925e080abe4df46a27fcbfbc6b54801643281e82e3",
-        "sha256": "e1a6f96304e65eb5684bd6030dee9759ea4d97bfdb37e2452fa440d88d3f5948"
+        "sha256": "e1a6f96304e65eb5684bd6030dee9759ea4d97bfdb37e2452fa440d88d3f5948",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/mathematics/section-0eb4eef465522b45edfa8bfda90e7776.json",
@@ -3335,14 +3486,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/126c911e976457c9737ad86b7c8bd08027cbfa3080e44d7c900ec7f01ff37345.pdf",
         "sourceId": "924898a3f3817bc6245f8f00bd648de0c47acbc313666a721bf03cc6b5eb1b88",
-        "sha256": "126c911e976457c9737ad86b7c8bd08027cbfa3080e44d7c900ec7f01ff37345"
+        "sha256": "126c911e976457c9737ad86b7c8bd08027cbfa3080e44d7c900ec7f01ff37345",
+        "sourceKind": "moodle"
       },
       {
         "title": "Stereometrie.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/879e89fdf65665a1094dd7d5c7892018402a4d04a6afb6a695c1801f31bcc0be.pptx",
         "sourceId": "f57cdbdb34c3496c9e59070248de1527c1e121724a325e1f5297130cddb09868",
-        "sha256": "879e89fdf65665a1094dd7d5c7892018402a4d04a6afb6a695c1801f31bcc0be"
+        "sha256": "879e89fdf65665a1094dd7d5c7892018402a4d04a6afb6a695c1801f31bcc0be",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/mathematics/section-19b4bf717ba5fb504c592cbdd891923b.json",
@@ -3369,42 +3522,48 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c8b291c3e30ce56994b61b08fe44e4e98094cc4baa0ac1fa46ad5fc1a29280c1.pdf",
         "sourceId": "05e701d962053b34ecdcaca22b573563009ad5cce026d38fd8aa3258a02f8319",
-        "sha256": "c8b291c3e30ce56994b61b08fe44e4e98094cc4baa0ac1fa46ad5fc1a29280c1"
+        "sha256": "c8b291c3e30ce56994b61b08fe44e4e98094cc4baa0ac1fa46ad5fc1a29280c1",
+        "sourceKind": "moodle"
       },
       {
         "title": "Grafy_sin_cos_tan_cot.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/16e1d4263fc64eff7681a79d747dc36bc3f0997079ba79c40b632e14a741dc68.pptx",
         "sourceId": "274e5c9b1521098ce00183bc99b9479f20829597dc608f35dd2ef88991c4b53f",
-        "sha256": "16e1d4263fc64eff7681a79d747dc36bc3f0997079ba79c40b632e14a741dc68"
+        "sha256": "16e1d4263fc64eff7681a79d747dc36bc3f0997079ba79c40b632e14a741dc68",
+        "sourceKind": "moodle"
       },
       {
         "title": "Trigonometrie.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/3c83034105c5de3c32749473a3bd388522d96b4b48e2d8eb1bc568557967a054.pptx",
         "sourceId": "2822b649b9e2891e1fe3b9e8c8f511b376fcbf81fa898867b083eca92b8b4573",
-        "sha256": "3c83034105c5de3c32749473a3bd388522d96b4b48e2d8eb1bc568557967a054"
+        "sha256": "3c83034105c5de3c32749473a3bd388522d96b4b48e2d8eb1bc568557967a054",
+        "sourceKind": "moodle"
       },
       {
         "title": "Goniometricke_rovnice_a_vzorce.pptx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f4cfed62588a13fc3d66142003694d22bc684ded9e1b9e0f37abe4f3432b72f8.pptx",
         "sourceId": "2a6b75ba4bb6de98df150294aeaba3e6d74a336a37c445460abc9cd5dda17387",
-        "sha256": "f4cfed62588a13fc3d66142003694d22bc684ded9e1b9e0f37abe4f3432b72f8"
+        "sha256": "f4cfed62588a13fc3d66142003694d22bc684ded9e1b9e0f37abe4f3432b72f8",
+        "sourceKind": "moodle"
       },
       {
         "title": "OXY_pro_gon_fce.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9e545d91139f2a490b02c50e49a534b3d7601fdc2fdfcc210aae5f75012527f1.docx",
         "sourceId": "6e1cd2c7b3e1ca67207d9c7add2688a6e296a15c7fbb77074cf78651e8a0322d",
-        "sha256": "9e545d91139f2a490b02c50e49a534b3d7601fdc2fdfcc210aae5f75012527f1"
+        "sha256": "9e545d91139f2a490b02c50e49a534b3d7601fdc2fdfcc210aae5f75012527f1",
+        "sourceKind": "moodle"
       },
       {
         "title": "Gonio_fce_opakovani.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/271265b365a5cd1d499dbdd71c1a4d87f0e07b61e2ec168da18233b5a324e761.pdf",
         "sourceId": "978dfc6ee7c589de65235f878d11faf5ad3d7ee8d0682a7bcc2fd4cd66b2d886",
-        "sha256": "271265b365a5cd1d499dbdd71c1a4d87f0e07b61e2ec168da18233b5a324e761"
+        "sha256": "271265b365a5cd1d499dbdd71c1a4d87f0e07b61e2ec168da18233b5a324e761",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/mathematics/section-9b3237cc2327dfc9a3353506fef752b3.json",
@@ -3435,42 +3594,48 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9.pdf",
         "sourceId": "bef01ca97127f3edccb9c1b0ab2921715527c154f2e74dcb57cf515d190f4162",
-        "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9"
+        "sha256": "5c854acd70b4ea4cb24347fb8e2acbabd9bf417dfb1c3f398d2a991a787accb9",
+        "sourceKind": "manual"
       },
       {
         "title": "Analytická geometrie — vyřešená cvičení",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927.pdf",
         "sourceId": "2ccf928be5d56847c2c9ddef07f41c07f4faaaa38f09036ae7a520f7e21b4294",
-        "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927"
+        "sha256": "18fd29d3443667c0a8dfe480bb372a63b3ebd243542cd3fbbb6628ddd0b88927",
+        "sourceKind": "manual"
       },
       {
         "title": "Vektory — očištěná studijní kopie",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998.pptx",
         "sourceId": "dc1361191a40f9eda6b70821dc5d79b574c771d391ab2d643756970c1fda3938",
-        "sha256": "ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998"
+        "sha256": "ecb74b8fe11c798e4cf708d05447082b81518664c121fdac5dceefc44f175998",
+        "sourceKind": "manual"
       },
       {
         "title": "Vyjádření přímky — očištěná studijní kopie",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a.pptx",
         "sourceId": "6ae5b3a93f5fe642b5d0e88258b75cd0bf8e4510939cd66cc0b1b36b2ddba087",
-        "sha256": "deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a"
-      },
-      {
-        "title": "Priklady_na_procvic_a_geom.pdf",
-        "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee.pdf",
-        "sourceId": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
-        "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee"
+        "sha256": "deaae86eabe80326e22bc05729404dba761cfdccf975f2cd2ca6e7a3dc7c710a",
+        "sourceKind": "manual"
       },
       {
         "title": "Kuželosečky — očištěná studijní kopie",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd.pptx",
         "sourceId": "065824e3856ca47803f963ab5a3930e13e96c48e5b1b76627d35cd208617e59b",
-        "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd"
+        "sha256": "306bb121727b57bfb48e03086055990f9be1f636760b5774c47620fb02685ccd",
+        "sourceKind": "manual"
+      },
+      {
+        "title": "Priklady_na_procvic_a_geom.pdf",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee.pdf",
+        "sourceId": "9662da1c63cb681edd28050b0c21be68236b268e087816ab3487e0586197d506",
+        "sha256": "4979fd2c7ae97b14bd96bbf79d6ab4383482a69149d311692a40f28dbfe43dee",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/mathematics/section-d9398b472d1e88907d2516d558936679.json",
@@ -3623,24 +3788,34 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Unit 1: Sociology Definition, Social Institutions Overview, Key Terms, Common Sense, Sociological Imagination, Theories (Structuralism, Functionalism, Social Action)",
     "label": "JU3",
-    "sourceCount": 2,
-    "lessonCount": 6,
-    "questionCount": 8,
-    "description": "Move from everyday assumptions to evidence-based social explanation. Both approved decks introduce the vocabulary; the longer deck extends the material to sociological imagination, structuralism, functionalism and social action.",
+    "sourceCount": 3,
+    "lessonCount": 11,
+    "questionCount": 14,
+    "description": "Move from everyday assumptions to evidence-based social explanation. Both approved decks introduce the vocabulary; the longer deck extends the material to sociological imagination, structuralism, functionalism and social action. A week-three supplement applies socialisation, structuralism and functionalism to waiting-room and school examples.",
     "materials": [
       {
-        "title": "Unit 1 Presentation.pptx",
+        "title": "Unit 1: Sociology, key terms and common sense — teaching copy",
         "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635.pptx",
-        "sourceId": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-        "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635"
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de.pptx",
+        "sourceId": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+        "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
+        "sourceKind": "manual"
       },
       {
-        "title": "Unit 1 Presentation. Sociology Definition. Key Terms. Common Sense..pptx",
+        "title": "Sociological imagination, socialisation and structuralism — teaching copy",
         "description": "Původní schválený zdroj",
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b.pptx",
-        "sourceId": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-        "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b"
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f.pptx",
+        "sourceId": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+        "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+        "sourceKind": "manual"
+      },
+      {
+        "title": "Sociology extended introduction and theories — teaching copy",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56.pptx",
+        "sourceId": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+        "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
+        "sourceKind": "manual"
       }
     ],
     "content_url": "modules/course-notes/content/sociology/section-ad4f9e825fcc2c1c3e1dc6a1ffdd53a2.json",
@@ -3655,13 +3830,24 @@ export const courseUnits = [
     "section_order": 3,
     "available": true,
     "listed_current": true,
-    "title": "Week 4",
+    "title": "Unit 2: Culture and Identity",
     "label": "JU3",
-    "sourceCount": 0,
-    "lessonCount": 0,
-    "questionCount": 0,
-    "description": "Téma je v kurzu; zveřejněné podklady ani výpisky zatím nejsou k dispozici.",
-    "materials": []
+    "sourceCount": 1,
+    "lessonCount": 12,
+    "questionCount": 14,
+    "description": "Explore learned culture, identity, cultural status, theoretical perspectives and youth culture. The passage-specific reading task and video tasks require their actual authorised sources; these notes do not supply unsupported answers or infer a future test date.",
+    "materials": [
+      {
+        "title": "Culture and identity — teaching copy",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039.pptx",
+        "sourceId": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+        "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+        "sourceKind": "manual"
+      }
+    ],
+    "content_url": "modules/course-notes/content/sociology/section-a74b087744b1b66088553d5afdc765e6.json",
+    "module": "course-notes"
   },
   {
     "id": "moodle-sociology-b9907b7b7030b067a73af12ce197ff71",
@@ -3672,7 +3858,7 @@ export const courseUnits = [
     "section_order": 4,
     "available": true,
     "listed_current": true,
-    "title": "New section",
+    "title": "Term 1 Test",
     "label": "JU3",
     "sourceCount": 0,
     "lessonCount": 0,
@@ -3820,42 +4006,48 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/106b758943892f38cc309d7737d5f17172393ad4a337d563fc9dd7ebe554f20f.png",
         "sourceId": "1acdf9a7e41c60669a80858960aa5090c6a6742406f72d6d21c53315e5beb08c",
-        "sha256": "106b758943892f38cc309d7737d5f17172393ad4a337d563fc9dd7ebe554f20f"
+        "sha256": "106b758943892f38cc309d7737d5f17172393ad4a337d563fc9dd7ebe554f20f",
+        "sourceKind": "moodle"
       },
       {
         "title": "pořádek fakta.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bcd705e2460dfe719f8573b7e23232c95d7e948c756251fee088a1eb869e9c69.pdf",
         "sourceId": "1c6ea8722c5f003ad548a6b5957eaa697bad8d36f37cd62c206c51c156fbc983",
-        "sha256": "bcd705e2460dfe719f8573b7e23232c95d7e948c756251fee088a1eb869e9c69"
+        "sha256": "bcd705e2460dfe719f8573b7e23232c95d7e948c756251fee088a1eb869e9c69",
+        "sourceKind": "moodle"
       },
       {
         "title": "Historický vývoj práva.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/73f745b87b96260d8ad81df9b07b49358030a5e4d0ca64ecd51ebbc5c9ca54d4.pdf",
         "sourceId": "4fb863319d92ded72cc2100efc459d1192a8cdc9781dc6c6f1ca9bb7e98cbab5",
-        "sha256": "73f745b87b96260d8ad81df9b07b49358030a5e4d0ca64ecd51ebbc5c9ca54d4"
+        "sha256": "73f745b87b96260d8ad81df9b07b49358030a5e4d0ca64ecd51ebbc5c9ca54d4",
+        "sourceKind": "moodle"
       },
       {
         "title": "Struktura právních norem.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/72fae6bbaacc50cb7996f36a179fb6dc2c4d6ad92a668ea640be7b931e11e14e.pdf",
         "sourceId": "5151228ea1ae5ea411544030cc5e38807a8db67220c3c4e259098becae027092",
-        "sha256": "72fae6bbaacc50cb7996f36a179fb6dc2c4d6ad92a668ea640be7b931e11e14e"
+        "sha256": "72fae6bbaacc50cb7996f36a179fb6dc2c4d6ad92a668ea640be7b931e11e14e",
+        "sourceKind": "moodle"
       },
       {
         "title": "pořádek zadání.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/1ce70f21a0705289f4f1cd61eea9abebc1e94228bcb42a66ad5d2cd47cc90498.pdf",
         "sourceId": "d81d394bff32c3df8cd920b516b6bcbb2f15e2922975af210f6b8e38c51747ef",
-        "sha256": "1ce70f21a0705289f4f1cd61eea9abebc1e94228bcb42a66ad5d2cd47cc90498"
+        "sha256": "1ce70f21a0705289f4f1cd61eea9abebc1e94228bcb42a66ad5d2cd47cc90498",
+        "sourceKind": "moodle"
       },
       {
         "title": "Úvod do práva.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bcf73806e619075aae88596da567de7c59ff2a25237d3bb50fc75d6253962d6c.pdf",
         "sourceId": "d9ba5fdaef8932c1c75a901bef00c37ecc038e5056d0fa043f9b0ec6ffb3592e",
-        "sha256": "bcf73806e619075aae88596da567de7c59ff2a25237d3bb50fc75d6253962d6c"
+        "sha256": "bcf73806e619075aae88596da567de7c59ff2a25237d3bb50fc75d6253962d6c",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/social-sciences/section-180fc16220e3f80e6b789e1d58d9a861.json",
@@ -3882,14 +4074,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/9b9d0827f25fced271ace85c9c5a9e4940c77df3b234ba2e87e6fed077a445ce.pdf",
         "sourceId": "02f90686f8202a00e86a5f94990fffc0a765936e81b7451e2f220afe268504a9",
-        "sha256": "9b9d0827f25fced271ace85c9c5a9e4940c77df3b234ba2e87e6fed077a445ce"
+        "sha256": "9b9d0827f25fced271ace85c9c5a9e4940c77df3b234ba2e87e6fed077a445ce",
+        "sourceKind": "moodle"
       },
       {
         "title": "Ukradené kolo + kritéria.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/8f1e5cdaad7ac8262cfa4e90f03007b5d3c81e0231c709ab3ee3a3b59a1b1f38.pdf",
         "sourceId": "0923347926f4c9ce7642fe5a0a95500a58e486a4e619f240d14df281af53a9cd",
-        "sha256": "8f1e5cdaad7ac8262cfa4e90f03007b5d3c81e0231c709ab3ee3a3b59a1b1f38"
+        "sha256": "8f1e5cdaad7ac8262cfa4e90f03007b5d3c81e0231c709ab3ee3a3b59a1b1f38",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/social-sciences/section-463f497ccb9579d1e6a90113069af240.json",
@@ -3933,28 +4127,32 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/3f57215eec6973afe63941cbaf85a96f38d9f13bdf1fe5596ba28a4d7fb9543e.pdf",
         "sourceId": "84f66e9e244db7a5b15eaa098b4aab442b96ed6639a4ad2a63f9f63d5df6ee42",
-        "sha256": "3f57215eec6973afe63941cbaf85a96f38d9f13bdf1fe5596ba28a4d7fb9543e"
+        "sha256": "3f57215eec6973afe63941cbaf85a96f38d9f13bdf1fe5596ba28a4d7fb9543e",
+        "sourceKind": "moodle"
       },
       {
         "title": "Dědictví - vybraná ustanovení.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/8174f2b7928b3e87e51c23e08ae830a450f0d530f885bd230b4d1ec1fd39f959.pdf",
         "sourceId": "938aa894960b7e6cfac72af52c3bf046c12a4493a64e5574bce781a3dab54189",
-        "sha256": "8174f2b7928b3e87e51c23e08ae830a450f0d530f885bd230b4d1ec1fd39f959"
+        "sha256": "8174f2b7928b3e87e51c23e08ae830a450f0d530f885bd230b4d1ec1fd39f959",
+        "sourceKind": "moodle"
       },
       {
         "title": "Obecné pojmy.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c4ee0ca6873c5dbb436d007a7066e0384a7b83123f0910b5a479e0baed0b51c7.pdf",
         "sourceId": "d3e9912312b5b422bd991a9100f05b6e8bb2d8ad5e04ffa38aa4f61791eebc80",
-        "sha256": "c4ee0ca6873c5dbb436d007a7066e0384a7b83123f0910b5a479e0baed0b51c7"
+        "sha256": "c4ee0ca6873c5dbb436d007a7066e0384a7b83123f0910b5a479e0baed0b51c7",
+        "sourceKind": "moodle"
       },
       {
         "title": "Dědictví - pojmy.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f597eb748b9824f38f80fd79f80a30dda1f31fa85431b7b4e349396e4f94cca5.pdf",
         "sourceId": "d5629c626fe4582e77d999e3a823cf76c82b1c2b5fdee2252ed4ef52a54b8a27",
-        "sha256": "f597eb748b9824f38f80fd79f80a30dda1f31fa85431b7b4e349396e4f94cca5"
+        "sha256": "f597eb748b9824f38f80fd79f80a30dda1f31fa85431b7b4e349396e4f94cca5",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/social-sciences/section-03bc2738d27d99b8445100a8572ad8d5.json",
@@ -4100,7 +4298,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d6f311409792b8314930b9f8bc4fab07dd753fb6b1dfd6efb19aa20906d6dbd3.docx",
         "sourceId": "321c7e2396e46024b5e5baddb8eee1c3cd9447686311765c742f75e3a771d563",
-        "sha256": "d6f311409792b8314930b9f8bc4fab07dd753fb6b1dfd6efb19aa20906d6dbd3"
+        "sha256": "d6f311409792b8314930b9f8bc4fab07dd753fb6b1dfd6efb19aa20906d6dbd3",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-b57c9d6f9c93844d1546a8bc0c75603f.json",
@@ -4178,7 +4377,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/3e26842ba13ac73d66e61a92e517282b604de4bdadf88827de8af14659d2ae2b.pdf",
         "sourceId": "5b99a5ab9dd112c39b65fd08410b8d8be4e0665147c7452ea8ff491932b9ba97",
-        "sha256": "3e26842ba13ac73d66e61a92e517282b604de4bdadf88827de8af14659d2ae2b"
+        "sha256": "3e26842ba13ac73d66e61a92e517282b604de4bdadf88827de8af14659d2ae2b",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-66c0e49bb68c8040293988f776f7b0e0.json",
@@ -4205,14 +4405,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/1d5913d67ec7226207d10b81ec5406692d2335e806ec1f187e63e74f5f895da7.pptx",
         "sourceId": "3ef6787f813d697b0598fccd9e6058f2889b7c24ffb6c49f4391f57ed0d36cf3",
-        "sha256": "1d5913d67ec7226207d10b81ec5406692d2335e806ec1f187e63e74f5f895da7"
+        "sha256": "1d5913d67ec7226207d10b81ec5406692d2335e806ec1f187e63e74f5f895da7",
+        "sourceKind": "moodle"
       },
       {
         "title": "POJMY SLEPÁ MAPA LA.docx",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/94c456bbc739c16395184cf3c9d07fe0cc9d541c6c9a199c89dfcb9d2d06478d.docx",
         "sourceId": "b0660fd576ee16b3ea2f7955ad4bfe6294439a45016740023ca0d2145f805a86",
-        "sha256": "94c456bbc739c16395184cf3c9d07fe0cc9d541c6c9a199c89dfcb9d2d06478d"
+        "sha256": "94c456bbc739c16395184cf3c9d07fe0cc9d541c6c9a199c89dfcb9d2d06478d",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-78d788409010e2eb6c2a02318a5eba7f.json",
@@ -4256,7 +4458,8 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/01fac22a93d44df2273687469c79331024d94b1ee0af1c5991666d4f5e291102.docx",
         "sourceId": "61bfc343ac4aae33a848e40786d34e85af40432206e927913e1f49748f4ce75c",
-        "sha256": "01fac22a93d44df2273687469c79331024d94b1ee0af1c5991666d4f5e291102"
+        "sha256": "01fac22a93d44df2273687469c79331024d94b1ee0af1c5991666d4f5e291102",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-79068e3b96946daf46298209cbd7e820.json",
@@ -4283,35 +4486,40 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/f3580eb4904c66e0398b5190b463a595719477f2999b823e0a7e18e9c10918b4.docx",
         "sourceId": "2849ebd85f49c3687af735a9ecbddd2a020e6c73fa627e17d9fee111b1570155",
-        "sha256": "f3580eb4904c66e0398b5190b463a595719477f2999b823e0a7e18e9c10918b4"
+        "sha256": "f3580eb4904c66e0398b5190b463a595719477f2999b823e0a7e18e9c10918b4",
+        "sourceKind": "moodle"
       },
       {
         "title": "Afrika_hospodářství.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/bc7edca6ac735a71f55af02600d3414ca96c674fdf539d8357a686d32de2a3e1.pdf",
         "sourceId": "2a7d675e44aa7437e452438ea40d4ef25ce4bbe1dc3627aa1bef2cead9a28599",
-        "sha256": "bc7edca6ac735a71f55af02600d3414ca96c674fdf539d8357a686d32de2a3e1"
+        "sha256": "bc7edca6ac735a71f55af02600d3414ca96c674fdf539d8357a686d32de2a3e1",
+        "sourceKind": "moodle"
       },
       {
         "title": "Afrika - přírodní podmínky_verze žáci.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/20ebbd167587cf35eeeb99a30a1b372dcae5cb0bbb493abfcb576c609539b4b5.pdf",
         "sourceId": "6e7933f609b37a0551662f29b8afdaf24ebbee35d13d67eac61a82fc5a088811",
-        "sha256": "20ebbd167587cf35eeeb99a30a1b372dcae5cb0bbb493abfcb576c609539b4b5"
+        "sha256": "20ebbd167587cf35eeeb99a30a1b372dcae5cb0bbb493abfcb576c609539b4b5",
+        "sourceKind": "moodle"
       },
       {
         "title": "Afrika_obyvatelstvo.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c9f1c120ab82270dbc4e331d4b729e004b7c31825e01515c3077af5755a71060.pdf",
         "sourceId": "9edee2ee20d3756845a5608b30a414f14f32a569ee3b11fd317bcd1b8e0e6690",
-        "sha256": "c9f1c120ab82270dbc4e331d4b729e004b7c31825e01515c3077af5755a71060"
+        "sha256": "c9f1c120ab82270dbc4e331d4b729e004b7c31825e01515c3077af5755a71060",
+        "sourceKind": "moodle"
       },
       {
         "title": "Afrika - biomy.pdf",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/b7d654d34596d08bcd4a8b1243b5f71694b2f3c63883de6677c063bbc4dbd3b1.pdf",
         "sourceId": "a0b1bc6e2ea39d049e414ff34e5756630ad2e5db3d0a93c2f621fe4bdbaec1d2",
-        "sha256": "b7d654d34596d08bcd4a8b1243b5f71694b2f3c63883de6677c063bbc4dbd3b1"
+        "sha256": "b7d654d34596d08bcd4a8b1243b5f71694b2f3c63883de6677c063bbc4dbd3b1",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-730ba0baf632efb68e5a3dd83f571103.json",
@@ -4338,14 +4546,16 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/84ef29c16e5506d604b823383d4448382506be14985dffdec42e350fce46ee9e.pdf",
         "sourceId": "590acd8a38ce7302ada90e7bbb0e6573a2fbdfc4a0696adae9f37d0f63042cbc",
-        "sha256": "84ef29c16e5506d604b823383d4448382506be14985dffdec42e350fce46ee9e"
+        "sha256": "84ef29c16e5506d604b823383d4448382506be14985dffdec42e350fce46ee9e",
+        "sourceKind": "manual"
       },
       {
         "title": "Přírodní podmínky Jihozápadní Asie – pracovní list",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c614494274f631e59b708d10d251e0dbbd4caf5ec27f6eb78f8d4d9d0466e582.pdf",
         "sourceId": "cb926968251da3173a7e7f5962cdb6ab44996f67890bf7cba125730e1224fb3c",
-        "sha256": "c614494274f631e59b708d10d251e0dbbd4caf5ec27f6eb78f8d4d9d0466e582"
+        "sha256": "c614494274f631e59b708d10d251e0dbbd4caf5ec27f6eb78f8d4d9d0466e582",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-e8a274e93a3db6e3bbd33e4760814763.json",
@@ -4372,21 +4582,24 @@ export const courseUnits = [
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96.jpg",
         "sourceId": "637fbea096e31eb1cb166abe4a1b547b92981eba9f77a49516c4995747afc55e",
-        "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96"
+        "sha256": "7eb3f55aac847c9fefe0df3bfc740d4925f40d093790150e42430229336e9a96",
+        "sourceKind": "manual"
       },
       {
         "title": "Regiony Asie — zadání prezentace",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23.pdf",
         "sourceId": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
-        "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23"
+        "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
+        "sourceKind": "moodle"
       },
       {
         "title": "Asie — pojmy do slepé mapy",
         "description": "Původní schválený zdroj",
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613.pdf",
         "sourceId": "b7d03003bf0bc1c30f5ec93f5b9ce7594bca4d1cbfc082fa1452c79824d4ebbf",
-        "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613"
+        "sha256": "0611b0b35faf54e8113369d50abdf88d4b83c0c66e4722c247f96c1f15dd0613",
+        "sourceKind": "moodle"
       }
     ],
     "content_url": "modules/course-notes/content/geography/section-6c7bc2f03527eadf79645bc510ab81c3.json",

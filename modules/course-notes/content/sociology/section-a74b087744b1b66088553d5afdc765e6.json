@@ -1,0 +1,1980 @@
+{
+  "schema": 1,
+  "subject": "sociology",
+  "topic": "section-a74b087744b1b66088553d5afdc765e6",
+  "title": "Unit 2: Culture and Identity",
+  "language": "en",
+  "intro": "Explore learned culture, identity, cultural status, theoretical perspectives and youth culture. The passage-specific reading task and video tasks require their actual authorised sources; these notes do not supply unsupported answers or infer a future test date.",
+  "sources": [
+    {
+      "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+      "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+      "title": "Culture and identity — teaching copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039.pptx",
+      "extraction_url": "./extracted/5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039.zip"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "culture-society-learning",
+      "title": "Society, culture and learning",
+      "summary": "Distinguish the society people enter from the culture they learn through socialisation.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 2
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 3
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 20
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The deck distinguishes society from culture: people enter an existing social world, while culture is learned through socialisation, experience, family, authority and school. Culture includes shared ways of behaving, thinking and valuing; it is not simply inherited as a fixed set of biological instructions.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 2
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A society can contain several cultural patterns. Shared norms do not imply that every person has identical beliefs or practices. Cultural diversity can involve religion, ethnicity, nationality, class and other differences within the same society.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 2
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-groups",
+      "title": "Dominant culture, subculture, counterculture and pop culture",
+      "summary": "Identify a cultural pattern by its relationship to the wider society, rather than by a label alone.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 3
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 20
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The slides describe dominant culture as the pattern associated with a society’s most powerful group. A subculture is a smaller group with distinctive practices or shared interests within a wider society. A counterculture specifically challenges dominant or mainstream culture.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pop culture concerns widely circulating ideas, media, fashion and trends. These categories are not a rule that each example must fit exactly one box: a music-based subculture can also influence popular culture, and some subcultures challenge dominant expectations.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 20
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Defining feature",
+          "Question to ask"
+        ],
+        "rows": [
+          {
+            "label": "Dominant culture",
+            "values": [
+              "Influential or established cultural pattern",
+              "Which group has the power to establish expectations?"
+            ]
+          },
+          {
+            "label": "Subculture",
+            "values": [
+              "Distinctive pattern within a larger society",
+              "What norms, values or practices distinguish this group?"
+            ]
+          },
+          {
+            "label": "Counterculture",
+            "values": [
+              "Opposition to mainstream expectations",
+              "What dominant pattern is being challenged?"
+            ]
+          },
+          {
+            "label": "Pop culture",
+            "values": [
+              "Widely circulating media, ideas and trends",
+              "How does the pattern circulate among a broad audience?"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "culture-profile",
+      "title": "Build a supported subculture profile",
+      "summary": "Use behaviour, norms, values, symbols and traditions to analyse a chosen group.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 4
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 5
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The deck’s metalheads profile models five dimensions: what people do, what behaviour is expected, what matters to the group, what language or symbols it uses, and what practices are repeated or passed on.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The profile is a classroom illustration, not evidence that every metal fan behaves identically. For the partner activity, choose a group you can support with observations or sources; do not present a stereotype as a finding about every member.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Behaviour",
+          "text": "Describe activities: what do members actually do? Keep observations separate from assumptions.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "title": "Norms",
+          "text": "Identify expected and discouraged behaviour, and note the setting in which an expectation applies.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "title": "Values",
+          "text": "Explain what appears important to members, using evidence rather than a character label.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "title": "Language and symbols",
+          "text": "Identify expressions, objects, dress or symbols and explain the meaning being attributed to them.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "title": "Traditions",
+          "text": "Describe repeated or transmitted practices. Explain whether your example is specific to a subgroup or context.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-identity-continuity",
+      "title": "The Ship of Theseus and identity",
+      "summary": "Compare continuity of material parts with continuity of history, roles or experience.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 7
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 8
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 9
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Ship of Theseus thought experiment replaces a ship’s parts over time, then asks whether it remains the same ship. Reassembling the original pieces into another ship challenges a simple answer based only on material parts.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 7
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 8
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The slides apply this question to changes in a person’s body, opinions, relationships, language, values, country or appearance. This is a philosophical discussion about criteria of identity; it has no single factual answer supplied by the slide.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 7
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 8
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The deck identifies several influences on identity: personality, memories and beliefs; relationships; culture and social expectations; and experiences. Comparing these influences does not establish one universal ranking for every person.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 7
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 8
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Material-continuity approach",
+          "History or experience approach"
+        ],
+        "rows": [
+          {
+            "label": "The repaired ship",
+            "values": [
+              "Ask whether original physical parts remain.",
+              "Ask whether the ship’s continuing history, use or role remains."
+            ]
+          },
+          {
+            "label": "The reconstructed ship",
+            "values": [
+              "Original pieces support one kind of continuity claim.",
+              "A newly assembled object may lack the first ship’s continuous history."
+            ]
+          },
+          {
+            "label": "Personal identity",
+            "values": [
+              "Physical change raises questions about bodily continuity.",
+              "Memories, relationships and experience provide other possible criteria."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/d4e323dc9cd9f0f3cb74457f0404ed6724e1252c0c9268bf6b502f92869d394e.webp",
+          "alt": "Original slide listing influences on identity from internal characteristics, relationships, society and experiences.",
+          "caption": "The original slide9 lists four sources of influence and asks an open discussion question; it does not prescribe one universal ranking.",
+          "width": 1400,
+          "height": 788,
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 9,
+              "locator": "media/slide-009-preview.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-status-labels",
+      "title": "High, folk and low culture are status labels",
+      "summary": "Explain the classification used in the slides without treating status as an objective measure of human worth.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 10
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 11
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 19
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The slides define high culture through cultural creations with particularly high status, using opera, symphonies and fine art as examples. Folk culture includes traditions such as handmade items and traditional dress. Low culture is presented as a low-status label applied to examples such as tabloids or reality television.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 10
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 11
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are classifications about status and social evaluation, not proof that one audience is more valuable or that every example has a fixed status across all settings. Pop culture concerns circulation and popularity; it is not simply another name for low culture.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 10
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 11
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-theoretical-lenses",
+      "title": "Three lenses on culture",
+      "summary": "Compare the explanatory question asked by the slide’s biological, functionalist and Marxist models.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 13
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 14
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 15
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 16
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The deck presents a strong sociobiological model in which biological and reproductive needs shape culture. Treat this as the simplified model being compared in class, not as proof that all cultural practices have one biological cause. The slide itself asks what this explanation misses about relationships and the ways people obtain or prepare food.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 13
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 14
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 15
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Functionalism focuses on value consensus: shared values and expectations help bring people together and coordinate social relationships. The deck asks how this account can explain diversity, individual choices and challenges to common expectations.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 13
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 14
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 15
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Marxist account emphasises class inequalities of wealth, income and power. It asks how powerful groups and cultural institutions can make existing inequalities seem natural or fair. The deck’s criticism asks whether people always accept a ruling ideology and whether class is the only axis of conflict.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 13
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 14
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 15
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 16
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Explanatory focus",
+          "Question or limitation to examine"
+        ],
+        "rows": [
+          {
+            "label": "Slide’s sociobiological model",
+            "values": [
+              "Biological or reproductive pressures",
+              "What does a biological need explain, and what remains unexplained about a specific cultural practice?"
+            ]
+          },
+          {
+            "label": "Functionalism",
+            "values": [
+              "Shared values and social coordination",
+              "How are disagreement, diversity and individual choices explained?"
+            ]
+          },
+          {
+            "label": "Marxism",
+            "values": [
+              "Class, power, inequality and ideology",
+              "Do people accept the dominant account, and what other forms of conflict matter?"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "culture-apply-lenses",
+      "title": "Apply a lens without inventing evidence",
+      "summary": "Use one observed situation to compare questions about power, social coordination and biological explanations.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 17
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 18
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The video task asks for Marxist, sociobiological and functionalist interpretations. First describe what is actually observable in the selected video; then separate an explanatory hypothesis from what the observation establishes.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 17
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The video’s events are not reproduced in these notes. A complete answer about those events needs the actual video and its context. The framework below is a method for analysis, not a claim that an unseen event happened.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 17
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 18
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Record the evidence",
+          "text": "Describe the action, setting and relevant context shown, without immediately attaching a theory label.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 17
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "title": "Ask about power and inequality",
+          "text": "A Marxist interpretation asks whose economic interests, resources or power are involved. State the supporting observation.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 17
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "title": "Ask about biological explanations",
+          "text": "The slide’s sociobiological interpretation asks whether evolutionary pressures, competition or survival might be relevant. A possibility is not evidence that it is the cause.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 17
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "title": "Ask about coordination and norms",
+          "text": "A functionalist interpretation asks what expectations guide behaviour and what contribution it might make to a group or institution.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 17
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "title": "Compare limits",
+          "text": "Explain what each interpretation highlights and what additional evidence would be needed. Do not treat all interpretations as established findings.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 17
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-case-evidence",
+      "title": "Read a case study with limits",
+      "summary": "Report observed evidence and distinguish it from claims about a person’s condition today.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 6
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Oxana Malaya video task asks about learned communication, movement and behaviour, and about current limitations. A responsible answer must be based on the actual assigned video, including its date and what it documents.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These notes do not supply a clinical assessment or claim to know her condition today. The video-specific questions remain dependent on viewing the actual source; inference from a title or a general account of socialisation is insufficient.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-youth",
+      "title": "Youth culture and historical examples",
+      "summary": "Read leisure, peers and style as themes in selected historical examples, not as universal traits of every young person.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 22
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 24
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 25
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 26
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 27
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 28
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 29
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 30
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 31
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The deck describes youth culture after the Second World War through leisure, peer-group relationships and style. It presents examples of distinct youth subcultures that can borrow from one another or challenge adult expectations.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 22
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 24
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 25
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 26
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 27
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 28
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 29
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 30
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The decade slides are selected cultural snapshots, mainly of Western examples. They do not describe every young person, country, class or community in a decade. Rebellion is a theme discussed in the deck, not a necessary property of every youth group.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 22
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 24
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 25
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 26
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 27
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 28
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 29
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 30
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 31
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "label": "1950s — selected examples",
+          "text": "The deck highlights rock and roll, teen films, cars and adapted fashion.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 26
+            }
+          ]
+        },
+        {
+          "label": "1960s — selected examples",
+          "text": "The deck highlights hippie counterculture, long hair and distinctive fashion.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 27
+            }
+          ]
+        },
+        {
+          "label": "1970s — selected examples",
+          "text": "The deck includes punk, bright clothing and challenges to established expectations.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 28
+            }
+          ]
+        },
+        {
+          "label": "1980s — selected examples",
+          "text": "The deck includes MTV, malls, arcades, home media and music as resistance.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "label": "1990s — selected examples",
+          "text": "The deck includes boy and girl bands, MTV, anime and changing cultural language.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "label": "2000s — selected examples",
+          "text": "The deck highlights multiculturalism, teen media and social-network platforms.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-anomie",
+      "title": "Anomie: when shared guidance becomes unstable",
+      "summary": "Connect anomie with disrupted standards and expectations without using it as a diagnosis of a person.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 23
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The slide defines anomie as instability associated with a breakdown of standards and values or a lack of purpose and ideals. It uses major life transitions, blocked opportunities, political upheaval and rapid economic shifts as situations to analyse.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 23
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A model example is leaving a familiar institution: established routines and expectations may no longer provide the same guidance. Explain the link to disrupted standards; a difficult transition alone does not establish a diagnosis or prove that a whole society is anomic.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 23
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Specify the change",
+          "text": "Name the transition, blocked opportunity or wider disruption being analysed.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 23
+            }
+          ]
+        },
+        {
+          "title": "Identify the guidance affected",
+          "text": "Which norms, expectations or aims have become unclear or difficult to follow?",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 23
+            }
+          ]
+        },
+        {
+          "title": "Support the connection",
+          "text": "Explain why that disruption is relevant to the slide’s definition. Avoid assuming that every change produces the same outcome.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-match-review",
+      "title": "Check the ten culture concepts",
+      "summary": "Match each concept to its meaning; use the meaning rather than the slide’s repeated answer letters.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 19
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The review slide repeats some answer letters, so the descriptive matches below identify meanings directly. This corrects the ambiguous lettering while preserving the ten concepts in the original exercise.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 19
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Meaning used in the review",
+          "Distinguishing idea"
+        ],
+        "rows": [
+          {
+            "label": "High culture",
+            "values": [
+              "Opera, theatre and symphonies as high-status creations",
+              "Status is the organising criterion."
+            ]
+          },
+          {
+            "label": "Pop culture",
+            "values": [
+              "Widely circulating television, music, memes or franchises",
+              "Circulation and popularity are central."
+            ]
+          },
+          {
+            "label": "Folk culture",
+            "values": [
+              "Traditional clothing, handmade items and transmitted practices",
+              "Continuity and tradition are central."
+            ]
+          },
+          {
+            "label": "Low culture",
+            "values": [
+              "Examples assigned low cultural status, such as tabloids or reality television",
+              "The label expresses social evaluation."
+            ]
+          },
+          {
+            "label": "Counterculture",
+            "values": [
+              "A culture that challenges the mainstream",
+              "Opposition is the key distinction."
+            ]
+          },
+          {
+            "label": "Subculture",
+            "values": [
+              "A distinctive group within a larger society",
+              "Distinctiveness does not necessarily mean opposition."
+            ]
+          },
+          {
+            "label": "Slide’s sociobiological model",
+            "values": [
+              "A model linking social behaviour to biological or reproductive needs",
+              "Compare its explanatory limits."
+            ]
+          },
+          {
+            "label": "Marxist account",
+            "values": [
+              "An account linking dominant culture to class power and the status quo",
+              "Ask about inequality and ideology."
+            ]
+          },
+          {
+            "label": "Functionalist account",
+            "values": [
+              "An account focused on value consensus",
+              "Ask how shared expectations coordinate social life."
+            ]
+          },
+          {
+            "label": "Identity",
+            "values": [
+              "Characteristics, beliefs and background through which a person is distinguished",
+              "Consider several influences and forms of continuity."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "culture-written-review",
+      "title": "Model answers to the nine written review questions",
+      "summary": "Read each original review question beside an explained model answer; open discussion questions allow more than one defensible answer.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 32
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These model answers address the nine prompts on the written-review slide. They are study examples, not a claim to have completed anyone’s personal discussion, viewed the assigned videos or answered a separate Moodle test.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Define culture.",
+          "text": "A model definition is shared and learned norms, values, beliefs, traditions and practices. The deck emphasises learning through socialisation, rather than a fixed biological inheritance.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 2
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "title": "What is the difference between a society and a culture?",
+          "text": "Society concerns the social world and relationships people enter; culture concerns shared, learned ways of acting, thinking and valuing within that world. One society can contain several cultural patterns.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 2
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "title": "Define identity.",
+          "text": "Identity includes characteristics, beliefs, relationships, background and experiences through which a person understands themselves or is distinguished from others. The slide identifies internal, relational, social and experiential influences.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 8
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 9
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "title": "Give examples of high, low, pop, counterculture and folk culture.",
+          "text": "The deck gives opera or symphonies for high culture; tabloids or reality television for low culture; media franchises or memes for pop culture; hippies or punk for counterculture; and traditional dress or handmade items for folk culture. Explain the classification and its context rather than treating status as an objective ranking.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 10
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "title": "Define subculture and give an example.",
+          "text": "A subculture is a distinctive group within a wider society with shared practices, interests, norms or values. The deck’s metalheads profile is one example; use it as an illustration rather than a claim about every member.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 3
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 4
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "title": "Explain the Ship of Theseus exercise and its connection to identity.",
+          "text": "Gradually replacing a ship’s parts tests whether sameness depends on original material or on continuity of history and role. Rebuilding the original parts into another ship makes those criteria conflict. Applied to a person, the exercise invites discussion of change in body, beliefs, relationships and experience; it does not prescribe one personal answer.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 7
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 8
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "title": "What are functionalist, Marxist and sociobiological views of culture?",
+          "text": "In the slides, functionalism emphasises value consensus and coordination; Marxism emphasises class, inequality, power and ideology; the simplified sociobiological model emphasises biological or reproductive pressures. Compare their questions and limits rather than treating any one model as a complete explanation.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 13
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 14
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 15
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "title": "Explain anomie.",
+          "text": "The slide links anomie with instability when standards, values, purpose or ideals break down. A supported example must identify the expectations disrupted and explain the connection.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 23
+            }
+          ]
+        },
+        {
+          "title": "What is something typical of youth culture?",
+          "text": "The deck highlights leisure, peer relationships and style, with selected examples of music, fashion and media. These are themes in its examples, not a rule that every young person shares the same culture or rebels against authority.",
+          "source_refs": [
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 32
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 22
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 24
+            },
+            {
+              "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+              "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+              "page": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "culture-card-culture",
+      "front": "Culture versus society?",
+      "back": "Culture concerns learned norms, values, beliefs and practices; society is the social world in which people and groups live. One society can contain several cultural patterns.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 2
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "culture-card-subculture",
+      "front": "Subculture versus counterculture?",
+      "back": "A subculture is distinctive within a wider society; a counterculture specifically challenges mainstream expectations.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 3
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "culture-card-pop",
+      "front": "What makes pop culture “pop”?",
+      "back": "Its wide circulation through ideas, media, fashion and trends; it is not simply another word for low cultural status.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 3
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "culture-card-profile",
+      "front": "Five dimensions for a subculture profile?",
+      "back": "Activities, norms, values, language or symbols, and repeated or transmitted practices.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 4
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "culture-card-identity",
+      "front": "Four influences on identity in the slides?",
+      "back": "Internal characteristics and memories; relationships; society and culture; experiences.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "culture-card-ship",
+      "front": "Why add a second ship built from the old parts?",
+      "back": "It puts material continuity into tension with the first ship’s continuing history or role.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "culture-card-high",
+      "front": "High culture?",
+      "back": "Cultural creations assigned particularly high status in the slide’s classification, such as opera or symphonies.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "culture-card-folk",
+      "front": "Folk culture?",
+      "back": "Traditional or transmitted cultural forms, illustrated by traditional clothing and handmade items.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 10
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "culture-card-status",
+      "front": "Do high and low culture establish human worth?",
+      "back": "No. They classify cultural status and evaluation; they are not a measure of an audience’s human value.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 10
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "culture-card-functionalism",
+      "front": "Functionalist view of culture?",
+      "back": "Shared values and expectations can coordinate social life through value consensus.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "culture-card-marxism",
+      "front": "Marxist view of culture in the slides?",
+      "back": "Examine how class power and cultural institutions can normalise inequality and the status quo.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 15
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "culture-card-biology",
+      "front": "How should the slide’s sociobiological model be used?",
+      "back": "As a simplified explanatory model to compare and question, not proof that every cultural practice has one biological cause.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "culture-card-anomie",
+      "front": "Anomie in the slide?",
+      "back": "Instability connected to a breakdown of shared standards, values, purpose or ideals.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "id": "culture-card-youth",
+      "front": "Three youth-culture themes highlighted by the deck?",
+      "back": "Leisure, peer-group relationships and style; these are themes in selected examples, not universal traits.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "id": "culture-card-evidence",
+      "front": "Why can’t an unseen case-study video establish a person’s condition today?",
+      "back": "A claim needs the actual dated evidence and its limits; a title or general theory is insufficient.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 6
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "culture-question-learning",
+      "prompt": "Which statement follows the deck’s distinction?",
+      "options": [
+        "Culture is learned through socialisation",
+        "Every member of a society has identical beliefs",
+        "Culture is fixed at birth"
+      ],
+      "answer": 0,
+      "explanation": "The slides emphasise learning and recognise several cultural patterns within one society.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 2
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "culture-question-counterculture",
+      "prompt": "What is the defining feature of a counterculture?",
+      "options": [
+        "It must use the internet",
+        "It challenges mainstream culture",
+        "It includes all members of society"
+      ],
+      "answer": 1,
+      "explanation": "Opposition to a dominant pattern distinguishes a counterculture from a merely distinctive subgroup.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "culture-question-profile",
+      "prompt": "Which is a question about a group’s values?",
+      "options": [
+        "What objects do members carry?",
+        "What seems important to members?",
+        "Which activities happen each week?"
+      ],
+      "answer": 1,
+      "explanation": "Values concern what matters or is regarded as good; objects and activities answer different profile questions.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "culture-question-ship",
+      "prompt": "What does the Ship of Theseus exercise test?",
+      "options": [
+        "A single scientific definition of identity",
+        "Competing criteria for continuity through change",
+        "Whether ships can be repaired"
+      ],
+      "answer": 1,
+      "explanation": "Replacing parts and reconstructing them into another ship makes different criteria of sameness conflict.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 7
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "culture-question-identity",
+      "prompt": "Which list best matches the slide’s influences on identity?",
+      "options": [
+        "Only genes and nationality",
+        "Internal characteristics, relationships, society and experiences",
+        "Only a legal name"
+      ],
+      "answer": 1,
+      "explanation": "Slide9 names influences from inside the person, relationships, society and experience.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "culture-question-status",
+      "prompt": "How should “high culture” be understood in this material?",
+      "options": [
+        "As a claim that some people have greater human worth",
+        "As a category of cultural creations assigned high status",
+        "As anything that is currently popular"
+      ],
+      "answer": 1,
+      "explanation": "The classification is about cultural status, not human worth or popularity alone.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "culture-question-folk",
+      "prompt": "Which example best fits the deck’s folk-culture category?",
+      "options": [
+        "Traditional dress passed between generations",
+        "A new viral dance solely because it is viral",
+        "A company’s quarterly earnings"
+      ],
+      "answer": 0,
+      "explanation": "Traditional dress and handmade items illustrate the transmitted forms used in the slide.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 10
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "culture-question-functionalism",
+      "prompt": "Which question is closest to the functionalist account of culture?",
+      "options": [
+        "How do shared expectations help coordinate social relationships?",
+        "Which group owns the means of production?",
+        "Which practice is genetically unavoidable?"
+      ],
+      "answer": 0,
+      "explanation": "Value consensus and social coordination are central to the functionalist slide.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "culture-question-marxism",
+      "prompt": "Which concern is central to the Marxist account in the deck?",
+      "options": [
+        "Only individual taste",
+        "Class power, inequality and ideology",
+        "Only inherited biological needs"
+      ],
+      "answer": 1,
+      "explanation": "The material asks how culture can normalise unequal social and economic arrangements.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "culture-question-model",
+      "prompt": "What is a careful response to the slide’s strong biological model?",
+      "options": [
+        "Assume it proves every practice has one cause",
+        "Compare what it explains and what it leaves unexplained",
+        "Ignore all evidence about socialisation"
+      ],
+      "answer": 1,
+      "explanation": "The slide itself presents limitations; an explanatory model should be evaluated rather than assumed complete.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "culture-question-anomie",
+      "prompt": "Which example most clearly explains anomie using the slide’s definition?",
+      "options": [
+        "A change that disrupts familiar standards and expectations",
+        "Any new hairstyle",
+        "Every disagreement between two people"
+      ],
+      "answer": 0,
+      "explanation": "The explanation must connect the situation with instability in norms, values or guidance.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "id": "culture-question-youth",
+      "prompt": "How should the decade slides be read?",
+      "options": [
+        "As selected historical examples",
+        "As a profile of every young person in each decade",
+        "As evidence that youth cultures never borrow from one another"
+      ],
+      "answer": 0,
+      "explanation": "The deck selects themes in media, fashion and style; the examples do not represent every person or setting.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 22
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 24
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 26
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 27
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 28
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 29
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 30
+        },
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "id": "culture-question-video",
+      "prompt": "What is needed before answering a video-specific question about a person today?",
+      "options": [
+        "A guess from a general definition",
+        "The actual dated source and an account of its limits",
+        "Only the title of the video"
+      ],
+      "answer": 1,
+      "explanation": "The assigned video and its context are necessary; the notes do not supply a clinical assessment.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "culture-question-meaning",
+      "prompt": "Why match the review by description rather than by answer letter?",
+      "options": [
+        "Several answer letters are repeated on the slide",
+        "The concepts have no meanings",
+        "Every option means the same thing"
+      ],
+      "answer": 0,
+      "explanation": "The slide has repeated letters, so descriptive matches avoid ambiguous labelling.",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039",
+          "page": 19
+        }
+      ]
+    }
+  ]
+}

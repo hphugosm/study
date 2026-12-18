@@ -2,5 +2,20 @@
   "schema": 1,
   "subject_id": "sociology",
   "topic_id": "section-a74b087744b1b66088553d5afdc765e6",
-  "artifacts": []
+  "artifacts": [
+    {
+      "id": "course-notes-v1",
+      "kind": "notes",
+      "path": "data/subjects/sociology/topics/section-a74b087744b1b66088553d5afdc765e6/derived/course-notes-v1/notes.json",
+      "review_status": "approved",
+      "sha256": "7023ad1633471b64b790b4625f3e4a8cee4cadb66ab123fa9fd2b1a42af6c11f",
+      "source_refs": [
+        {
+          "id": "6f040b5ddceeb390165c0fc944c64e3f4f8e9765a1f938b8104b2862ae58533e",
+          "sha256": "5fe1f7de797dc78096619b83098e8ea8a2d64a47822c29b71e08e0289306c039"
+        }
+      ],
+      "title": "Unit 2: Culture and Identity"
+    }
+  ]
 }

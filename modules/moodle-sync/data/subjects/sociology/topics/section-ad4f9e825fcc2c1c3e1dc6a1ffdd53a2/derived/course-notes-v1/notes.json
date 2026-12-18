@@ -4,23 +4,31 @@
   "topic": "section-ad4f9e825fcc2c1c3e1dc6a1ffdd53a2",
   "title": "Unit 1: Sociology Definition, Social Institutions Overview, Key Terms, Common Sense, Sociological Imagination, Theories (Structuralism, Functionalism, Social Action)",
   "language": "en",
-  "intro": "Move from everyday assumptions to evidence-based social explanation. Both approved decks introduce the vocabulary; the longer deck extends the material to sociological imagination, structuralism, functionalism and social action.",
+  "intro": "Move from everyday assumptions to evidence-based social explanation. Both approved decks introduce the vocabulary; the longer deck extends the material to sociological imagination, structuralism, functionalism and social action. A week-three supplement applies socialisation, structuralism and functionalism to waiting-room and school examples.",
   "sources": [
     {
-      "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-      "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
-      "title": "Unit 1 Presentation.pptx",
-      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635.pptx",
-      "extraction_url": "./extracted/c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635.json",
-      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635.zip"
+      "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+      "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
+      "title": "Sociology extended introduction and theories — teaching copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56.pptx",
+      "extraction_url": "./extracted/be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56.zip"
     },
     {
-      "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-      "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
-      "title": "Unit 1 Presentation. Sociology Definition. Key Terms. Common Sense..pptx",
-      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b.pptx",
-      "extraction_url": "./extracted/5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b.json",
-      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b.zip"
+      "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+      "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
+      "title": "Unit 1: Sociology, key terms and common sense — teaching copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de.pptx",
+      "extraction_url": "./extracted/a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de.zip"
+    },
+    {
+      "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+      "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+      "title": "Sociological imagination, socialisation and structuralism — teaching copy",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f.pptx",
+      "extraction_url": "./extracted/3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f.zip"
     }
   ],
   "lessons": [
@@ -29,13 +37,13 @@
       "title": "What sociology tries to explain",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 10
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 10
         }
       ],
@@ -45,13 +53,13 @@
           "text": "Sociology studies human social life, groups, institutions and societies. Its focus is how social influences shape behaviour, experience and interpretation. This does not require ignoring the individual; it asks what an explanation misses if it considers only an individual trait.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 10
             },
             {
-              "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-              "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+              "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+              "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
               "page": 10
             }
           ]
@@ -61,18 +69,18 @@
           "text": "The decks use school performance as an example: instead of treating a result as proof of intelligence or effort alone, investigate how family, education, peers and opportunity may be connected. These are variables to examine, not automatic explanations already proved.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 12
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 13
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 18
             }
           ]
@@ -85,13 +93,13 @@
       "title": "Norms, values, beliefs and traditions",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 7
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 7
         }
       ],
@@ -101,13 +109,13 @@
           "text": "A norm is an accepted expectation or rule guiding behaviour in a group. A value is a shared standard of what is good, right or fair. A belief is something accepted as true; a tradition is a practice or belief passed between generations. The terms are related but answer different questions.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 7
             },
             {
-              "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-              "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+              "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+              "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
               "page": 7
             }
           ]
@@ -117,23 +125,23 @@
           "text": "The culture task asks students to combine these ideas into a definition. As a didactic synthesis, culture can be described here through shared norms, values, beliefs and traditions. That synthesis is a response to the task, not a verbatim definition already filled in on the slide.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 7
             },
             {
-              "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-              "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+              "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+              "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
               "page": 7
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 8
             },
             {
-              "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-              "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+              "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+              "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
               "page": 8
             }
           ]
@@ -182,13 +190,13 @@
       "title": "Institutions connect roles and expectations",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 11
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 12
         }
       ],
@@ -198,13 +206,13 @@
           "text": "The decks describe institutions as organised social arrangements, rather than merely buildings. Family, government, economy, education and religion structure relationships and expectations. Family is linked to primary socialisation, the economy to goods and services, education to transmitting knowledge, and government to legitimate power.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 11
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 12
             }
           ]
@@ -214,13 +222,13 @@
           "text": "Social structure consists of the institutions and relationships forming society’s building blocks. To explain an educational pattern, ask how institutions connect: for example, how family circumstances and school expectations might interact.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 11
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 12
             }
           ]
@@ -233,18 +241,18 @@
       "title": "An ordinary impression is a hypothesis, not evidence",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 14
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 15
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 16
         }
       ],
@@ -254,18 +262,18 @@
           "text": "Common-sense ideas may feel obvious because they are familiar. The decks show that such beliefs vary across time and societies and may reproduce prejudice. Sociology asks whether evidence supports an explanation and considers alternatives before accepting it.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 14
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 15
             },
             {
-              "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-              "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+              "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+              "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
               "page": 16
             }
           ]
@@ -275,18 +283,18 @@
           "text": "The shorter deck explicitly stresses evidence, objectivity and keeping an open mind. The exercise about a silent student demonstrates the method: do not jump from observed silence to an identity label; consider past experiences, peer reactions and the meaning of the classroom setting.",
           "source_refs": [
             {
-              "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-              "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+              "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+              "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
               "page": 16
             },
             {
-              "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-              "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+              "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+              "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
               "page": 17
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 17
             }
           ]
@@ -298,13 +306,13 @@
           "text": "Record the behaviour without turning it into an unsupported character judgement.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 17
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 18
             }
           ]
@@ -314,13 +322,13 @@
           "text": "Name the common-sense assumption so it can be questioned.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 17
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 18
             }
           ]
@@ -330,13 +338,13 @@
           "text": "Consider at least two social variables: peers, family, opportunities or past experience.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 17
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 18
             }
           ]
@@ -346,13 +354,13 @@
           "text": "Distinguish a possible explanation from one supported by observation.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 17
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 18
             }
           ]
@@ -365,13 +373,13 @@
       "title": "Connect personal experience with social structures",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 19
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 20
         }
       ],
@@ -381,13 +389,13 @@
           "text": "The longer deck links C. Wright Mills and sociological imagination to the ability to connect life experiences with wider structures and institutions. Socialisation is the process through which people learn how to behave from institutions and interactions throughout life.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 19
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 20
             }
           ]
@@ -397,28 +405,28 @@
           "text": "The waiting-room task asks which unwritten rules people follow and who taught them. The point is to notice learned expectations that may feel natural only because they are familiar. The slides challenge a purely biological explanation; they do not prove that biology never matters.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 19
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 20
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 22
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 23
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 24
             }
           ]
@@ -431,28 +439,28 @@
       "title": "Three questions about the same behaviour",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 25
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 28
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 30
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 31
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 33
         }
       ],
@@ -462,28 +470,28 @@
           "text": "In the course’s structuralist perspective, focus on institutions, rules and expectations that shape or constrain behaviour. The functionalist perspective asks what those arrangements contribute to society. Social action focuses on individual meanings and motivations; symbolic interactionism examines meanings formed through interaction.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 25
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 28
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 30
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 31
             },
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 33
             }
           ]
@@ -493,8 +501,8 @@
           "text": "The café example holds the observed behaviour constant: people queue. A structuralist question concerns the norm of waiting, a functionalist question concerns orderly service, and a social-action question asks why a particular person waits. Different perspectives select different explanatory questions rather than simply giving different labels to the same answer.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 33
             }
           ]
@@ -535,8 +543,8 @@
           "text": "Describe who waits and what pattern appears.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 33
             }
           ]
@@ -546,8 +554,8 @@
           "text": "Ask about the rule, its function and the actor’s motivation separately.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 33
             }
           ]
@@ -557,8 +565,8 @@
           "text": "A habit, fairness belief and avoiding confrontation are possibilities to investigate, not facts proved about every person.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 33
             }
           ]
@@ -571,17 +579,529 @@
           "caption": "Slide32 compares the question each perspective asks. The approaches can examine different aspects of one situation.",
           "source_refs": [
             {
-              "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-              "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+              "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+              "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
               "page": 32
             }
           ],
-          "source_media": "extracted/c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635/media/slide-032-image-001.png",
+          "source_media": "extracted/be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56/media/slide-032-image-001.png",
           "width": 1536,
           "height": 1024
         }
       ],
       "summary": "Compare how structuralist, functionalist and social-action perspectives ask different questions about the same behaviour."
+    },
+    {
+      "id": "week3-imagination",
+      "title": "Connect an experience to a social pattern",
+      "summary": "Use sociological imagination to link an experience with institutions, socialisation and identity.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 1
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 3
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The week-three deck uses C. Wright Mills’s sociological imagination to connect life experiences with larger social structures and institutions. An individual experience is a starting point for explanation, not sufficient evidence for a claim about a whole group.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 1
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A perspective directs attention. In the street-scene exercise, a shopper, shopkeeper, police officer, roadsweeper and pickpocket may notice different features of the same situation. The question is how roles and interests affect interpretation; the exercise does not prove what every person in each role thinks.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 1
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Describe what is observable",
+          "text": "Start with an action or event that can be described without assigning a character label.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 1
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "title": "Identify the social setting",
+          "text": "Ask which roles, institutions, norms or opportunities are relevant.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 1
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "title": "Compare explanations",
+          "text": "State alternative explanations and the evidence you would need to distinguish them. A possible explanation is not an established cause.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 1
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week3-socialisation",
+      "title": "Learning norms throughout life",
+      "summary": "Socialisation connects learned behaviour with institutions and repeated interaction.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 2
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 4
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 5
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 6
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Socialisation is the process through which people learn how to behave through social institutions and interactions across their lives. The deck challenges the claim that biology alone explains all behaviour by asking how learned rules differ between settings.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 2
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 4
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 5
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The waiting-room exercise asks what you would do without a number machine and who taught you those rules. Looking for the end of a queue, waiting a turn or asking someone for information are possible examples to examine, not universal rules for every waiting room.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 2
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 4
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 5
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Separate the norm from its source: “wait your turn” is an expectation; family, school and repeated public interactions are possible places where that expectation is learned. Describe the actual setting before generalising.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 2
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 4
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 5
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week3-school-structure",
+      "title": "Change one school rule and trace its effects",
+      "summary": "Examine how linked rules, roles and expectations can shape behaviour.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 7
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 8
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the course’s use of structuralism, institutions such as family, education and media shape and constrain behaviour through social structures. The focus is how arrangements organise behaviour, rather than only an individual person’s motivation.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 7
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The school thought experiment changes one rule: students may choose when to attend. Trace the consequences for coordination, attendance expectations, assessment and other people’s roles. These are hypotheses about a changed system, not a report of a real school experiment.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 7
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": "Name the rule",
+          "text": "The original exercise changes the attendance rule. Keep that change explicit.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "title": "Trace connected roles",
+          "text": "Consider students, teachers, classmates and the timetable. Ask whose actions depend on one another.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "title": "Compare benefits and problems",
+          "text": "Possible freedom for one person may create coordination problems for another. Explain the mechanism instead of assuming everyone benefits equally.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "title": "Check secondary changes",
+          "text": "Ask which other rules would need to change, and what evidence would be required to test your predictions.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week3-school-functions",
+      "title": "Ask what an institution does",
+      "summary": "Distinguish a structure from the function it may perform for society.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 9
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 10
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 11
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A functionalist perspective asks how institutions work together and what their arrangements contribute to society. The deck’s education examples include transmitting knowledge, socialisation, preparation for work and integration into society.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 9
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 10
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A timetable is a structure; coordinating many students is a possible function. A rule’s existence does not by itself prove that it works well for everyone, or that its effects are only beneficial. The slide’s blank examples are prompts for reasoned model explanations.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 9
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 10
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Structure or arrangement",
+          "Possible function to explain"
+        ],
+        "rows": [
+          {
+            "label": "School schedule",
+            "values": [
+              "A timetable organising activities",
+              "Coordinates a large number of students and staff."
+            ]
+          },
+          {
+            "label": "Assessment",
+            "values": [
+              "Exams or graded tasks",
+              "May communicate achievement or certify learning; examine how it is actually used."
+            ]
+          },
+          {
+            "label": "Diploma or certificate",
+            "values": [
+              "A recognised qualification",
+              "May signal that a course or qualification has been completed."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "week3-compare-lenses",
+      "title": "Two questions about the same institution",
+      "summary": "Structuralism asks how an arrangement shapes behaviour; functionalism asks what it does for society.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 7
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 10
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 11
+        }
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These approaches can analyse the same school. A structural question asks how rules, roles and expectations shape behaviour. A functional question asks how arrangements contribute to education and to society more broadly.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 7
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 10
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep the question distinct from the answer. Explaining a possible function does not establish that an arrangement is fair, successful or necessary. A personal reason for attending class would add a different level of explanation.",
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 7
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 10
+            },
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "comparison": {
+        "columns": [
+          "Structural question",
+          "Functional question"
+        ],
+        "rows": [
+          {
+            "label": "Attendance",
+            "values": [
+              "How does an attendance expectation shape students’ behaviour?",
+              "What contribution might regular attendance make to coordinated learning?"
+            ]
+          },
+          {
+            "label": "Assessment",
+            "values": [
+              "How do examination rules influence preparation and behaviour?",
+              "What role does assessment play in communicating or certifying learning?"
+            ]
+          },
+          {
+            "label": "Socialisation",
+            "values": [
+              "Which roles and expectations are students learning?",
+              "How might learning those expectations help people participate in society?"
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/9ad9746825190eb54a0367fc98cb96d3204631791a947986dfa171b97d430d5a.webp",
+          "alt": "Original slide comparing how structuralism explains the shaping of behaviour and how functionalism examines contributions to society.",
+          "caption": "The original week-three slide11 compares the two questions using education. The text below separates a proposed function from proof that an arrangement succeeds.",
+          "width": 1400,
+          "height": 788,
+          "source_refs": [
+            {
+              "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+              "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+              "page": 11,
+              "locator": "media/slide-011-preview.png"
+            }
+          ]
+        }
+      ]
     }
   ],
   "flashcards": [
@@ -591,13 +1111,13 @@
       "back": "A norm guides expected behaviour; a value expresses a shared standard of good or fair.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 7
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 7
         }
       ]
@@ -608,13 +1128,13 @@
       "back": "A belief is accepted as true; a tradition is passed between generations.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 7
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 7
         }
       ]
@@ -625,13 +1145,13 @@
       "back": "An organised system of beliefs, behaviour, rules and relationships structuring social life.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 7
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 7
         }
       ]
@@ -642,8 +1162,8 @@
       "back": "Learning how to behave through social institutions and interactions throughout life.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 20
         }
       ]
@@ -654,8 +1174,8 @@
       "back": "Connecting life experiences with larger social structures and institutions.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 19
         }
       ]
@@ -666,8 +1186,8 @@
       "back": "A perspective focused on how social structures shape and constrain behaviour.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 25
         }
       ]
@@ -678,13 +1198,13 @@
       "back": "A perspective asking what social structures do for society.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 28
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 30
         }
       ]
@@ -695,9 +1215,86 @@
       "back": "A focus on individual meanings and motivations behind behaviour.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 31
+        }
+      ]
+    },
+    {
+      "id": "week3-card-imagination",
+      "front": "What does sociological imagination connect?",
+      "back": "Life experiences with wider social structures and institutions.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "week3-card-socialisation",
+      "front": "Socialisation?",
+      "back": "Learning ways of behaving through institutions and interactions throughout life.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "week3-card-structure",
+      "front": "Structuralism in this course?",
+      "back": "How social structures and institutions shape or constrain behaviour.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "week3-card-function",
+      "front": "Functionalism in this course?",
+      "back": "How institutions work together and what their arrangements contribute to society.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 10
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "week3-card-rule",
+      "front": "Why change one rule in a thought experiment?",
+      "back": "To trace how connected roles, expectations and other rules may be affected.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "week3-card-timetable",
+      "front": "Timetable versus coordination?",
+      "back": "A timetable is an arrangement; coordinating many people is a possible function it performs.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 9
         }
       ]
     }
@@ -715,13 +1312,13 @@
       "explanation": "It describes an expectation about behaviour, not a biological characteristic.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 7
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 7
         }
       ]
@@ -738,13 +1335,13 @@
       "explanation": "A value is a standard used to judge what is good or just.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 7
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 7
         }
       ]
@@ -761,13 +1358,13 @@
       "explanation": "The exercise asks students to generate alternative variables rather than jump to a label.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 17
         },
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 17
         }
       ]
@@ -784,8 +1381,8 @@
       "explanation": "Functionalism asks what an arrangement does, while social action investigates personal meaning.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 33
         }
       ]
@@ -802,13 +1399,13 @@
       "explanation": "Meaning and motivation are central to this perspective.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 31
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 33
         }
       ]
@@ -825,13 +1422,13 @@
       "explanation": "The course focuses on how institutional rules constrain and organise behaviour.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 25
         },
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 26
         }
       ]
@@ -848,8 +1445,8 @@
       "explanation": "It connects the individual experience to institutions and structures.",
       "source_refs": [
         {
-          "id": "5d233eb1658c11a6bd14dc23c41e51ecc2d67b9423830cbee78692fa9ebfa6d8",
-          "sha256": "c7f7911ec47050fe1c17f307d7e52bedca4e4ceb5f5d670feb60d018c3083635",
+          "id": "8809a5ce1820f6aa489e43d20b47136934db21af735a5429a474432f4b57110b",
+          "sha256": "be5f1be20290862a52a18895a1f16e0b0a2979581a453f9c2c3f6d8227bf8e56",
           "page": 19
         }
       ]
@@ -866,9 +1463,157 @@
       "explanation": "The shorter deck stresses evidence and maintaining an open mind.",
       "source_refs": [
         {
-          "id": "ac36a90c3ad6b14b4d69a4d82748eaae267ab51f49cea7286493b7987fd1a9b6",
-          "sha256": "5561fee6afa143a6dfbd35687c6a947ae93025653c24c1aaa299fc2cbf085c6b",
+          "id": "870dc0ab5446b1919812ebf5f71d5e6a2ba6e08e5f9a6804d679c9749c00b695",
+          "sha256": "a41f13c7859aa9aa12349362476cd21006b1d4cbca3d913ac24e3df49f0a58de",
           "page": 16
+        }
+      ]
+    },
+    {
+      "id": "week3-question-imagination",
+      "prompt": "Which question most clearly uses sociological imagination?",
+      "options": [
+        "How might a person’s school experience connect to institutional expectations?",
+        "What is that person’s favourite colour?",
+        "Which opinion should everyone share?"
+      ],
+      "answer": 0,
+      "explanation": "The deck connects experiences with wider structures and institutions.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "week3-question-socialisation",
+      "prompt": "What is the point of asking who taught waiting-room rules?",
+      "options": [
+        "To prove all waiting rooms have identical rules",
+        "To connect learned norms with socialisation",
+        "To claim that all behaviour is fixed at birth"
+      ],
+      "answer": 1,
+      "explanation": "The exercise asks where expectations are learned rather than treating behaviour as purely biological.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 2
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 4
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 5
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "week3-question-structure",
+      "prompt": "Which is a structural question about school?",
+      "options": [
+        "What does one person privately prefer?",
+        "How do attendance rules shape behaviour?",
+        "Which music is most popular?"
+      ],
+      "answer": 1,
+      "explanation": "The course’s structuralism focuses on arrangements that shape behaviour.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 7
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "week3-question-function",
+      "prompt": "Which is a functionalist question about a timetable?",
+      "options": [
+        "What role does it play in coordinating students and staff?",
+        "What is the personal meaning of a favourite lesson?",
+        "Which font does the timetable use?"
+      ],
+      "answer": 0,
+      "explanation": "Functionalism asks what an arrangement contributes, not just how it looks.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 9
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 10
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "week3-question-hypothesis",
+      "prompt": "What should a prediction about freely chosen attendance be called before evidence is collected?",
+      "options": [
+        "A result already established by the exercise",
+        "A hypothesis about possible consequences",
+        "A description of every school"
+      ],
+      "answer": 1,
+      "explanation": "The slide presents a thought experiment, not evidence from a completed real-world intervention.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "week3-question-benefit",
+      "prompt": "Does identifying a possible function prove an arrangement benefits everyone?",
+      "options": [
+        "Yes, by definition",
+        "No; its effects still need examination",
+        "Yes, if the arrangement is old"
+      ],
+      "answer": 1,
+      "explanation": "A proposed contribution does not by itself establish fairness or success for every group.",
+      "source_refs": [
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 9
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 10
+        },
+        {
+          "id": "9a8109d0e538feaf9dbe3ca724cb6fb5a97e0ce7f74d54094f4e7dd7e8c08706",
+          "sha256": "3b54535d8f8399a734df23d34f7ec94b27afbb6086ff90060ecab0568ca0b09f",
+          "page": 11
         }
       ]
     }

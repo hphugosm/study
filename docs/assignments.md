@@ -79,14 +79,27 @@ A reviewed PDF can itself contain an assignment without being a Moodle `assign`
 activity. Such records live separately in canonical `resource_records` and in the
 browser `reviewedResourceAssignments` registry. They use `source_id` + exact
 `sha256`, subject/topic, explicit review/date/language, the original plain-text
-prompt, steps, nonempty source references and a concrete `blocker`. They cannot
-specify an activity version, deadline, calendar type, downloads or a completed
-solution. The stable card ID is `resource-<source_id>` and origin is
+prompt, steps, nonempty source references and a concrete `blocker`. Optional
+`items` pair each original question with its answer and explanation; optional
+`solutions` provide reviewed completed files through the same download UI as
+ordinary assignments. Missing facts remain visible in the blocker alongside the
+available model answers. These records cannot specify an activity version,
+deadline or calendar type. The stable card ID is `resource-<source_id>` and origin is
 `reviewed-resource`, never a fabricated Moodle assignment.
 
-The runtime admits a record only when its exact PDF is still an approved file in
-the current public feed and in the same available, current listed Moodle topic's
-published materials. Removed, held, unavailable, changed or differently filed
+Standalone validation requires the exact primary `source_id`/`sha256` among the
+record references. Every item and completed download must cite a nonempty subset
+of those references; downloads require canonical immutable SHA-named
+`studylo-learning-v1` Release URLs, size and format. Declaring references does not
+approve them. Before displaying the task, runtime checks **every** cited ID/SHA
+against the actual same available, current listed topic's approved materials.
+The primary source also requires the exact current public feed file. An explicitly
+reviewed manual source may instead use its exact published topic material identity
+and canonical Release URL, with `sourceKind: manual` emitted by the catalog
+generator from the validated source index. A record flag cannot grant this
+exception; missing kinds and `moodle-archive` retain the feed requirement. Any
+matching feed file that is excluded, unavailable, changed or filed in another
+topic suppresses the task even for a manual source. Removed, held, unavailable, changed or differently filed
 sources do not display the old task. No extra document fetch is performed. The
 full teacher prompt remains in the task's instructions panel, while missing
 personal inputs remain visible. Relative instructions such as “the day before

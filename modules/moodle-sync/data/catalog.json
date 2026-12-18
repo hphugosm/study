@@ -1183,7 +1183,7 @@
           "origin": "moodle",
           "course_variant": "JU3",
           "section_order": 13,
-          "available": false,
+          "available": true,
           "listed_current": true
         },
         {
@@ -1575,7 +1575,7 @@
         },
         {
           "id": "section-a74b087744b1b66088553d5afdc765e6",
-          "title": "Week 4",
+          "title": "Unit 2: Culture and Identity",
           "index": "subjects/sociology/topics/section-a74b087744b1b66088553d5afdc765e6/index.json",
           "origin": "moodle",
           "course_variant": "JU3",
@@ -1585,7 +1585,7 @@
         },
         {
           "id": "section-b9907b7b7030b067a73af12ce197ff71",
-          "title": "New section",
+          "title": "Term 1 Test",
           "index": "subjects/sociology/topics/section-b9907b7b7030b067a73af12ce197ff71/index.json",
           "origin": "moodle",
           "course_variant": "JU3",
