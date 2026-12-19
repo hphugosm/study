@@ -76,7 +76,9 @@ export function validateResourceAssignment(record){
  if(!Array.isArray(solutions)||solutions.length>12)throw new Error('invalid_assignment_review');
  const downloads=solutions.map(file=>{solutionURL(file);return {id:file.id,title:text(file.title,500),format:file.format,url:file.url,sha256:file.sha256,size:file.size,...(['png','jpg'].includes(file.format)&&file.width!==undefined?{width:file.width,height:file.height}:{}),source_refs:normalizeRefs(file.source_refs,declared)};});
  if(new Set(downloads.map(file=>file.id)).size!==downloads.length)throw new Error('invalid_assignment_solution');
- return {...(items?{items}:{}),...(record.solutions!==undefined?{solutions:downloads}:{}),source_id:record.source_id,sha256:record.sha256,subject:text(record.subject,120),topic:text(record.topic,120),language:record.language,title:text(record.title,500),prompt:text(record.prompt),steps:record.steps.map(step=>text(step)),blocker:text(record.blocker),source_refs};
+ const blocker=record.blocker===undefined?undefined:text(record.blocker);
+ if(blocker===undefined&&(!items?.length||!downloads.length))throw new Error('incomplete_resource_assignment');
+ return {...(items?{items}:{}),...(record.solutions!==undefined?{solutions:downloads}:{}),...(blocker!==undefined?{blocker}:{}),source_id:record.source_id,sha256:record.sha256,subject:text(record.subject,120),topic:text(record.topic,120),language:record.language,title:text(record.title,500),prompt:text(record.prompt),steps:record.steps.map(step=>text(step)),source_refs};
 }
 function deadline(due){if(due===undefined||due===null||due===0)return null;if(!Number.isSafeInteger(due)||due<0||due>253402300799)throw new Error('invalid_assignment_deadline');return {kind:'instant',timestamp:due};}
 function dateDeadline(date){if(typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date)||new Date(date+'T12:00:00Z').toISOString().slice(0,10)!==date)throw new Error('invalid_assignment_date');return {kind:'date',date};}

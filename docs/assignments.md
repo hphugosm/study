@@ -79,11 +79,14 @@ A reviewed PDF can itself contain an assignment without being a Moodle `assign`
 activity. Such records live separately in canonical `resource_records` and in the
 browser `reviewedResourceAssignments` registry. They use `source_id` + exact
 `sha256`, subject/topic, explicit review/date/language, the original plain-text
-prompt, steps, nonempty source references and a concrete `blocker`. Optional
-`items` pair each original question with its answer and explanation; optional
-`solutions` provide reviewed completed files through the same download UI as
-ordinary assignments. Missing facts remain visible in the blocker alongside the
-available model answers. These records cannot specify an activity version,
+prompt, steps and nonempty source references. Incomplete tasks require a concrete
+`blocker`. Optional `items` pair each original question with its answer and
+explanation; optional `solutions` provide reviewed completed files through the
+same download UI as ordinary assignments. A fully reviewed document task may omit
+`blocker` only when both nonempty valid `items` and nonempty valid completed
+`solutions` are supplied. A supplied blocker must remain nonempty plain text;
+missing facts stay visible alongside the available model answers. Omitting the
+blocker does not relax source, review, language or download validation. These records cannot specify an activity version,
 deadline or calendar type. The stable card ID is `resource-<source_id>` and origin is
 `reviewed-resource`, never a fabricated Moodle assignment.
 

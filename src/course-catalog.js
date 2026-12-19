@@ -1856,10 +1856,10 @@ export const courseUnits = [
     "listed_current": true,
     "title": "The Contemporary Period: The Beat Generation",
     "label": "JU3AB",
-    "sourceCount": 2,
-    "lessonCount": 14,
-    "questionCount": 8,
-    "description": "Model interpretations for all 14 tasks in the attached America worksheet, with explanations and practice. These are attachment study preparation, not an official answer key or the student’s personal views. The full Moodle activity instructions remain unread, so this does not establish completion of the whole homework.",
+    "sourceCount": 4,
+    "lessonCount": 19,
+    "questionCount": 15,
+    "description": "Model interpretations for the America and On the Road classroom worksheets. America remains attachment study preparation because its full Moodle activity instructions are unread. On the Road includes all 18 worksheet responses with explanations and a completed PDF. These are illustrative study interpretations, not a personal submission.",
     "materials": [
       {
         "title": "America - model study answers in the original worksheet",
@@ -1868,6 +1868,22 @@ export const courseUnits = [
         "sourceId": "84e27a39b528c3afd273dfbd236ef0f0b65017770acd4a21790609bac59aec07",
         "sha256": "bd864390ed093b9ddeea1cc9d84ff02fc700adbfe805241a188d1ff700ae0b97",
         "sourceKind": "manual"
+      },
+      {
+        "title": "On the Road - model study answers in the original worksheet",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466.pdf",
+        "sourceId": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+        "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+        "sourceKind": "manual"
+      },
+      {
+        "title": "On The Road - Student Worksheet",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761.pdf",
+        "sourceId": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+        "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+        "sourceKind": "moodle"
       },
       {
         "title": "America - Student Worksheet",

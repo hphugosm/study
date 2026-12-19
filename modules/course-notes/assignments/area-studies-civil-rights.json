@@ -1,18 +1,13 @@
 {
   "schema": 1,
-  "records": [],
-  "preparations": [
+  "records": [
     {
       "assignmentId": "a522dbb1e50f18b64cfc3b91a02c1913b0c8034b26d199eb8541a30a0ccd0caf",
       "version": "660998e6aa4d8b7a10afc4cf23ced0b164506a9f23cb8b72cb3c45c6d9bf8431",
       "subject": "area-studies",
       "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
       "language": "en",
-      "scope": "attachment-study-preparation",
       "reviewed": true,
-      "reviewed_on": "2026-12-18",
-      "title": "Civil rights: eight model answers in the original worksheet",
-      "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
       "source_refs": [
         {
           "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
@@ -171,7 +166,15 @@
           ]
         }
       ],
-      "downloads": [
+      "reviewed_on": "2026-12-19",
+      "prompt": "Just a reminder to complete the Civil Rights Movement reading we did in class today with the answers to the questions on the back of the page and bring it to our next class so I can give you full credit.\nFor those of you who missed today, I'm also attaching a copy of it here.\n\nOriginal worksheet instructions:\nRead the following information on the Civil Rights Movement in the United States in the 1950’s and 60’s. Look up any words that you are unsure of, and use all information to answer all of the questions that follow. Please submit the answers in an online submission on Moodle.Working through the court system and mass protest, Americans changed public opinion and secured the passage of civil rights. The National Association for the Advancement of Colored People  had challenged segregation in the courts in the Brown v Board of Education case and continued to challenge segregation in other public areas.  The association had a long history of working to overturn the Plessy v. Ferguson decision of ‘separate-but-equal. The NAACP, working with others, was involved in a number of court cases and protests which led to changes in policy. A turning point in the movement for civil rights for African Americans was the Montgomery Bus Boycott which began at the end of 1955. In Montgomery, Alabama, as in other places, African Americans were forced to sit in the back of public buses or give up their seats if there wasn't a spot for a white person to sit. Rosa Parks challenged the law and was arrested. A young pastor, Dr. Martin Luther King, Jr. was then chosen to lead the fight to boycott the buses. Many African Americans used the bus system, so the boycott severely hurt the economy. The boycott lasted for over a year. African Americans walked to work (an extreme hardship) or organized carpools to make their point. In 1956, the courts declared segregation on Alabama buses to be illegal. Another major event which drew attention to the cause was the 1963 March on Washington. At the march in Washington D.C., Dr Martin Luther King, Jr. gave a speech called \"I Have a Dream\" which inspired blacks and white alike.  The march helped influence public opinion to support civil rights legislation.  The march also demonstrated the power of nonviolent, mass protest.President Johnson was president when much of the legislation to give more rights to African Americans was passed. The Civil Rights Act of 1964 officially prohibited discrimination based on race, color, religion, gender, or national origin.  The act desegregated public places (e.g., hotels, restaurants, movie theaters).  Johnson also helped to  pass the Voting Rights Act of 1965.  The act outlawed literacy tests and other means of keeping African Americans from voting. .  Federal registrars were sent to the South to register voters.  The act resulted in an increase in African American voters.Despite the passage of legislation, there was continued institutional racism, and African Americans were still denied rights. African Americans were not the only ones who wanted protections under the law. Although the Civil Rights Act of 1964 addressed a broad scope of discrimination, the discrimination against people with disabilities would not be addressed until 1973 with the passage of Section 504 of the Rehabilitation Act of 1973.  Section 504 of the Rehabilitation Act of 1973 prohibits discrimination on the basis of disability in federal programs and by recipients of federal financial assistance.  The Individuals with Disabilities Education Act (IDEA), requires that all children with disabilities receive a free, appropriate public education in the least restrictive environment",
+      "steps": [
+        "Read the passage and check unfamiliar vocabulary before comparing your work with the eight model answers.",
+        "Question 6 is an illustrative argument. Adapt it to your own supported judgement rather than treating it as your personal view.",
+        "The Moodle reminder asks you to bring the work to the next class. The worksheet also mentions an online Moodle submission; both original instructions are preserved.",
+        "This is a study model, not an official answer key or a claim that you have read, attended, brought or submitted the work. Nothing is submitted by this website."
+      ],
+      "solutions": [
         {
           "id": "civil-rights-model-docx",
           "title": "Civil Rights Movement — filled original worksheet with model answers",
@@ -220,11 +223,7 @@
       "subject": "area-studies",
       "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
       "language": "en",
-      "scope": "attachment-study-preparation",
       "reviewed": true,
-      "reviewed_on": "2026-12-18",
-      "title": "Civil rights: eight model answers in the original worksheet",
-      "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
       "source_refs": [
         {
           "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
@@ -383,7 +382,15 @@
           ]
         }
       ],
-      "downloads": [
+      "reviewed_on": "2026-12-19",
+      "prompt": "Just a reminder to complete the Civil Rights Movement reading we did in class today with the answers to the questions on the back of the page and bring it to our next class so I can give you full credit.\nFor those of you who missed today, I'm also attaching a copy of it here.\n\nOriginal worksheet instructions:\nRead the following information on the Civil Rights Movement in the United States in the 1950’s and 60’s. Look up any words that you are unsure of, and use all information to answer all of the questions that follow. Please submit the answers in an online submission on Moodle.Working through the court system and mass protest, Americans changed public opinion and secured the passage of civil rights. The National Association for the Advancement of Colored People  had challenged segregation in the courts in the Brown v Board of Education case and continued to challenge segregation in other public areas.  The association had a long history of working to overturn the Plessy v. Ferguson decision of ‘separate-but-equal. The NAACP, working with others, was involved in a number of court cases and protests which led to changes in policy. A turning point in the movement for civil rights for African Americans was the Montgomery Bus Boycott which began at the end of 1955. In Montgomery, Alabama, as in other places, African Americans were forced to sit in the back of public buses or give up their seats if there wasn't a spot for a white person to sit. Rosa Parks challenged the law and was arrested. A young pastor, Dr. Martin Luther King, Jr. was then chosen to lead the fight to boycott the buses. Many African Americans used the bus system, so the boycott severely hurt the economy. The boycott lasted for over a year. African Americans walked to work (an extreme hardship) or organized carpools to make their point. In 1956, the courts declared segregation on Alabama buses to be illegal. Another major event which drew attention to the cause was the 1963 March on Washington. At the march in Washington D.C., Dr Martin Luther King, Jr. gave a speech called \"I Have a Dream\" which inspired blacks and white alike.  The march helped influence public opinion to support civil rights legislation.  The march also demonstrated the power of nonviolent, mass protest.President Johnson was president when much of the legislation to give more rights to African Americans was passed. The Civil Rights Act of 1964 officially prohibited discrimination based on race, color, religion, gender, or national origin.  The act desegregated public places (e.g., hotels, restaurants, movie theaters).  Johnson also helped to  pass the Voting Rights Act of 1965.  The act outlawed literacy tests and other means of keeping African Americans from voting. .  Federal registrars were sent to the South to register voters.  The act resulted in an increase in African American voters.Despite the passage of legislation, there was continued institutional racism, and African Americans were still denied rights. African Americans were not the only ones who wanted protections under the law. Although the Civil Rights Act of 1964 addressed a broad scope of discrimination, the discrimination against people with disabilities would not be addressed until 1973 with the passage of Section 504 of the Rehabilitation Act of 1973.  Section 504 of the Rehabilitation Act of 1973 prohibits discrimination on the basis of disability in federal programs and by recipients of federal financial assistance.  The Individuals with Disabilities Education Act (IDEA), requires that all children with disabilities receive a free, appropriate public education in the least restrictive environment",
+      "steps": [
+        "Read the passage and check unfamiliar vocabulary before comparing your work with the eight model answers.",
+        "Question 6 is an illustrative argument. Adapt it to your own supported judgement rather than treating it as your personal view.",
+        "The Moodle reminder asks you to bring the work to the next class. The worksheet also mentions an online Moodle submission; both original instructions are preserved.",
+        "This is a study model, not an official answer key or a claim that you have read, attended, brought or submitted the work. Nothing is submitted by this website."
+      ],
+      "solutions": [
         {
           "id": "civil-rights-model-docx",
           "title": "Civil Rights Movement — filled original worksheet with model answers",
@@ -426,5 +433,6 @@
         }
       ]
     }
-  ]
+  ],
+  "preparations": []
 }

@@ -351,8 +351,7 @@
               "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
               "page": 2
             }
-          ],
-          "preparation": true
+          ]
         },
         {
           "id": "civil-rights-model-pdf",
@@ -372,8 +371,7 @@
               "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
               "page": 2
             }
-          ],
-          "preparation": true
+          ]
         }
       ]
     }

@@ -659,6 +659,222 @@ export const reviewedAssignmentContent = Object.freeze([
     "version": "ecde193f96af5aff06cff48ec3edd21a4ff12e1b3a20dd8596c18469bb8d34ad"
   },
   {
+    "assignmentId": "a522dbb1e50f18b64cfc3b91a02c1913b0c8034b26d199eb8541a30a0ccd0caf",
+    "version": "660998e6aa4d8b7a10afc4cf23ced0b164506a9f23cb8b72cb3c45c6d9bf8431",
+    "subject": "area-studies",
+    "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
+    "language": "en",
+    "reviewed": true,
+    "source_refs": [
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 1
+      },
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 2
+      }
+    ],
+    "items": [
+      {
+        "id": "civil-rights-1",
+        "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
+        "answer": "b. Working through the court system and mass protests.",
+        "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-2",
+        "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
+        "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
+        "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-3",
+        "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
+        "answer": "b. Putting economic pressure on the city bus company.",
+        "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-4",
+        "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
+        "answer": "c. Voting Rights Act of 1965.",
+        "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-5",
+        "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
+        "answer": "a. Practicing civil disobedience.",
+        "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-6",
+        "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
+        "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
+        "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-7",
+        "prompt": "What was the role and impact of Martin Luther King Jr.?",
+        "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
+        "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-8",
+        "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
+        "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
+        "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ],
+    "reviewed_on": "2026-12-19",
+    "prompt": "Just a reminder to complete the Civil Rights Movement reading we did in class today with the answers to the questions on the back of the page and bring it to our next class so I can give you full credit.\nFor those of you who missed today, I'm also attaching a copy of it here.\n\nOriginal worksheet instructions:\nRead the following information on the Civil Rights Movement in the United States in the 1950’s and 60’s. Look up any words that you are unsure of, and use all information to answer all of the questions that follow. Please submit the answers in an online submission on Moodle.Working through the court system and mass protest, Americans changed public opinion and secured the passage of civil rights. The National Association for the Advancement of Colored People  had challenged segregation in the courts in the Brown v Board of Education case and continued to challenge segregation in other public areas.  The association had a long history of working to overturn the Plessy v. Ferguson decision of ‘separate-but-equal. The NAACP, working with others, was involved in a number of court cases and protests which led to changes in policy. A turning point in the movement for civil rights for African Americans was the Montgomery Bus Boycott which began at the end of 1955. In Montgomery, Alabama, as in other places, African Americans were forced to sit in the back of public buses or give up their seats if there wasn't a spot for a white person to sit. Rosa Parks challenged the law and was arrested. A young pastor, Dr. Martin Luther King, Jr. was then chosen to lead the fight to boycott the buses. Many African Americans used the bus system, so the boycott severely hurt the economy. The boycott lasted for over a year. African Americans walked to work (an extreme hardship) or organized carpools to make their point. In 1956, the courts declared segregation on Alabama buses to be illegal. Another major event which drew attention to the cause was the 1963 March on Washington. At the march in Washington D.C., Dr Martin Luther King, Jr. gave a speech called \"I Have a Dream\" which inspired blacks and white alike.  The march helped influence public opinion to support civil rights legislation.  The march also demonstrated the power of nonviolent, mass protest.President Johnson was president when much of the legislation to give more rights to African Americans was passed. The Civil Rights Act of 1964 officially prohibited discrimination based on race, color, religion, gender, or national origin.  The act desegregated public places (e.g., hotels, restaurants, movie theaters).  Johnson also helped to  pass the Voting Rights Act of 1965.  The act outlawed literacy tests and other means of keeping African Americans from voting. .  Federal registrars were sent to the South to register voters.  The act resulted in an increase in African American voters.Despite the passage of legislation, there was continued institutional racism, and African Americans were still denied rights. African Americans were not the only ones who wanted protections under the law. Although the Civil Rights Act of 1964 addressed a broad scope of discrimination, the discrimination against people with disabilities would not be addressed until 1973 with the passage of Section 504 of the Rehabilitation Act of 1973.  Section 504 of the Rehabilitation Act of 1973 prohibits discrimination on the basis of disability in federal programs and by recipients of federal financial assistance.  The Individuals with Disabilities Education Act (IDEA), requires that all children with disabilities receive a free, appropriate public education in the least restrictive environment",
+    "steps": [
+      "Read the passage and check unfamiliar vocabulary before comparing your work with the eight model answers.",
+      "Question 6 is an illustrative argument. Adapt it to your own supported judgement rather than treating it as your personal view.",
+      "The Moodle reminder asks you to bring the work to the next class. The worksheet also mentions an online Moodle submission; both original instructions are preserved.",
+      "This is a study model, not an official answer key or a claim that you have read, attended, brought or submitted the work. Nothing is submitted by this website."
+    ],
+    "solutions": [
+      {
+        "id": "civil-rights-model-docx",
+        "title": "Civil Rights Movement — filled original worksheet with model answers",
+        "format": "docx",
+        "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
+        "size": 3266275,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-model-pdf",
+        "title": "Civil Rights Movement — filled model answers (PDF)",
+        "format": "pdf",
+        "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
+        "size": 264325,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
     "assignmentId": "a927a951628dcfe0f60ec18c6080045ad26fe9bba7cb4fdbec0ec8333f01996e",
     "version": "c83bdbe1614181718827dfba7948aa50726384552d620c4723401b3f57785f3a",
     "subject": "law",
@@ -1593,6 +1809,222 @@ export const reviewedAssignmentContent = Object.freeze([
     "subject": "chemistry",
     "topic": "section-7c81652c3859af6be5d57780191a659f",
     "version": "bd3182c2f790b3af6a9341e5b4bb3a7184147ca0e945ea1fd35c97dd9b2a7808"
+  },
+  {
+    "assignmentId": "fdc3718609dda49013035a6de86053f13058072f992a4c4f06b0da0b1f9c7ce5",
+    "version": "c99fc9b6225be0db269887be124d7dbee3a8282e85efce3c5eb35ec5a4904501",
+    "subject": "area-studies",
+    "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
+    "language": "en",
+    "reviewed": true,
+    "source_refs": [
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 1
+      },
+      {
+        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+        "page": 2
+      }
+    ],
+    "items": [
+      {
+        "id": "civil-rights-1",
+        "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
+        "answer": "b. Working through the court system and mass protests.",
+        "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-2",
+        "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
+        "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
+        "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-3",
+        "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
+        "answer": "b. Putting economic pressure on the city bus company.",
+        "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-4",
+        "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
+        "answer": "c. Voting Rights Act of 1965.",
+        "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-5",
+        "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
+        "answer": "a. Practicing civil disobedience.",
+        "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-6",
+        "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
+        "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
+        "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-7",
+        "prompt": "What was the role and impact of Martin Luther King Jr.?",
+        "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
+        "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-8",
+        "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
+        "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
+        "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ],
+    "reviewed_on": "2026-12-19",
+    "prompt": "Just a reminder to complete the Civil Rights Movement reading we did in class today with the answers to the questions on the back of the page and bring it to our next class so I can give you full credit.\nFor those of you who missed today, I'm also attaching a copy of it here.\n\nOriginal worksheet instructions:\nRead the following information on the Civil Rights Movement in the United States in the 1950’s and 60’s. Look up any words that you are unsure of, and use all information to answer all of the questions that follow. Please submit the answers in an online submission on Moodle.Working through the court system and mass protest, Americans changed public opinion and secured the passage of civil rights. The National Association for the Advancement of Colored People  had challenged segregation in the courts in the Brown v Board of Education case and continued to challenge segregation in other public areas.  The association had a long history of working to overturn the Plessy v. Ferguson decision of ‘separate-but-equal. The NAACP, working with others, was involved in a number of court cases and protests which led to changes in policy. A turning point in the movement for civil rights for African Americans was the Montgomery Bus Boycott which began at the end of 1955. In Montgomery, Alabama, as in other places, African Americans were forced to sit in the back of public buses or give up their seats if there wasn't a spot for a white person to sit. Rosa Parks challenged the law and was arrested. A young pastor, Dr. Martin Luther King, Jr. was then chosen to lead the fight to boycott the buses. Many African Americans used the bus system, so the boycott severely hurt the economy. The boycott lasted for over a year. African Americans walked to work (an extreme hardship) or organized carpools to make their point. In 1956, the courts declared segregation on Alabama buses to be illegal. Another major event which drew attention to the cause was the 1963 March on Washington. At the march in Washington D.C., Dr Martin Luther King, Jr. gave a speech called \"I Have a Dream\" which inspired blacks and white alike.  The march helped influence public opinion to support civil rights legislation.  The march also demonstrated the power of nonviolent, mass protest.President Johnson was president when much of the legislation to give more rights to African Americans was passed. The Civil Rights Act of 1964 officially prohibited discrimination based on race, color, religion, gender, or national origin.  The act desegregated public places (e.g., hotels, restaurants, movie theaters).  Johnson also helped to  pass the Voting Rights Act of 1965.  The act outlawed literacy tests and other means of keeping African Americans from voting. .  Federal registrars were sent to the South to register voters.  The act resulted in an increase in African American voters.Despite the passage of legislation, there was continued institutional racism, and African Americans were still denied rights. African Americans were not the only ones who wanted protections under the law. Although the Civil Rights Act of 1964 addressed a broad scope of discrimination, the discrimination against people with disabilities would not be addressed until 1973 with the passage of Section 504 of the Rehabilitation Act of 1973.  Section 504 of the Rehabilitation Act of 1973 prohibits discrimination on the basis of disability in federal programs and by recipients of federal financial assistance.  The Individuals with Disabilities Education Act (IDEA), requires that all children with disabilities receive a free, appropriate public education in the least restrictive environment",
+    "steps": [
+      "Read the passage and check unfamiliar vocabulary before comparing your work with the eight model answers.",
+      "Question 6 is an illustrative argument. Adapt it to your own supported judgement rather than treating it as your personal view.",
+      "The Moodle reminder asks you to bring the work to the next class. The worksheet also mentions an online Moodle submission; both original instructions are preserved.",
+      "This is a study model, not an official answer key or a claim that you have read, attended, brought or submitted the work. Nothing is submitted by this website."
+    ],
+    "solutions": [
+      {
+        "id": "civil-rights-model-docx",
+        "title": "Civil Rights Movement — filled original worksheet with model answers",
+        "format": "docx",
+        "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
+        "size": 3266275,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "civil-rights-model-pdf",
+        "title": "Civil Rights Movement — filled model answers (PDF)",
+        "format": "pdf",
+        "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
+        "size": 264325,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
+        "source_refs": [
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 1
+          },
+          {
+            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
+            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
+            "page": 2
+          }
+        ]
+      }
+    ]
   }
 ]);
 
@@ -1774,218 +2206,6 @@ export const reviewedAssignmentPreparations = [
             "sha256": "4d08ccc97f68b247d304e8b3360df480003deda781ff0ec6bd92c69d07ce7578",
             "page": 1,
             "locator": "původní zadání, vzorec 9; vykreslená strana 1"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "assignmentId": "a522dbb1e50f18b64cfc3b91a02c1913b0c8034b26d199eb8541a30a0ccd0caf",
-    "version": "660998e6aa4d8b7a10afc4cf23ced0b164506a9f23cb8b72cb3c45c6d9bf8431",
-    "subject": "area-studies",
-    "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
-    "language": "en",
-    "scope": "attachment-study-preparation",
-    "reviewed": true,
-    "reviewed_on": "2026-12-18",
-    "title": "Civil rights: eight model answers in the original worksheet",
-    "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
-    "source_refs": [
-      {
-        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-        "page": 1
-      },
-      {
-        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-        "page": 2
-      }
-    ],
-    "items": [
-      {
-        "id": "civil-rights-1",
-        "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
-        "answer": "b. Working through the court system and mass protests.",
-        "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-2",
-        "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
-        "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
-        "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-3",
-        "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
-        "answer": "b. Putting economic pressure on the city bus company.",
-        "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-4",
-        "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
-        "answer": "c. Voting Rights Act of 1965.",
-        "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-5",
-        "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
-        "answer": "a. Practicing civil disobedience.",
-        "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-6",
-        "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
-        "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
-        "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-7",
-        "prompt": "What was the role and impact of Martin Luther King Jr.?",
-        "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
-        "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-8",
-        "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
-        "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
-        "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      }
-    ],
-    "downloads": [
-      {
-        "id": "civil-rights-model-docx",
-        "title": "Civil Rights Movement — filled original worksheet with model answers",
-        "format": "docx",
-        "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
-        "size": 3266275,
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-model-pdf",
-        "title": "Civil Rights Movement — filled model answers (PDF)",
-        "format": "pdf",
-        "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
-        "size": 264325,
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
           }
         ]
       }
@@ -2383,223 +2603,433 @@ export const reviewedAssignmentPreparations = [
         ]
       }
     ]
-  },
-  {
-    "assignmentId": "fdc3718609dda49013035a6de86053f13058072f992a4c4f06b0da0b1f9c7ce5",
-    "version": "c99fc9b6225be0db269887be124d7dbee3a8282e85efce3c5eb35ec5a4904501",
-    "subject": "area-studies",
-    "topic": "section-17a30bffaa4a18aa8702ebe923c2a7fc",
-    "language": "en",
-    "scope": "attachment-study-preparation",
-    "reviewed": true,
-    "reviewed_on": "2026-12-18",
-    "title": "Civil rights: eight model answers in the original worksheet",
-    "description": "All eight questions in the supplied worksheet are answered directly in its original layout. The opinion response is an illustrative model, not your personal view. The complete Moodle activity instructions remain unread, so this attachment preparation does not establish completion of the entire homework. Check the class label and exact deadline above.",
-    "source_refs": [
-      {
-        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-        "page": 1
-      },
-      {
-        "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-        "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-        "page": 2
-      }
-    ],
-    "items": [
-      {
-        "id": "civil-rights-1",
-        "prompt": "African Americans secured passage of civil rights legislation by\na. Electing African-Americans to the United States Congress\nb. Working through the court system and mass protests\nc. Using violence to get their rights",
-        "answer": "b. Working through the court system and mass protests.",
-        "explanation": "The reading presents court challenges by the NAACP and nonviolent mass action as complementary methods. It does not identify violence or simply electing members of Congress as the answer.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-2",
-        "prompt": "The Civil Rights Act of 1964\na. Promoted the election of African-Americans to public office\nb. Was signed into law by President John F. Kennedy\nc. Prohibited discrimination based on race, religion, national origin, and gender",
-        "answer": "c. Prohibited discrimination based on race, religion, national origin, and gender.",
-        "explanation": "This is the best option in the worksheet. President Lyndon B. Johnson, not Kennedy, signed the act in 1964. Legal precision: different titles covered different settings; Title VII included sex discrimination in employment, whereas Title II addressed race, color, religion and national origin in covered public accommodations. Source check: National Archives: Civil Rights Act, Titles II and VII — https://www.archives.gov/milestone-documents/civil-rights-act.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-3",
-        "prompt": "The goal of the Montgomery Bus Boycott of 1955 was to protest segregation on city buses by\na. Placing political pressure on the city leaders to outlaw segregation.\nb. Putting economic pressure on the city bus company\nc. Threatening several class action lawsuits against the city",
-        "answer": "b. Putting economic pressure on the city bus company.",
-        "explanation": "A boycott means refusing to buy or use a service. Walking and carpools reduced bus fares, creating economic pressure to end segregated seating. Court action also mattered, but the question asks about the boycott's method.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-4",
-        "prompt": "Look at the chart to the right. The changes are a direct result of\na. The Supreme Court decision in Brown vs. Board of Education\nb. The Civil Rights Act of 1964\nc. Voting Rights Act of 1965",
-        "answer": "c. Voting Rights Act of 1965.",
-        "explanation": "The chart concerns voter registration, the area directly addressed by the act. The reading links the removal of discriminatory voting barriers and federal registration work to increased registration. For example, the worksheet shows Alabama rising from 66,000 registered African-American voters in 1960 to 250,000 in 1966. The chart supports the increase; it does not by itself prove that every change had only one cause.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-5",
-        "prompt": "\"I have been arrested on a charge of parading without a permit.  Now, there is nothing wrong in having an ordinance which requires a permit for a parade.  But such an ordinance becomes unjust when it is used to maintain segregation and to deny citizens the First-Amendment privilege of peaceful assembly and protest.\"\n\nIn this quote, Martin Luther King Jr. is explaining his justification for\na. Practicing civil disobedience\nb. Organizing a bus boycott\nc. Using speeches to get his messages out",
-        "answer": "a. Practicing civil disobedience.",
-        "explanation": "King distinguishes a general permit rule from its unjust use to enforce segregation and prevent peaceful protest. Deliberately disobeying such an unjust restriction is civil disobedience. The quotation is not specifically about refusing to ride buses.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-6",
-        "prompt": "Which of the events of the Civil Rights Movement stated in the text had the most impact on America and why?",
-        "answer": "Illustrative model argument: the Voting Rights Act of 1965 had the greatest impact when impact is measured by access to political participation. By removing discriminatory voting barriers and enabling federal registration work, it helped more African Americans influence who governed them. The worksheet's Alabama and Mississippi figures show large increases in registration between 1960 and 1966. Voting could also help communities press for further reforms. This is one defensible judgement, not an objective ranking or the student's personal view; a well-supported argument for another event could also be valid.",
-        "explanation": "The argument states a criterion, selects an event, gives evidence and explains why the change mattered. The student can choose a different event and justify that choice with the text.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-7",
-        "prompt": "What was the role and impact of Martin Luther King Jr.?",
-        "answer": "Martin Luther King Jr. was a leading organizer and public advocate of nonviolent civil rights protest. He helped lead the Montgomery Bus Boycott and delivered the “I Have a Dream” speech at the 1963 March on Washington. His leadership helped mobilize participants, draw national attention to injustice and build support for civil rights legislation. His explanation of civil disobedience defended peaceful resistance to unjust restrictions. He worked within a wider movement involving the NAACP, local organizers and many ordinary people; he did not secure the reforms alone.",
-        "explanation": "The answer links his actions to their effects while recognizing the wider movement. It does not attribute acts of Congress or court judgements to King personally.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-8",
-        "prompt": "Explain the relationship between these two court cases: Brown v. Board of Education and Plessy v. Ferguson. (Use other resources if necessary.)",
-        "answer": "Plessy v. Ferguson (1896) upheld a Louisiana law requiring racial separation in railway travel and accepted the “separate but equal” doctrine. Brown v. Board of Education (1954) rejected that doctrine in public education: racially segregated public schools violated the Fourteenth Amendment's Equal Protection Clause even if their physical facilities were equal. Brown therefore repudiated the use of Plessy's principle to justify segregated public schools. It was a major reversal of the legal basis of segregation, not an immediate end to every form of segregation.",
-        "explanation": "Compare the original setting, the legal principle and Brown's specific public-school holding. Sources: National Archives, Plessy judgement and Brown opinion, especially Brown's discussion of equal protection and public education. Source check: National Archives: Plessy v. Ferguson (1896) — https://www.archives.gov/milestone-documents/plessy-v-ferguson; National Archives: Brown v. Board of Education (1954) — https://www.archives.gov/milestone-documents/brown-v-board-of-education.",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      }
-    ],
-    "downloads": [
-      {
-        "id": "civil-rights-model-docx",
-        "title": "Civil Rights Movement — filled original worksheet with model answers",
-        "format": "docx",
-        "sha256": "4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a",
-        "size": 3266275,
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/4f225246a5fb1f380e0ca3af616ce53dad82027b63a7a1590b26330d388be58a.docx",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      },
-      {
-        "id": "civil-rights-model-pdf",
-        "title": "Civil Rights Movement — filled model answers (PDF)",
-        "format": "pdf",
-        "sha256": "31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f",
-        "size": 264325,
-        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/31ed4a898685a6c7cd91f590917352e2528509b8dd9b28bec561b55a5142955f.pdf",
-        "source_refs": [
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 1
-          },
-          {
-            "id": "9b96589ecd5ced8f8f4eda9918a9a491b3dee77fa0c8731e2da43a9755e2d2cf",
-            "sha256": "006bb03a4240a96cdd87d40f4466d73e68cc7153fbfa568e8ad628862c05841e",
-            "page": 2
-          }
-        ]
-      }
-    ]
   }
 ];
 
 // Reviewed tasks explicitly stated in a source document, not Moodle assign rows.
 export const reviewedResourceAssignments = Object.freeze([
+  {
+    "source_id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+    "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+    "subject": "american-literature",
+    "topic": "section-2b88f23209d4728e0ab25616018090e0",
+    "language": "en",
+    "reviewed": true,
+    "reviewed_on": "2026-12-19",
+    "title": "On the Road: model worksheet answers",
+    "prompt": "On The Road by Jack Kerouac\nStudent Worksheet\n\nExcerpt 1 (probably the most famous passage of text in the novel)\n\n1. How does the narrator romanticize unconventional people?\n\n2. Why does Kerouac repeat the word “mad” several times?\n\n3. What does the phrase “American Night” suggest about America in this passage?\n\n4. How does Kerouac portray youthful energy and excitement in this passage?\n\n5. Do you think the narrator’s idea of “the mad ones” is inspiring, dangerous, or both? Explain.\n\n6. Why are the characters drawn to extreme experiences and intense emotions?\n\n7. In what ways does the excerpt reflect Beat Generation values?\n\n8. How does the passage challenge traditional ideas of success or stability?\n\n9. Why do you think this passage has become one of the most famous sections of On the Road?\n\nExcerpt 2\n\n1. How does this passage explore the theme of dissatisfaction in American life?\n\n2. In what ways does the narrator judge the girl and her lifestyle?\n\n3. How does Kerouac portray small-town or conventional American life?\n\n4. What does the narrator believe people are “aching to do”?\n\n5. What does the passage suggest about loneliness and isolation?\n\n6. How does the passage reflect Beat Generation ideas about conformity and freedom?\n\n7. Is the narrator fair in his judgment of the girl? Why or why not?\n\n8. Could the girl’s simple life actually contain happiness that the narrator cannot understand?\n\nCompare this passage’s view of America with the “mad ones” passage (from excerpt 1) earlier in the novel.",
+    "steps": [
+      "Read both classroom excerpts in an authorised source.",
+      "Distinguish the narrator’s judgments from what the passage establishes.",
+      "Use the model interpretations for study; personal opinions may differ."
+    ],
+    "source_refs": [
+      {
+        "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+        "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+        "page": 1
+      },
+      {
+        "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+        "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+        "page": 2
+      },
+      {
+        "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+        "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+        "page": 1
+      },
+      {
+        "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+        "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+        "page": 2
+      }
+    ],
+    "items": [
+      {
+        "id": "on-the-road-excerpt-1-1",
+        "prompt": "How does the narrator romanticize unconventional people?",
+        "answer": "Passionate rebels; extraordinary lives; almost heroic figures.",
+        "explanation": "The narrator selects restless, unconventional people as his ideal companions and surrounds them with spectacular light imagery. His admiration is a perspective, not proof that every action is admirable.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 1 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 1 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-2",
+        "prompt": "Why does Kerouac repeat the word “mad” several times?",
+        "answer": "Intensity; desire; urgency; insistent, speech-like rhythm.",
+        "explanation": "The repeated adjective links living, talking and spiritual longing in a rhythmic list. In this context it chiefly conveys intense appetite for experience; it is not a clinical diagnosis.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 2 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 2 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-3",
+        "prompt": "What does the phrase “American Night” suggest about America in this passage?",
+        "answer": "Restlessness; mystery; uncertainty; possibility mixed with unease.",
+        "explanation": "The national nighttime setting broadens the private story into a vision of America. The surrounding swirl, dust and later sadness make uncertainty and possible harm part of that vision, alongside excitement.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 3 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 3 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-4",
+        "prompt": "How does Kerouac portray youthful energy and excitement in this passage?",
+        "answer": "Dancing; rushing; repetition; explosive fireworks imagery.",
+        "explanation": "Rapid movement, repeated words and an extended comparison with brilliant fireworks make the people seem intensely alive. Fireworks also provide a useful basis for discussing how brief such brilliance may be.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 4 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 4 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-5",
+        "prompt": "Do you think the narrator’s idea of “the mad ones” is inspiring, dangerous, or both? Explain.",
+        "answer": "Model view - both: creative freedom; recklessness and possible burnout.",
+        "explanation": "One defensible model view admires enthusiasm and originality while noticing risky behaviour and the passage’s anticipation of later sadness. This is an illustrative argument, not the learner’s personal opinion.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 5 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 5 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-6",
+        "prompt": "Why are the characters drawn to extreme experiences and intense emotions?",
+        "answer": "Escape routine; feel alive; seek connection, meaning and fulfilment.",
+        "explanation": "Their appetite for conversation, adventure and intense experience suggests resistance to an ordinary, restricted life. The language of wanting everything and seeking salvation also makes the search emotional and spiritual.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 6 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 6 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-7",
+        "prompt": "In what ways does the excerpt reflect Beat Generation values?",
+        "answer": "Nonconformity; spontaneity; freedom; intensity; spiritual searching.",
+        "explanation": "The admired outsiders pursue immediate experience and unconventional relationships rather than respectable routine. These are values represented by this passage, not a claim that every Beat writer or every rebel behaved identically.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 7 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 7 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-8",
+        "prompt": "How does the passage challenge traditional ideas of success or stability?",
+        "answer": "Experiences over wealth; passion over respectability and security.",
+        "explanation": "The narrator praises vivid living and unusual people instead of using employment, money or settled domestic life as his measure of success. This challenges conventional priorities without proving that stability has no value.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 8 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 8 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-1-9",
+        "prompt": "Why do you think this passage has become one of the most famous sections of On the Road?",
+        "answer": "Model reading - memorable imagery; musical rhythm; youthful longing.",
+        "explanation": "A plausible explanation is the combination of recognisable longing for a fuller life with highly memorable rhythm and visual imagery. This is an interpretation of its appeal, not a documented survey of readers.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1,
+            "locator": "Excerpt 1, question 9 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 1,
+            "locator": "Excerpt 1, question 9 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-1",
+        "prompt": "How does this passage explore the theme of dissatisfaction in American life?",
+        "answer": "Unfulfilled desires; repetitive routines; uncertainty about life’s direction.",
+        "explanation": "The conversation moves from ordinary leisure to questions about what people really want. The narrator reads the girl’s routines as signs of unfulfilled desire, and the final questions leave fulfilment unresolved.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 1 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 1 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-2",
+        "prompt": "In what ways does the narrator judge the girl and her lifestyle?",
+        "answer": "Physically attractive, yet dull, passive and lost - in his judgment.",
+        "explanation": "His attention begins with her appearance, then turns to harsh judgments about her conversation and desires. These assessments belong to the narrator; the reader need not accept them as an objective account of her entire life.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 2 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 2 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-3",
+        "prompt": "How does Kerouac portray small-town or conventional American life?",
+        "answer": "Through the narrator: repetition, limited horizons and social expectations.",
+        "explanation": "Porch sitting, family routines and familiar leisure recur in the conversation. The narrator interprets these patterns as constrained and unsatisfying, but the passage does not establish that all small-town lives are unhappy.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 3 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 3 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-4",
+        "prompt": "What does the narrator believe people are “aching to do”?",
+        "answer": "Fulfil desires; seek intimacy and sexual freedom; live more fully.",
+        "explanation": "His questions about boyfriends and sex suggest suppressed intimacy and sexual desire. The later shift to what everyone wants broadens this into a search for fuller living; the passage does not supply one definite universal answer.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 4 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 4 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-5",
+        "prompt": "What does the passage suggest about loneliness and isolation?",
+        "answer": "Emotional distance; unspoken desires; company without real understanding.",
+        "explanation": "People can speak and share a bus yet fail to understand one another. The narrator’s forceful questions do not establish closeness, and the girl’s uncertainty leaves an emotional gap between them.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 5 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 5 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-6",
+        "prompt": "How does the passage reflect Beat Generation ideas about conformity and freedom?",
+        "answer": "Expected routines versus self-discovery, desire and freely chosen experience.",
+        "explanation": "The narrator contrasts socially expected behaviour with discovering and expressing one’s desires. His own assumption that freedom must look like his preferred lifestyle can also be questioned.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 6 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 6 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-7",
+        "prompt": "Is the narrator fair in his judgment of the girl? Why or why not?",
+        "answer": "Model view - not entirely: limited knowledge; objectification; projected values.",
+        "explanation": "One defensible response is that a brief conversation cannot reveal the girl’s entire inner life. His focus on her body and insistence on his own standard of excitement make his judgment partial and condescending.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 7 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 7 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-excerpt-2-8",
+        "prompt": "Could the girl’s simple life actually contain happiness that the narrator cannot understand?",
+        "answer": "Model view - possibly: family, familiarity and security; evidence remains limited.",
+        "explanation": "The question permits an alternative interpretation: ordinary routines may contain forms of satisfaction the narrator overlooks. The text reports his impression of her unhappiness; it does not prove either that she is happy or that her whole life is empty.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Excerpt 2, question 8 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Excerpt 2, question 8 - model interpretation"
+          }
+        ]
+      },
+      {
+        "id": "on-the-road-comparison",
+        "prompt": "Compare this passage’s view of America with the “mad ones” passage (from excerpt 1) earlier in the novel.",
+        "answer": "First: ecstatic rebellion, with hints of burnout. Second: stalled conformity, unmet desires. Both: hunger for meaning.",
+        "explanation": "The first passage celebrates unusual people through movement and fireworks, while already anticipating sadness. The second centres on repetitive routines, difficult communication and uncertain desire. Both ask what a fuller life might be, but neither establishes that all excitement brings fulfilment or all routine prevents it.",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2,
+            "locator": "Comparison of excerpts 1 and 2 - original task"
+          },
+          {
+            "id": "85d08d35e8f40f9f14fcb59c36e334f7a82de915ec179ddb8211a47a91704fa2",
+            "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+            "page": 2,
+            "locator": "Comparison of excerpts 1 and 2 - model interpretation"
+          }
+        ]
+      }
+    ],
+    "solutions": [
+      {
+        "id": "on-the-road-model-filled-pdf",
+        "title": "On the Road: all 18 model answers in the original worksheet",
+        "format": "pdf",
+        "sha256": "6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466",
+        "size": 58054,
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/6614204b38151347f0d75105f71d50494fa44b40906daceb8154a4414f9f5466.pdf",
+        "source_refs": [
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 1
+          },
+          {
+            "id": "4a6c664dd1f5f648e02273184a8eb986350abd431d1e355118737a8dc43c9aa6",
+            "sha256": "d69658f1ce1e041cb0b0d81eff898062803e5d9b2ea60dac67943ff3ef60a761",
+            "page": 2
+          }
+        ]
+      }
+    ]
+  },
   {
     "source_id": "4c77844aadb1cbfdbac1d1803f5075cf08716eaccc266e0b570c46b0427b1609",
     "sha256": "7bda676920b10031768bac0707aaced702d3d76f46c3970aa152f7e364b64e23",
