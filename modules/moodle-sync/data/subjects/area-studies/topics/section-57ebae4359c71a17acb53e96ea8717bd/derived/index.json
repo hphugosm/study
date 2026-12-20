@@ -8,11 +8,19 @@
       "title": "Northeast",
       "kind": "notes",
       "path": "data/subjects/area-studies/topics/section-57ebae4359c71a17acb53e96ea8717bd/derived/course-notes-v1/notes.json",
-      "sha256": "cbd46bd217359950e366bc00d896a5ac03ee4e02b71b0f2d7531aac55129ba03",
+      "sha256": "7893859ae04341c799d11079058e8acf9499b1827ca2ea6c57a119694558d697",
       "source_refs": [
         {
           "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
           "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5"
+        },
+        {
+          "id": "59198fe8b258a8ad4b2bb27a78ce52b581b6de10bf809bda5f9a2484e4366226",
+          "sha256": "0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105"
+        },
+        {
+          "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+          "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec"
         }
       ],
       "review_status": "approved"

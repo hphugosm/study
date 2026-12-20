@@ -986,6 +986,24 @@
       "source_sha256": "67036632a342c8de78ea43f70463254f7155efd81367d2256e79e3f567fd9053"
     },
     {
+      "kind": "solution",
+      "name": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.docx",
+      "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+      "size": 9138,
+      "format": "docx",
+      "source_sha256s": [
+        "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+        "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec"
+      ]
+    },
+    {
+      "kind": "extraction",
+      "name": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.zip",
+      "sha256": "b86a40f10937e030cd0fe56b702527b027cfb48075735f60ecf05f86c02f91e7",
+      "size": 261417,
+      "source_sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec"
+    },
+    {
       "name": "672f632912a8b22851b55cfe1549dbf1de0660888707524fef3518d31fce362c.webp",
       "sha256": "672f632912a8b22851b55cfe1549dbf1de0660888707524fef3518d31fce362c",
       "size": 67488,
@@ -2388,6 +2406,17 @@
       "source_sha256": "f9e0680102fb1d7b65f9fa7098fe7e6a02fddcc47e2b6446edecd00b791c6af9"
     },
     {
+      "kind": "solution",
+      "name": "f9f40926020e19457c6e263222c4a5aff7fecf3a034d6e0828b717eafa180498.pdf",
+      "sha256": "f9f40926020e19457c6e263222c4a5aff7fecf3a034d6e0828b717eafa180498",
+      "size": 73903,
+      "format": "pdf",
+      "source_sha256s": [
+        "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+        "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec"
+      ]
+    },
+    {
       "name": "fa2e67384b9435882d2127e21b357a7c6a137962798ab464c3a43b7049f4b79b.webp",
       "sha256": "fa2e67384b9435882d2127e21b357a7c6a137962798ab464c3a43b7049f4b79b",
       "size": 52926,
@@ -2899,6 +2928,13 @@
       "sha256": "6e625b560a41b63515aae700d813e867fb2ab879b28c05fe32596bbd58cd1095",
       "size": 1164,
       "units": 1
+    },
+    {
+      "path": "extracted/671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.json",
+      "sha256": "97727ec84c32f541fec8c33231eadc90c2f95270d43c2a09124a7c2ab6d99107",
+      "size": 9349,
+      "source_sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+      "units": 27
     },
     {
       "source_sha256": "6ad1f35bbc63d41bd1d0893b621dcf8fe48286011aede358384661760a81b654",
@@ -3566,11 +3602,11 @@
     "flashcards": 547,
     "figures": 93,
     "steps": 332,
-    "solutions": 26
+    "solutions": 28
   },
   "extraction": {
-    "approved_unique_sources": 162,
-    "approved_entries": 164,
+    "approved_unique_sources": 163,
+    "approved_entries": 165,
     "privacy_scope": "approved_public_sources_only",
     "ocr": "fallible_transcription"
   }

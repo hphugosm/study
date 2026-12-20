@@ -146,7 +146,7 @@ export const courseUnits = [
     "listed_current": true,
     "title": "Northeast",
     "label": "JU3",
-    "sourceCount": 2,
+    "sourceCount": 3,
     "lessonCount": 4,
     "questionCount": 6,
     "description": "How did accusations become a public crisis in Salem in 1692? Follow the reading’s account of belief, evidence and social change, then separate what people claimed from what could be checked.",
@@ -157,6 +157,14 @@ export const courseUnits = [
         "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105.odt",
         "sourceId": "59198fe8b258a8ad4b2bb27a78ce52b581b6de10bf809bda5f9a2484e4366226",
         "sha256": "0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105",
+        "sourceKind": "manual"
+      },
+      {
+        "title": "Salem Witch Trials - model study answers in the original worksheet",
+        "description": "Původní schválený zdroj",
+        "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.docx",
+        "sourceId": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+        "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
         "sourceKind": "manual"
       },
       {

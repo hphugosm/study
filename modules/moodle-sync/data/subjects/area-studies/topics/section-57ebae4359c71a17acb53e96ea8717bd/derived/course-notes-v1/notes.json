@@ -21,6 +21,14 @@
       "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105.odt",
       "extraction_url": "./extracted/0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105.json",
       "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/0f6f6b99cc019ff6da097caf99045de9d61ae7074618e480842b080e42d91105.zip"
+    },
+    {
+      "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+      "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+      "title": "Salem Witch Trials - model study answers in the original worksheet",
+      "url": "https://github.com/hphugosm/study/releases/download/studylo-materials-v1/671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.docx",
+      "extraction_url": "./extracted/671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.json",
+      "archive_url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.zip"
     }
   ],
   "lessons": [
@@ -59,7 +67,67 @@
           ]
         }
       ],
-      "summary": "Widespread belief in witchcraft shaped how Salem’s community interpreted unusual behaviour and accepted accusations."
+      "summary": "Widespread belief in witchcraft shaped how Salem’s community interpreted unusual behaviour and accepted accusations.",
+      "solutions": [
+        {
+          "id": "salem-model-filled-docx",
+          "title": "Salem - seven model answers in the original worksheet",
+          "format": "docx",
+          "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+          "size": 9138,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.docx",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 1,
+              "locator": "Original reading and directions"
+            },
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original seven worksheet questions"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Seven in-place model study answers"
+            }
+          ],
+          "preparation": true
+        },
+        {
+          "id": "salem-model-filled-pdf",
+          "title": "Salem - seven model answers in the original worksheet",
+          "format": "pdf",
+          "sha256": "f9f40926020e19457c6e263222c4a5aff7fecf3a034d6e0828b717eafa180498",
+          "size": 73903,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/f9f40926020e19457c6e263222c4a5aff7fecf3a034d6e0828b717eafa180498.pdf",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 1,
+              "locator": "Original reading and directions"
+            },
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original seven worksheet questions"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Seven in-place model study answers"
+            }
+          ],
+          "preparation": true
+        }
+      ]
     },
     {
       "id": "spectral-evidence",

@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "records": [],
+  "preparations": [
+    {
+      "assignmentId": "c94f9524211c3fe998f3a8138e5049347843b16e127dccbaba864a20e80f890c",
+      "version": "a1472d4d2c61f036123c32fd68d0420eeba506a8d1f8aedf2520cf98119622d6",
+      "subject": "area-studies",
+      "topic": "section-57ebae4359c71a17acb53e96ea8717bd",
+      "language": "en",
+      "scope": "attachment-study-preparation",
+      "reviewed": true,
+      "reviewed_on": "2026-12-20",
+      "title": "Salem: seven model answers in the original worksheet",
+      "description": "The seven attached questions are answered in the original worksheet. Questions 5, 6 and 7 use complete sentences, as instructed. Q6 and Q7 are illustrative model arguments, not your personal beliefs or experiences. The complete Moodle activity instructions remain unread, so this attachment study preparation does not establish completion of the whole homework.",
+      "source_refs": [
+        {
+          "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+          "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+          "page": 1,
+          "locator": "Original reading and directions"
+        },
+        {
+          "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+          "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+          "page": 2,
+          "locator": "Original seven worksheet questions"
+        },
+        {
+          "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+          "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+          "page": 2,
+          "locator": "Seven in-place model study answers"
+        }
+      ],
+      "items": [
+        {
+          "id": "salem-question-1",
+          "prompt": "In America and Europe during the 1600’s, belief in witchcraft was very uncommon.   True  / False",
+          "answer": "False.",
+          "explanation": "The opening paragraph says belief in witchcraft was widespread in seventeenth-century America and Europe. This directly contradicts the statement that it was very uncommon.",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original worksheet, question 1; body paragraph 13"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Filled original worksheet, question 1 - model answer"
+            }
+          ]
+        },
+        {
+          "id": "salem-question-2",
+          "prompt": "At the time of the Salem witch trials, Salem’s dedication to religion was growing.        True  /  False",
+          "answer": "False (according to the passage).",
+          "explanation": "The passage describes Salem society as becoming more commercial and secular. False is therefore the expected reading-comprehension answer; this does not prove that every inhabitant became less religious.",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original worksheet, question 2; body paragraph 14"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Filled original worksheet, question 2 - model answer"
+            }
+          ]
+        },
+        {
+          "id": "salem-question-3",
+          "prompt": "In which colony was Salem located?",
+          "answer": "Massachusetts.",
+          "explanation": "The first paragraph identifies Salem Village as being in Massachusetts. The short answer follows the wording supported by the supplied reading.",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original worksheet, question 3; body paragraph 15"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Filled original worksheet, question 3 - model answer"
+            }
+          ]
+        },
+        {
+          "id": "salem-question-4",
+          "prompt": "Today, we call false accusations against a large number of people a ______________ ___________.",
+          "answer": "witch hunt",
+          "explanation": "The final reading paragraph gives the expression witch hunt for broad false accusations. The two words fill the two original spaces.",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original worksheet, question 4; body paragraph 16"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Filled original worksheet, question 4 - model answer"
+            }
+          ]
+        },
+        {
+          "id": "salem-question-5",
+          "prompt": "What was “spectral evidence”? What does it mean and how did it appear in these trials?",
+          "answer": "Spectral evidence was testimony that an accused person appeared as a spirit or in a dream. In these trials, witnesses reported such visions, and the court accepted them even though they could not be verified with physical evidence.",
+          "explanation": "The second reading paragraph reports witnesses claiming spirits, visions or dreams. The answer describes what witnesses claimed and what the court accepted; it does not assert that spirits actually appeared or that these claims were verified.",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original worksheet, question 5; body paragraph 19"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Filled original worksheet, question 5 - model answer"
+            }
+          ]
+        },
+        {
+          "id": "salem-question-6",
+          "prompt": "Based on your knowledge of these events, do you believe that the accusers believed in the truth of the accusations they made? Explain your answer.",
+          "answer": "Illustrative model response: Some accusers may have sincerely believed their claims because belief in witchcraft was widespread and fear influenced the community. Others may have acted or had different motives. The passage cannot establish what every accuser truly believed.",
+          "explanation": "This is one possible argument, not the learner's personal opinion. The passage allows a mixture of genuine belief, fear and possible acting, but cannot reveal each individual accuser's private intentions.",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original worksheet, question 6; body paragraph 24"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Filled original worksheet, question 6 - model answer"
+            }
+          ]
+        },
+        {
+          "id": "salem-question-7",
+          "prompt": "Could something like this happen today? Explain.",
+          "answer": "Illustrative model response: A similar pattern could occur today if fear and repeated rumors led people to accept unverified accusations. For example, a false claim might spread online and damage someone's reputation before the evidence is checked. This is a hypothetical example, not a personal experience.",
+          "explanation": "This is an illustrative hypothetical comparison, not a reported personal experience or an allegation about an actual person. It explains a possible similarity in rumor, group pressure and unverified accusation without claiming that modern institutions are identical to the Salem court.",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original worksheet, question 7; body paragraph 25"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Filled original worksheet, question 7 - model answer"
+            }
+          ]
+        }
+      ],
+      "downloads": [
+        {
+          "id": "salem-model-filled-docx",
+          "title": "Salem - seven model answers in the original worksheet",
+          "format": "docx",
+          "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+          "size": 9138,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec.docx",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 1,
+              "locator": "Original reading and directions"
+            },
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original seven worksheet questions"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Seven in-place model study answers"
+            }
+          ]
+        },
+        {
+          "id": "salem-model-filled-pdf",
+          "title": "Salem - seven model answers in the original worksheet",
+          "format": "pdf",
+          "sha256": "f9f40926020e19457c6e263222c4a5aff7fecf3a034d6e0828b717eafa180498",
+          "size": 73903,
+          "url": "https://github.com/hphugosm/study/releases/download/studylo-learning-v1/f9f40926020e19457c6e263222c4a5aff7fecf3a034d6e0828b717eafa180498.pdf",
+          "source_refs": [
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 1,
+              "locator": "Original reading and directions"
+            },
+            {
+              "id": "3f9e7005f67c95480a541064cf766780e18ca538f8bda8d0a0c3e53c887c89ba",
+              "sha256": "352ecda38fe29037b88525a411c34812ccb898d083d44b8a81d7a84c227ec9c5",
+              "page": 2,
+              "locator": "Original seven worksheet questions"
+            },
+            {
+              "id": "2981613bc0fb28dfd345628da13c973c4ff2d64d878fdafcc2fcdb5340b92dbe",
+              "sha256": "671c4edb5ab2981d398973651ab157b76d34f656743b53725397f0cecde8eeec",
+              "page": 2,
+              "locator": "Seven in-place model study answers"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
