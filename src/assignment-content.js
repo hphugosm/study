@@ -659,6 +659,21 @@ export const reviewedAssignmentContent = Object.freeze([
     "version": "ecde193f96af5aff06cff48ec3edd21a4ff12e1b3a20dd8596c18469bb8d34ad"
   },
   {
+    "assignmentId": "99ed656180873ac2cc7c65124c31bd4f51db31cc40f08e07228c60812d40b9d5",
+    "version": "418f4db7cc213895b8d7e630291dafbfc34a9ef54114b0302a2b064c1bf1819f",
+    "subject": "law",
+    "topic": "section-18f24af8ad07b35c95116fcfcfc78dee",
+    "language": "en",
+    "reviewed": true,
+    "reviewed_on": "2026-12-21",
+    "prompt": "If you weren't in class - you can go through the case.",
+    "steps": [
+      "Identify the classroom case or reading referred to in the instructions. The captured text does not name the case.",
+      "A case-specific model solution can be linked after that identity is verified. The separately listed Hendricks worksheet has its own reviewed answers, but its connection to this Moodle activity is not established."
+    ],
+    "source_refs": []
+  },
+  {
     "assignmentId": "a522dbb1e50f18b64cfc3b91a02c1913b0c8034b26d199eb8541a30a0ccd0caf",
     "version": "660998e6aa4d8b7a10afc4cf23ced0b164506a9f23cb8b72cb3c45c6d9bf8431",
     "subject": "area-studies",

@@ -1,6 +1,22 @@
 {
   "schema": 1,
-  "records": [],
+  "records": [
+    {
+      "assignmentId": "99ed656180873ac2cc7c65124c31bd4f51db31cc40f08e07228c60812d40b9d5",
+      "version": "418f4db7cc213895b8d7e630291dafbfc34a9ef54114b0302a2b064c1bf1819f",
+      "subject": "law",
+      "topic": "section-18f24af8ad07b35c95116fcfcfc78dee",
+      "language": "en",
+      "reviewed": true,
+      "reviewed_on": "2026-12-21",
+      "prompt": "If you weren't in class - you can go through the case.",
+      "steps": [
+        "Identify the classroom case or reading referred to in the instructions. The captured text does not name the case.",
+        "A case-specific model solution can be linked after that identity is verified. The separately listed Hendricks worksheet has its own reviewed answers, but its connection to this Moodle activity is not established."
+      ],
+      "source_refs": []
+    }
+  ],
   "resource_records": [
     {
       "source_id": "6ec8fa4f66bc80f5ceeb2e68171aba6fc1e839f04cccd9498d1b2b3aee0d8c4c",
